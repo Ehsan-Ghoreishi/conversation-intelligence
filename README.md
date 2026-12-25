@@ -4,8 +4,7 @@ Turns a recording of a work meeting into a structured record: who said what,
 what was decided, and which action items have an owner and a deadline.
 
 Status: early development. Transcription and word error rate work on the
-[AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/); no benchmark
-results are published yet.
+[AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/).
 
 ## Run
 
@@ -17,9 +16,17 @@ uv sync
 uv run python -m meeting_intel ES2004a --model base.en
 ```
 
+## Baseline
+
+One meeting so far, so this is a smoke test and not a benchmark.
+
+| Meeting | Audio | Model | WER | Real-time factor |
+|---|---|---|---|---|
+| ES2004a (headset mix, 17.5 min) | English | faster-whisper `base.en`, int8, 4 CPU cores | 0.305 | 0.11 |
+
 ## Roadmap
 
-- [ ] Transcription baseline and WER on one AMI meeting
+- [x] Transcription baseline and WER on one AMI meeting
 - [ ] Comparison of several speech-to-text models (WER, speed)
 - [ ] Speaker diarization, overlap handling, DER
 - [ ] Structured extraction of decisions and action items
