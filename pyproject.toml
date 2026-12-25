@@ -1,0 +1,37 @@
+[project]
+name = "conversation-intelligence"
+version = "0.1.0"
+description = "Turns meeting recordings into transcripts, speaker turns, decisions and action items, with measured quality"
+readme = "README.md"
+authors = [
+    { name = "ehsanghoreishi", email = "ehsan.ghoreshi62@gmail.com" }
+]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "faster-whisper>=1.1.0",
+    "jiwer>=3.1.0",
+    "pydantic>=2.9",
+    "requests>=2.32",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["faster_whisper.*"]
+ignore_missing_imports = true
+
+[dependency-groups]
+dev = [
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "types-requests>=2.32",
+]
