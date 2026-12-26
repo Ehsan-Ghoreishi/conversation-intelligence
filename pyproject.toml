@@ -12,8 +12,10 @@ dependencies = [
     "av>=11,<17",
     "faster-whisper>=1.1.0",
     "jiwer>=3.1.0",
+    "onnx-asr[cpu,hub]>=0.13.0",
     "pydantic>=2.9",
     "requests>=2.32",
+    "whisper-normalizer>=0.1",
 ]
 
 [tool.uv]
@@ -27,7 +29,7 @@ testpaths = ["tests"]
 strict = true
 
 [[tool.mypy.overrides]]
-module = ["faster_whisper.*"]
+module = ["faster_whisper.*", "onnx_asr.*", "whisper_normalizer.*"]
 ignore_missing_imports = true
 
 [dependency-groups]
