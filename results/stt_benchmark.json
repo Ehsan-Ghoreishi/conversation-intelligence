@@ -1,0 +1,234 @@
+{
+  "meetings": [
+    "ES2004a",
+    "IS1009a",
+    "TS3003a"
+  ],
+  "device": "cpu",
+  "cpu_count": 4,
+  "machine": "x86_64",
+  "models": [
+    {
+      "model": "parakeet-v2",
+      "wer": {
+        "basic": 0.2505,
+        "standard": 0.2263
+      },
+      "errors": {
+        "basic": {
+          "substitutions": 489,
+          "deletions": 1157,
+          "insertions": 154,
+          "reference_words": 7185
+        },
+        "standard": {
+          "substitutions": 371,
+          "deletions": 1112,
+          "insertions": 129,
+          "reference_words": 7123
+        }
+      },
+      "real_time_factor": 0.043,
+      "audio_seconds": 3393.8,
+      "per_meeting": {
+        "ES2004a": {
+          "basic": 0.2556,
+          "standard": 0.2257
+        },
+        "IS1009a": {
+          "basic": 0.2873,
+          "standard": 0.2649
+        },
+        "TS3003a": {
+          "basic": 0.2158,
+          "standard": 0.1971
+        }
+      }
+    },
+    {
+      "model": "tiny.en",
+      "wer": {
+        "basic": 0.3189,
+        "standard": 0.2666
+      },
+      "errors": {
+        "basic": {
+          "substitutions": 650,
+          "deletions": 1532,
+          "insertions": 109,
+          "reference_words": 7185
+        },
+        "standard": {
+          "substitutions": 550,
+          "deletions": 1210,
+          "insertions": 139,
+          "reference_words": 7123
+        }
+      },
+      "real_time_factor": 0.059,
+      "audio_seconds": 3393.8,
+      "per_meeting": {
+        "ES2004a": {
+          "basic": 0.358,
+          "standard": 0.3068
+        },
+        "IS1009a": {
+          "basic": 0.3186,
+          "standard": 0.2628
+        },
+        "TS3003a": {
+          "basic": 0.278,
+          "standard": 0.2269
+        }
+      }
+    },
+    {
+      "model": "base.en",
+      "wer": {
+        "basic": 0.2871,
+        "standard": 0.2314
+      },
+      "errors": {
+        "basic": {
+          "substitutions": 507,
+          "deletions": 1470,
+          "insertions": 86,
+          "reference_words": 7185
+        },
+        "standard": {
+          "substitutions": 415,
+          "deletions": 1137,
+          "insertions": 96,
+          "reference_words": 7123
+        }
+      },
+      "real_time_factor": 0.078,
+      "audio_seconds": 3393.8,
+      "per_meeting": {
+        "ES2004a": {
+          "basic": 0.3047,
+          "standard": 0.2512
+        },
+        "IS1009a": {
+          "basic": 0.3017,
+          "standard": 0.2428
+        },
+        "TS3003a": {
+          "basic": 0.257,
+          "standard": 0.2014
+        }
+      }
+    },
+    {
+      "model": "small.en",
+      "wer": {
+        "basic": 0.2686,
+        "standard": 0.2147
+      },
+      "errors": {
+        "basic": {
+          "substitutions": 358,
+          "deletions": 1500,
+          "insertions": 72,
+          "reference_words": 7185
+        },
+        "standard": {
+          "substitutions": 264,
+          "deletions": 1199,
+          "insertions": 66,
+          "reference_words": 7123
+        }
+      },
+      "real_time_factor": 0.169,
+      "audio_seconds": 3393.8,
+      "per_meeting": {
+        "ES2004a": {
+          "basic": 0.2957,
+          "standard": 0.2407
+        },
+        "IS1009a": {
+          "basic": 0.2501,
+          "standard": 0.2064
+        },
+        "TS3003a": {
+          "basic": 0.255,
+          "standard": 0.1935
+        }
+      }
+    },
+    {
+      "model": "distil-large-v3",
+      "wer": {
+        "basic": 0.2624,
+        "standard": 0.2036
+      },
+      "errors": {
+        "basic": {
+          "substitutions": 402,
+          "deletions": 1377,
+          "insertions": 106,
+          "reference_words": 7185
+        },
+        "standard": {
+          "substitutions": 302,
+          "deletions": 1048,
+          "insertions": 100,
+          "reference_words": 7123
+        }
+      },
+      "real_time_factor": 0.164,
+      "audio_seconds": 3393.8,
+      "per_meeting": {
+        "ES2004a": {
+          "basic": 0.2783,
+          "standard": 0.2201
+        },
+        "IS1009a": {
+          "basic": 0.2739,
+          "standard": 0.2197
+        },
+        "TS3003a": {
+          "basic": 0.2364,
+          "standard": 0.1736
+        }
+      }
+    },
+    {
+      "model": "large-v3-turbo",
+      "wer": {
+        "basic": 0.248,
+        "standard": 0.1995
+      },
+      "errors": {
+        "basic": {
+          "substitutions": 365,
+          "deletions": 1301,
+          "insertions": 116,
+          "reference_words": 7185
+        },
+        "standard": {
+          "substitutions": 262,
+          "deletions": 1022,
+          "insertions": 137,
+          "reference_words": 7123
+        }
+      },
+      "real_time_factor": 0.217,
+      "audio_seconds": 3393.8,
+      "per_meeting": {
+        "ES2004a": {
+          "basic": 0.2817,
+          "standard": 0.2291
+        },
+        "IS1009a": {
+          "basic": 0.2367,
+          "standard": 0.1982
+        },
+        "TS3003a": {
+          "basic": 0.2218,
+          "standard": 0.1692
+        }
+      }
+    }
+  ]
+}

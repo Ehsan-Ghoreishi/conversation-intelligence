@@ -1,0 +1,32 @@
+{
+  "parakeet-v2": {
+    "miss_rate_single_speaker": 0.1303,
+    "miss_rate_overlapped": 0.5443,
+    "overlapped_share": 0.2386
+  },
+  "tiny.en": {
+    "miss_rate_single_speaker": 0.2182,
+    "miss_rate_overlapped": 0.5764,
+    "overlapped_share": 0.2386
+  },
+  "base.en": {
+    "miss_rate_single_speaker": 0.1928,
+    "miss_rate_overlapped": 0.5379,
+    "overlapped_share": 0.2386
+  },
+  "small.en": {
+    "miss_rate_single_speaker": 0.1724,
+    "miss_rate_overlapped": 0.5338,
+    "overlapped_share": 0.2386
+  },
+  "distil-large-v3": {
+    "miss_rate_single_speaker": 0.166,
+    "miss_rate_overlapped": 0.5082,
+    "overlapped_share": 0.2386
+  },
+  "large-v3-turbo": {
+    "miss_rate_single_speaker": 0.1508,
+    "miss_rate_overlapped": 0.4907,
+    "overlapped_share": 0.2386
+  }
+}
