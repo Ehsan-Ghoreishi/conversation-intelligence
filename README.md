@@ -3,13 +3,13 @@
 Turns a recording of a work meeting into a structured record: who said what,
 what was decided, and which action items have an owner and a deadline.
 
-Status: early development. Six speech-to-text models are compared on the
+Status: early development. Transcription and speaker diarization are measured on the
 [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/).
 
 ## Run
 
 Requires [uv](https://docs.astral.sh/uv/). The first run downloads the Whisper
-model, the AMI annotations and the meeting audio.
+model, the diarization models, the AMI annotations and the meeting audio.
 
 ```bash
 uv sync
@@ -69,11 +69,63 @@ uv run python -m meeting_intel.evaluation.benchmark
 uv run python -m meeting_intel.evaluation.overlap
 ```
 
+## Speaker diarization
+
+sherpa-onnx with pyannote segmentation 3.0, one of three speaker embedding models,
+and clustering. No access token is needed. The distance threshold, which decides
+how many speakers there are, was chosen per model on three development meetings
+(ES2011a, IS1008a, TS3004a) and then applied to the three test meetings.
+
+References are built from the AMI word annotations (pauses up to 0.5 s bridged).
+*Strict* scores every instant including overlap; *collar* ignores 0.25 s on each
+side of reference boundaries.
+
+| Embedding | Threshold | Dev DER | Test DER strict | Test DER collar | Speakers found (truth: 4, 4, 4) |
+|---|---|---|---|---|---|
+| campplus | 1.0 | 0.182 | 0.192 | 0.120 | 4, 5, 4 |
+| resnet34 | 0.9 | 0.222 | 0.194 | 0.120 | 5, 7, 7 |
+| titanet-small | 1.0 | 0.230 | 0.248 | 0.176 | 3, 3, 4 |
+
+`campplus` at 1.0 is the default because it won on the development meetings.
+
+- **Test error for `campplus`:** missed speech 0.104, false alarm 0.045, speaker
+  confusion 0.044.
+- **Overlap:** DER drops from 0.192 to 0.141 when overlapped regions are not
+  scored.
+- **The threshold is fragile:** on the development meetings `campplus` found up to
+  34 speakers at 0.7 and as few as 2 at 1.1.
+- **Speed:** about 0.08 real-time factor on 4 CPU cores.
+
+### Who said what
+
+Words are assigned to the speaker whose turn covers them most. Among words the
+transcript got right, the share given to the correct speaker:
+
+| Transcript | Attribution accuracy |
+|---|---|
+| parakeet-tdt-0.6b-v2 | 0.957 |
+| large-v3-turbo | 0.951 |
+
+A single transcript stream has one word at any instant, so when two people talk
+at once only one of them keeps the words.
+
+```bash
+uv run python -m meeting_intel IS1009a --model large-v3-turbo --speakers
+```
+
+```bash
+uv run python -m meeting_intel.evaluation.diarization_benchmark
+```
+
+```bash
+uv run python -m meeting_intel.evaluation.attribution
+```
+
 ## Roadmap
 
 - [x] Transcription baseline and WER on one AMI meeting
 - [x] Comparison of several speech-to-text models (WER, speed)
-- [ ] Speaker diarization, overlap handling, DER
+- [x] Speaker diarization, overlap handling, DER
 - [ ] Structured extraction of decisions and action items
 - [ ] LLM judge with a rubric, calibrated against human ratings
 - [ ] Streaming mode: time to first token, accuracy loss against offline

@@ -1,0 +1,436 @@
+{
+  "dev_meetings": [
+    "ES2011a",
+    "IS1008a",
+    "TS3004a"
+  ],
+  "test_meetings": [
+    "ES2004a",
+    "IS1009a",
+    "TS3003a"
+  ],
+  "dev": [
+    {
+      "embedding": "titanet-small",
+      "threshold": 0.5,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.6089,
+        "collar": 0.5287
+      },
+      "parts_strict": {
+        "missed": 0.0631,
+        "false_alarm": 0.0614,
+        "confusion": 0.4844
+      },
+      "speakers_found": {
+        "ES2011a": 49,
+        "IS1008a": 26,
+        "TS3004a": 82
+      },
+      "real_time_factor": 0.073
+    },
+    {
+      "embedding": "titanet-small",
+      "threshold": 0.7,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.4659,
+        "collar": 0.3897
+      },
+      "parts_strict": {
+        "missed": 0.063,
+        "false_alarm": 0.0599,
+        "confusion": 0.3431
+      },
+      "speakers_found": {
+        "ES2011a": 18,
+        "IS1008a": 9,
+        "TS3004a": 24
+      },
+      "real_time_factor": 0.079
+    },
+    {
+      "embedding": "titanet-small",
+      "threshold": 0.9,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.2493,
+        "collar": 0.1765
+      },
+      "parts_strict": {
+        "missed": 0.0639,
+        "false_alarm": 0.0583,
+        "confusion": 0.1271
+      },
+      "speakers_found": {
+        "ES2011a": 5,
+        "IS1008a": 5,
+        "TS3004a": 8
+      },
+      "real_time_factor": 0.086
+    },
+    {
+      "embedding": "titanet-small",
+      "threshold": 1.0,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.23,
+        "collar": 0.1595
+      },
+      "parts_strict": {
+        "missed": 0.0633,
+        "false_alarm": 0.0576,
+        "confusion": 0.1091
+      },
+      "speakers_found": {
+        "ES2011a": 4,
+        "IS1008a": 4,
+        "TS3004a": 5
+      },
+      "real_time_factor": 0.071
+    },
+    {
+      "embedding": "titanet-small",
+      "threshold": 1.1,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.3166,
+        "collar": 0.2594
+      },
+      "parts_strict": {
+        "missed": 0.0628,
+        "false_alarm": 0.0576,
+        "confusion": 0.1961
+      },
+      "speakers_found": {
+        "ES2011a": 2,
+        "IS1008a": 3,
+        "TS3004a": 3
+      },
+      "real_time_factor": 0.074
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": 0.5,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.5759,
+        "collar": 0.4922
+      },
+      "parts_strict": {
+        "missed": 0.0641,
+        "false_alarm": 0.0614,
+        "confusion": 0.4504
+      },
+      "speakers_found": {
+        "ES2011a": 49,
+        "IS1008a": 25,
+        "TS3004a": 74
+      },
+      "real_time_factor": 0.112
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": 0.7,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.3692,
+        "collar": 0.2764
+      },
+      "parts_strict": {
+        "missed": 0.0635,
+        "false_alarm": 0.0615,
+        "confusion": 0.2442
+      },
+      "speakers_found": {
+        "ES2011a": 14,
+        "IS1008a": 11,
+        "TS3004a": 31
+      },
+      "real_time_factor": 0.102
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": 0.9,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.222,
+        "collar": 0.1415
+      },
+      "parts_strict": {
+        "missed": 0.0624,
+        "false_alarm": 0.0594,
+        "confusion": 0.1002
+      },
+      "speakers_found": {
+        "ES2011a": 5,
+        "IS1008a": 5,
+        "TS3004a": 11
+      },
+      "real_time_factor": 0.109
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": 1.0,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.264,
+        "collar": 0.1936
+      },
+      "parts_strict": {
+        "missed": 0.0631,
+        "false_alarm": 0.0594,
+        "confusion": 0.1415
+      },
+      "speakers_found": {
+        "ES2011a": 3,
+        "IS1008a": 4,
+        "TS3004a": 6
+      },
+      "real_time_factor": 0.103
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": 1.1,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.3101,
+        "collar": 0.2497
+      },
+      "parts_strict": {
+        "missed": 0.0621,
+        "false_alarm": 0.0597,
+        "confusion": 0.1882
+      },
+      "speakers_found": {
+        "ES2011a": 2,
+        "IS1008a": 3,
+        "TS3004a": 4
+      },
+      "real_time_factor": 0.105
+    },
+    {
+      "embedding": "campplus",
+      "threshold": 0.5,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.5939,
+        "collar": 0.5145
+      },
+      "parts_strict": {
+        "missed": 0.0638,
+        "false_alarm": 0.0612,
+        "confusion": 0.4688
+      },
+      "speakers_found": {
+        "ES2011a": 35,
+        "IS1008a": 22,
+        "TS3004a": 74
+      },
+      "real_time_factor": 0.085
+    },
+    {
+      "embedding": "campplus",
+      "threshold": 0.7,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.3748,
+        "collar": 0.2971
+      },
+      "parts_strict": {
+        "missed": 0.0636,
+        "false_alarm": 0.0607,
+        "confusion": 0.2506
+      },
+      "speakers_found": {
+        "ES2011a": 13,
+        "IS1008a": 8,
+        "TS3004a": 34
+      },
+      "real_time_factor": 0.085
+    },
+    {
+      "embedding": "campplus",
+      "threshold": 0.9,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.2093,
+        "collar": 0.1318
+      },
+      "parts_strict": {
+        "missed": 0.0629,
+        "false_alarm": 0.0593,
+        "confusion": 0.0872
+      },
+      "speakers_found": {
+        "ES2011a": 5,
+        "IS1008a": 4,
+        "TS3004a": 11
+      },
+      "real_time_factor": 0.082
+    },
+    {
+      "embedding": "campplus",
+      "threshold": 1.0,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.1818,
+        "collar": 0.1066
+      },
+      "parts_strict": {
+        "missed": 0.0628,
+        "false_alarm": 0.0597,
+        "confusion": 0.0593
+      },
+      "speakers_found": {
+        "ES2011a": 3,
+        "IS1008a": 4,
+        "TS3004a": 6
+      },
+      "real_time_factor": 0.087
+    },
+    {
+      "embedding": "campplus",
+      "threshold": 1.1,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.3168,
+        "collar": 0.2597
+      },
+      "parts_strict": {
+        "missed": 0.0622,
+        "false_alarm": 0.0591,
+        "confusion": 0.1955
+      },
+      "speakers_found": {
+        "ES2011a": 2,
+        "IS1008a": 3,
+        "TS3004a": 3
+      },
+      "real_time_factor": 0.089
+    }
+  ],
+  "test": [
+    {
+      "embedding": "titanet-small",
+      "threshold": 1.0,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.2481,
+        "collar": 0.1763
+      },
+      "parts_strict": {
+        "missed": 0.1026,
+        "false_alarm": 0.0455,
+        "confusion": 0.1
+      },
+      "speakers_found": {
+        "ES2004a": 3,
+        "IS1009a": 3,
+        "TS3003a": 4
+      },
+      "real_time_factor": 0.072
+    },
+    {
+      "embedding": "titanet-small",
+      "threshold": null,
+      "num_speakers": 4,
+      "der": {
+        "strict": 0.2077,
+        "collar": 0.1344
+      },
+      "parts_strict": {
+        "missed": 0.1029,
+        "false_alarm": 0.0448,
+        "confusion": 0.06
+      },
+      "speakers_found": {
+        "ES2004a": 4,
+        "IS1009a": 4,
+        "TS3003a": 4
+      },
+      "real_time_factor": 0.085
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": 0.9,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.1944,
+        "collar": 0.12
+      },
+      "parts_strict": {
+        "missed": 0.1025,
+        "false_alarm": 0.0448,
+        "confusion": 0.0471
+      },
+      "speakers_found": {
+        "ES2004a": 5,
+        "IS1009a": 7,
+        "TS3003a": 7
+      },
+      "real_time_factor": 0.106
+    },
+    {
+      "embedding": "resnet34",
+      "threshold": null,
+      "num_speakers": 4,
+      "der": {
+        "strict": 0.1931,
+        "collar": 0.1231
+      },
+      "parts_strict": {
+        "missed": 0.1023,
+        "false_alarm": 0.0447,
+        "confusion": 0.0462
+      },
+      "speakers_found": {
+        "ES2004a": 4,
+        "IS1009a": 4,
+        "TS3003a": 4
+      },
+      "real_time_factor": 0.101
+    },
+    {
+      "embedding": "campplus",
+      "threshold": 1.0,
+      "num_speakers": null,
+      "der": {
+        "strict": 0.1919,
+        "collar": 0.1204
+      },
+      "parts_strict": {
+        "missed": 0.1035,
+        "false_alarm": 0.0445,
+        "confusion": 0.0439
+      },
+      "speakers_found": {
+        "ES2004a": 4,
+        "IS1009a": 5,
+        "TS3003a": 4
+      },
+      "real_time_factor": 0.087
+    },
+    {
+      "embedding": "campplus",
+      "threshold": null,
+      "num_speakers": 4,
+      "der": {
+        "strict": 0.1912,
+        "collar": 0.1198
+      },
+      "parts_strict": {
+        "missed": 0.1034,
+        "false_alarm": 0.0445,
+        "confusion": 0.0433
+      },
+      "speakers_found": {
+        "ES2004a": 4,
+        "IS1009a": 4,
+        "TS3003a": 4
+      },
+      "real_time_factor": 0.083
+    }
+  ]
+}

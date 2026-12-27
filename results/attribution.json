@@ -1,0 +1,9 @@
+{
+  "setup": "campplus.threshold1.0",
+  "der_all_speech": 0.1919,
+  "der_without_overlap": 0.1405,
+  "word_attribution_accuracy": {
+    "large-v3-turbo": 0.9511,
+    "parakeet-v2": 0.957
+  }
+}
