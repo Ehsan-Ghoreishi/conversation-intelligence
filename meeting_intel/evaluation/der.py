@@ -61,13 +61,14 @@ def count_der(
     hypothesis: list[Turn],
     audio_seconds: float,
     collar: float = 0.0,
+    skip_overlap: bool = False,
 ) -> DerCounts:
-    """Score overlapped speech too.
+    """Score overlapped speech too, unless `skip_overlap` is set.
 
     `collar` seconds around every reference boundary are ignored in total, so
     the common "0.25 s collar" (on each side) is `collar=0.5`.
     """
-    metric = DiarizationErrorRate(collar=collar, skip_overlap=False)
+    metric = DiarizationErrorRate(collar=collar, skip_overlap=skip_overlap)
     parts = metric(
         _annotation(reference),
         _annotation(hypothesis),

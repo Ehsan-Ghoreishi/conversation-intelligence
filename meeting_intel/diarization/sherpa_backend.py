@@ -24,11 +24,16 @@ EMBEDDING_MODELS = {
 }
 
 
+# Chosen on the development meetings; see evaluation/diarization_benchmark.py.
+DEFAULT_EMBEDDING = "campplus"
+DEFAULT_THRESHOLD = 1.0
+
+
 class SherpaDiarizer:
     def __init__(
         self,
-        embedding: str,
-        threshold: float = 0.7,
+        embedding: str = DEFAULT_EMBEDDING,
+        threshold: float = DEFAULT_THRESHOLD,
         num_speakers: int | None = None,
         threads: int = 4,
     ) -> None:

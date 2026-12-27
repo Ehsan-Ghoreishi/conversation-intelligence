@@ -18,7 +18,7 @@ from meeting_intel.schemas import Diarization
 
 # Same three recording sites as the test meetings, from the AMI development split.
 DEV_MEETINGS = ("ES2011a", "IS1008a", "TS3004a")
-THRESHOLDS = (0.5, 0.7, 0.9)
+THRESHOLDS = (0.5, 0.7, 0.9, 1.0, 1.1)
 COLLARS = {"strict": 0.0, "collar": 0.5}
 AMI_SPEAKERS = 4
 
