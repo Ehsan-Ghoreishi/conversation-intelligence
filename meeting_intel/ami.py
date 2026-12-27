@@ -9,11 +9,21 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 from meeting_intel.schemas import Word
 
 BASE_URL = "https://groups.inf.ed.ac.uk/ami"
 ANNOTATIONS_ARCHIVE = "ami_public_manual_1.6.2.zip"
+
+
+def _session() -> requests.Session:
+    """The corpus server sometimes answers 503 for a short while, so retry."""
+    retry = Retry(total=5, backoff_factor=2, status_forcelist=(500, 502, 503, 504))
+    session = requests.Session()
+    session.mount("https://", HTTPAdapter(max_retries=retry))
+    return session
 
 
 def download(url: str, destination: Path) -> Path:
@@ -22,7 +32,7 @@ def download(url: str, destination: Path) -> Path:
         return destination
     destination.parent.mkdir(parents=True, exist_ok=True)
     partial = destination.with_name(destination.name + ".part")
-    with requests.get(url, stream=True, timeout=60) as response:
+    with _session().get(url, stream=True, timeout=60) as response:
         response.raise_for_status()
         with partial.open("wb") as file:
             for chunk in response.iter_content(chunk_size=1 << 20):
