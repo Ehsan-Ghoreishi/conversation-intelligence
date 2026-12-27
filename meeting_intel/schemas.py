@@ -10,6 +10,22 @@ class Word(BaseModel):
     speaker: str | None = None
 
 
+class Turn(BaseModel):
+    """A stretch of time in which one speaker talks. Turns may overlap."""
+
+    start: float
+    end: float
+    speaker: str
+
+
+class Diarization(BaseModel):
+    meeting_id: str
+    model: str
+    turns: list[Turn]
+    audio_seconds: float
+    processing_seconds: float
+
+
 class Transcript(BaseModel):
     meeting_id: str
     model: str
