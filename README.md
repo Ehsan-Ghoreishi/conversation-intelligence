@@ -121,6 +121,23 @@ uv run python -m meeting_intel.evaluation.diarization_benchmark
 uv run python -m meeting_intel.evaluation.attribution
 ```
 
+## Decisions and action items
+
+An LLM with structured output turns the speaker-labelled transcript into a
+summary, decisions and action items. Owner and deadline stay `null` unless the
+meeting states them, and every item must quote the transcript. A string-matching
+check flags quotes that are not there.
+
+AMI's human-written summaries list decisions and actions per meeting and are the
+reference for evaluation. This stage is unit-tested with a mocked model and has
+**not been run on real meetings yet**, so there are no results.
+
+It needs an OpenAI API key in `OPENAI_API_KEY`:
+
+```bash
+uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogue.txt
+```
+
 ## Roadmap
 
 - [x] Transcription baseline and WER on one AMI meeting
