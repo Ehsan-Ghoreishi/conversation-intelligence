@@ -5,7 +5,7 @@ import pytest
 
 from meeting_intel.extraction.extractor import extract
 from meeting_intel.extraction.grounding import is_grounded
-from meeting_intel.extraction.schemas import MeetingRecord
+from meeting_intel.extraction.schemas import ActionItem, Decision, MeetingRecord
 
 DIALOGUE = "Speaker 0: okay the selling price will be\nSpeaker 1: twenty five euros"
 
@@ -43,3 +43,10 @@ def test_quote_may_cross_a_speaker_change() -> None:
 @pytest.mark.parametrize("quote", ["we will launch in march", "price", ""])
 def test_invented_or_trivial_quotes_are_rejected(quote: str) -> None:
     assert not is_grounded(quote, DIALOGUE)
+
+
+def test_placeholder_words_become_null() -> None:
+    item = ActionItem(task="t", owner="null", deadline=" None ", evidence="e")
+    decision = Decision(decision="d", decided_by="group", evidence="e")
+
+    assert (item.owner, item.deadline, decision.decided_by) == (None, None, None)

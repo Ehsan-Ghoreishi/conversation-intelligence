@@ -8,7 +8,7 @@ from openai import OpenAI
 
 from meeting_intel.extraction.schemas import MeetingRecord
 
-DEFAULT_MODEL = os.environ.get("LLM_MODEL", "gpt-4o-mini")
+DEFAULT_MODEL = os.environ.get("LLM_MODEL", "gpt-5.4-mini")
 
 INSTRUCTIONS = """You record the outcome of a work meeting.
 
