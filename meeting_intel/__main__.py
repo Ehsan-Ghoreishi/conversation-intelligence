@@ -7,6 +7,7 @@ from meeting_intel.ami import fetch_meeting, load_reference
 from meeting_intel.diarization.align import as_dialogue, assign_speakers
 from meeting_intel.diarization.sherpa_backend import SherpaDiarizer
 from meeting_intel.evaluation.wer import word_error_rate
+from meeting_intel.pipeline import cached_transcript
 from meeting_intel.stt.registry import MODELS, build_transcriber
 
 
@@ -23,11 +24,10 @@ def main() -> None:
 
     audio_path = fetch_meeting(args.meeting_id, args.data_dir)
     reference = load_reference(args.meeting_id, args.data_dir)
-    transcript = build_transcriber(args.model).transcribe(audio_path, args.meeting_id)
-
-    args.output_dir.mkdir(parents=True, exist_ok=True)
     output = args.output_dir / f"{args.meeting_id}.{args.model}.json"
-    output.write_text(transcript.model_dump_json(indent=2), encoding="utf-8")
+    transcript = cached_transcript(
+        output, lambda: build_transcriber(args.model), audio_path, args.meeting_id
+    )
 
     wer = word_error_rate(" ".join(word.text for word in reference), transcript.text)
     print(f"model: {transcript.model}")
