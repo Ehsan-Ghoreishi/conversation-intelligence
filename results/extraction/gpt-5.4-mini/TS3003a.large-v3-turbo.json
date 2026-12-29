@@ -1,0 +1,48 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 2.73,
+  "input_tokens": 3441,
+  "output_tokens": 417,
+  "grounded_items": 6,
+  "total_items": 6,
+  "record": {
+    "summary": "The meeting was a project kickoff for a new remote control for Real Reaction, including introductions, the project setting, and a short tool training on the whiteboard and shared documents. Bart explained the project aim, phases, roles, and financial constraints, including the selling price, profit target, and maximum production cost. The group discussed possible product features such as combining multiple devices, infrared control, shockproof design, and a battery status display. Bart said he would put the minutes in the project folder and the team would continue with their own projects and meet again later.",
+    "decisions": [
+      {
+        "decision": "The team will work on a new remote control that is original, trendy, and user-friendly.",
+        "decided_by": "Bart",
+        "evidence": "Our project aim is, as you can see, a new remote control. It has to be original, trendy, and user-friendly."
+      },
+      {
+        "decision": "The meeting will use the project folder for documents and Bart will put the minutes there.",
+        "decided_by": "Bart",
+        "evidence": "I will put the minutes from this meeting in our project folder."
+      },
+      {
+        "decision": "The team will finish the meeting and continue working on their own projects, then meet again in about half an hour.",
+        "decided_by": "Bart",
+        "evidence": "Then I'll meet you in about half an hour, I think."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Put the minutes from this meeting in the project folder.",
+        "owner": "Bart",
+        "deadline": null,
+        "evidence": "I will put the minutes from this meeting in our project folder."
+      },
+      {
+        "task": "Work out the project in later meetings.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "But that will be all worked out in other meetings."
+      },
+      {
+        "task": "Find out whether infrared can be included without exceeding the production costs.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "And we can maybe see if we can do something with infrared. But I don't know if that will exceed the production costs. So, that's something we have to find out, I think."
+      }
+    ]
+  }
+}

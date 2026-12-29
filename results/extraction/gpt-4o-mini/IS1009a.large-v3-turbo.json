@@ -1,0 +1,20 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "seconds": 2.27,
+  "input_tokens": 2510,
+  "output_tokens": 138,
+  "grounded_items": 1,
+  "total_items": 1,
+  "record": {
+    "summary": "The meeting involved introductions and discussions about designing a new remote control. Participants shared their roles and initial ideas for the product, emphasizing the need for it to be user-friendly, multifunctional, and trendy. They also discussed budget considerations and features that could enhance usability, such as a signal for locating the remote. The next steps include individual work on design concepts, with a follow-up meeting scheduled shortly after.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "Each participant will work on their respective design concepts for the remote control before the next meeting.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "you will get instructions to work with and if you have any questions"
+      }
+    ]
+  }
+}

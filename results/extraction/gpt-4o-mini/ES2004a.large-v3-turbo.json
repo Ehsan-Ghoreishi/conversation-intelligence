@@ -1,0 +1,26 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "seconds": 2.94,
+  "input_tokens": 3198,
+  "output_tokens": 180,
+  "grounded_items": 2,
+  "total_items": 2,
+  "record": {
+    "summary": "The meeting focused on introducing team members and discussing the development of a new remote control. Key points included the need for the product to be user-friendly for all ages and to have a unique design that stands out in the market. Participants shared their ideas on functional and conceptual designs, as well as production costs and pricing strategies. The meeting concluded with plans for individual work before reconvening for further discussions.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "Pull up the selling price and production costs in the shared folder.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I think that I'd be able to pull it up or put it in the shared folder or something."
+      },
+      {
+        "task": "Conduct individual work on the remote control design before the next meeting.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "we're all going to go off and do our individual things."
+      }
+    ]
+  }
+}

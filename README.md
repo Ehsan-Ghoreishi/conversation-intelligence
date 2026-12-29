@@ -129,10 +129,32 @@ meeting states them, and every item must quote the transcript. A string-matching
 check flags quotes that are not there.
 
 AMI's human-written summaries list decisions and actions per meeting and are the
-reference for evaluation. This stage is unit-tested with a mocked model and has
-**not been run on real meetings yet**, so there are no results.
+reference for evaluation.
 
-It needs an OpenAI API key in `OPENAI_API_KEY`:
+First run on the three test meetings (transcripts from `large-v3-turbo` with
+speaker labels). Each cell is decisions / action items.
+
+| Meeting | Human reference | gpt-4o-mini | gpt-5.4-mini |
+|---|---|---|---|
+| ES2004a | 0 / 1 | 0 / 2 | 3 / 2 |
+| IS1009a | 4 / 3 | 0 / 1 | 4 / 4 |
+| TS3003a | 6 / 1 | 0 / 1 | 3 / 3 |
+
+- Every extracted item quoted words that are in the transcript. That does not
+  make the item correct: some are side remarks reported as decisions or tasks.
+- Counts are not accuracy. Matching items against the reference needs a judge,
+  which is the next stage.
+- `gpt-4o-mini` returned no decisions at all. Both models missed reference
+  decisions such as the selling price, stated in the meeting as a given.
+- No meeting states a calendar deadline; `gpt-5.4-mini` reports relative ones
+  such as "the next meeting".
+- Output differs between runs even at temperature 0.
+- Each call took 2 to 4 seconds with 2,500 to 3,500 input tokens.
+
+`gpt-5.4-mini` is the provisional default, pending the judge. The prompt has not
+been tuned; any tuning will use the development meetings.
+
+The command needs an OpenAI API key in `OPENAI_API_KEY`:
 
 ```bash
 uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogue.txt
@@ -143,7 +165,7 @@ uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogu
 - [x] Transcription baseline and WER on one AMI meeting
 - [x] Comparison of several speech-to-text models (WER, speed)
 - [x] Speaker diarization, overlap handling, DER
-- [ ] Structured extraction of decisions and action items
+- [x] Structured extraction of decisions and action items
 - [ ] LLM judge with a rubric, calibrated against human ratings
 - [ ] Streaming mode: time to first token, accuracy loss against offline
 - [ ] Spoken summary (TTS), time to first audio

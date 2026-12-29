@@ -1,0 +1,20 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "seconds": 2.14,
+  "input_tokens": 3443,
+  "output_tokens": 155,
+  "grounded_items": 1,
+  "total_items": 1,
+  "record": {
+    "summary": "The meeting began with introductions and an overview of the project for Real Reaction, focusing on the development of a new remote control. Bart Boet, the project manager, outlined the project phases and roles of team members. A tool training session was conducted to familiarize participants with high-tech tools and the whiteboard. The discussion shifted to project finances, emphasizing the selling price, profit aim, and production costs. Ideas for features of the remote control were shared, including the need for a shockproof design and a battery status display.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "Put the minutes from this meeting in our project folder.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I will put the minutes from this meeting in our project folder."
+      }
+    ]
+  }
+}
