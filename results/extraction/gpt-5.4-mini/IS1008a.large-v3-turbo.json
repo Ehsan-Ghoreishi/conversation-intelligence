@@ -1,0 +1,49 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 2.78,
+  "input_tokens": 3095,
+  "output_tokens": 398,
+  "grounded_items": 6,
+  "total_items": 6,
+  "record": {
+    "summary": "The meeting was an initial project kickoff where the team introduced themselves and clarified roles. There was confusion about the project goal at first, with different people mentioning a remote control, a monitor, and coffee, but the discussion settled on a remote control for television. The group discussed the need for a user-friendly, visually appealing product and agreed that the design, usability, and marketing work would need to be coordinated closely. Sridhar asked for written planning input to take to management and requested that the team keep each other informed.",
+    "decisions": [
+      {
+        "decision": "The project being discussed is a remote control for television.",
+        "decided_by": null,
+        "evidence": "we'll start with the remote control for television then"
+      },
+      {
+        "decision": "The team will keep each other informed by sharing emails, copies, and discussions.",
+        "decided_by": null,
+        "evidence": "let us keep all the emails and all the copies okay share each other okay so you know everybody what's happening"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Provide a project plan in writing by the next meeting.",
+        "owner": "Ed",
+        "deadline": "by the next meeting",
+        "evidence": "by next meeting okay that would be great"
+      },
+      {
+        "task": "Come up with the functional design and discuss it with Ed.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "come up with the functional design and uh to discuss with ad okay"
+      },
+      {
+        "task": "Interact with Christine more and come up with a sales plan including the technical aspects.",
+        "owner": "Ed",
+        "deadline": null,
+        "evidence": "you need to interact with the christine more and within her team okay who is using the functional design or technical design okay and uh you need to come up with some kind of plan okay how you are going to do the your sales plan okay"
+      },
+      {
+        "task": "Get back to Sridhar on who else should contribute to the plan.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "okay i'll get back to you on that thank"
+      }
+    ]
+  }
+}

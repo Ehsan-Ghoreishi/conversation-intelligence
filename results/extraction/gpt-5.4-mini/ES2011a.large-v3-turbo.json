@@ -1,0 +1,47 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 3.74,
+  "input_tokens": 3497,
+  "output_tokens": 502,
+  "grounded_items": 4,
+  "total_items": 6,
+  "record": {
+    "summary": "The meeting was a kickoff for a remote control design project, with introductions and a brief overview of the agenda. The group brainstormed desired features for the remote, including being easy to find, having a call or signal function, being hand-sized, having fewer buttons, possibly using a screen, and having a good tactile feel. They also discussed design goals such as being water-resistant, strong, and easy to use, while keeping budget and price targets in mind. The meeting ended with a plan to continue developing ideas and to meet again in 30 minutes.",
+    "decisions": [
+      {
+        "decision": "The remote control should be designed to be water-resistant, strong, and furry.",
+        "decided_by": "Speaker 1",
+        "evidence": "So I'm thinking we should design a remote control that's water -resistant, strong, and furry."
+      },
+      {
+        "decision": "The remote control should have a call or signal feature to help users find it.",
+        "decided_by": "group decision",
+        "evidence": "So, you should have a call button on your television to be able to find your remote control."
+      },
+      {
+        "decision": "The remote control should be hand-sized and not huge.",
+        "decided_by": "group decision",
+        "evidence": "Hand -sized.\nNot huge,"
+      },
+      {
+        "decision": "The remote control should have fewer buttons and may use a screen to keep functions accessible.",
+        "decided_by": "group decision",
+        "evidence": "I also think, though, that it shouldn't have too many buttons, because I hate that when they have too many buttons.\nWhat if... It might be a little fancy, but what if it had, like, a little screen, so it has less buttons, but it still has all the functions?"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into the working design, including the screen and related ideas discussed.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "the industrial design, what does that stand for? Yeah. Yeah. Um, it's going to be looking more into the working design, so I guess you'd be looking at about some of the things we discussed about screen and, um, that sort of thing."
+      },
+      {
+        "task": "Come up with some new ideas for the next meeting.",
+        "owner": "group",
+        "deadline": "in another 30 minutes",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting, which will be in another 30 minutes."
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "seconds": 2.61,
+  "input_tokens": 3739,
+  "output_tokens": 181,
+  "grounded_items": 2,
+  "total_items": 2,
+  "record": {
+    "summary": "The meeting focused on the design and specifications for a new remote control. Participants discussed the functional, conceptual, and detailed design phases, emphasizing user-friendliness and market trends. They brainstormed features, including usability for various demographics and potential pricing strategies. The meeting concluded with action items for further development and research.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "Make a calculation about how many remote controls need to be sold to make a profit of 50 million euros.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "can someone make a calculation about how many we have to sell these to make 50 million"
+      },
+      {
+        "task": "Prepare user requirements specification considering user needs and market standards.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "the user requirements specification do i need to think as a user as uh uh only the looks and uh what you want to do with it"
+      }
+    ]
+  }
+}

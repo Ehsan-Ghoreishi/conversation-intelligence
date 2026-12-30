@@ -1,0 +1,32 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "seconds": 3.33,
+  "input_tokens": 3097,
+  "output_tokens": 186,
+  "grounded_items": 3,
+  "total_items": 3,
+  "record": {
+    "summary": "The meeting focused on the initiation of a new project involving the design and marketing of a remote control. Team members discussed their roles, the project's goals, and the need for a functional and technical design. Key points included the importance of user-friendly design and collaboration between the design and marketing teams to ensure the product meets market needs.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "Provide a project plan by the next meeting.",
+        "owner": null,
+        "deadline": "by next meeting",
+        "evidence": "certainly by the next meeting"
+      },
+      {
+        "task": "Submit a functional design and technical design along with budget and timeline.",
+        "owner": null,
+        "deadline": "in two weeks",
+        "evidence": "then do you think um two weeks is a is close enough"
+      },
+      {
+        "task": "Keep Ed in the loop regarding discussions and documents.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "we can cc him on any discussions or documents that are passed"
+      }
+    ]
+  }
+}
