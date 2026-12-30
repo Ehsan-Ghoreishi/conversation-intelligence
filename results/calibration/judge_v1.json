@@ -1,0 +1,326 @@
+{
+  "model": "gpt-5.4",
+  "rubric": "v1",
+  "verdicts": {
+    "q01": {
+      "reason": "Speaker 0 explicitly asks, \"can someone make a calculation about how many we have to sell these to make 50 million,\" which assigns follow-up work after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q02": {
+      "reason": "Abby assigns the industrial designer to look more into the working design, specifically mentioning the screen and the physical way it looks, which matches this as follow-up work after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q03": {
+      "reason": "The project manager says everyone will get instructions to work with, there will be individual work before the next meeting, and they should return in 30 minutes with designs or ideas for the remote control, so this is a supported follow-up task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q04": {
+      "reason": "No extracted decision or task matches the reference because nothing was extracted.",
+      "covered": false
+    },
+    "q05": {
+      "reason": "The transcript explicitly states 'this thing we are gonna design is a new remote control' and that it 'should be original trendy and of course user-friendly,' which supports the content, but this is a project brief/requirement rather than a choice the team settled during the meeting.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q06": {
+      "reason": "They discussed fold-open and square designs, and Speaker 0 tentatively suggested keeping it like a normal square remote because fold-open might be hard and weaker, but the group did not clearly settle this as a final choice.",
+      "supported": false,
+      "correct_type": false
+    },
+    "q07": {
+      "reason": "The extracted item about looking into the working design overlaps with researching the working design, but it omits the key responsibility and the components portion of the reference action item.",
+      "covered": false
+    },
+    "q08": {
+      "reason": "Bart states as the project aim that they are working on a new remote control and that it must be original, trendy, and user-friendly, which supports the content, but this is presented as project context rather than a choice the meeting newly settled.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q09": {
+      "reason": "No extracted decision mentions discussing the three experts\u2019 design plans at the next meeting, so the reference decision is not represented.",
+      "covered": false
+    },
+    "q10": {
+      "reason": "Speaker 0 explicitly asks, 'can someone make a calculation about how many we have to sell these to make 50 million,' which supports the claimed follow-up work, though no specific owner is assigned.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q11": {
+      "reason": "They discuss needing to remember a $12.50 build budget and say they can probably find out costs on the internet, but no specific person is assigned or clearly expected to do this after the meeting.",
+      "supported": false,
+      "correct_type": true
+    },
+    "q12": {
+      "reason": "Speaker 0 explicitly says, after discussing using infrared, 'that's something we have to find out,' which assigns follow-up work to the team after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q13": {
+      "reason": "Bart explicitly says twice that he will put the minutes from this meeting in the project folder, which assigns real follow-up work after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q14": {
+      "reason": "The transcript explicitly states as a design point that 'the on off button must be on top' and discusses keeping basic, frequently used buttons in standard places, but this is presented as suggestions in discussion rather than a clearly settled choice.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q15": {
+      "reason": "None of the extracted items mentions the decision to first work on a functional design of the device; they discuss the project topic and communication practices instead.",
+      "covered": false
+    },
+    "q16": {
+      "reason": "Sarah states, \"we're all going to go off and do our individual things\" before coming back for the next meeting, which indicates an agreed next step rather than a mere suggestion.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q17": {
+      "reason": "None of the extracted items mention focusing on an international market; they discuss product design, document storage, and meeting logistics instead.",
+      "covered": false
+    },
+    "q18": {
+      "reason": "Christine asks whether other people will contribute to the plan, Sridhar says to let him know who she needs from marketing, technical, or administration, and Christine replies, \"okay i'll get back to you on that,\" which is a clear follow-up task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q19": {
+      "reason": "Sarah says, \"we're all going to go off and do our individual things\" before coming back for the next meeting, which assigns follow-up work after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q20": {
+      "reason": "The transcript says the work will be individual before the next meeting and assigns roles-specific tasks (e.g., working/functional design and marketing requirements), so participants are expected to do design work afterward.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q21": {
+      "reason": "One extracted item matches the reference by stating that user requirement specifications should be developed, explicitly including friendliness.",
+      "covered": true
+    },
+    "q22": {
+      "reason": "Speaker 0 assigns the marketing manager to prepare user requirement specifications, explicitly mentioning friendliness and justifying the given price by having sufficient features, which is follow-up work after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q23": {
+      "reason": "They explicitly agree that the remote should not have too many buttons, and discuss using a screen as a possible way to keep functions while reducing buttons, but they do not settle it as a final choice.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q24": {
+      "reason": "The extracted item about submitting a functional design matches the reference task that the Industrial Designer will prepare an initial functional design, despite adding extra deliverables.",
+      "covered": true
+    },
+    "q25": {
+      "reason": "No extracted decision is present, so none can match the reference decision that the remote will control multiple devices.",
+      "covered": false
+    },
+    "q26": {
+      "reason": "At the end, Bart explicitly says they will finish the meeting, everyone can work on their own projects, and they will meet again in about half an hour, which is a settled next step rather than just a suggestion.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q27": {
+      "reason": "No extracted decision or task matches the reference because nothing was extracted.",
+      "covered": false
+    },
+    "q28": {
+      "reason": "None of the extracted items matches the specific task that the User Interface Designer will research the technical functions; they only mention general design review and brainstorming.",
+      "covered": false
+    },
+    "q29": {
+      "reason": "None of the extracted items mention the production-cost cap of 12.50 Euro or an equivalent cost-limit decision.",
+      "covered": false
+    },
+    "q30": {
+      "reason": "Speaker 1 explicitly requests that Agnes and Christine keep Ed informed and Agnes agrees they can cc him on discussions or documents, which is a clear follow-up task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q31": {
+      "reason": "Speaker 0 explicitly tells the group they can put things in the project map folder and later refers to an existing document in the folder, which supports this as a follow-up task for the team.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q32": {
+      "reason": "Sarah states the remote should be accessible and usable by all age groups and that the market range is international, but this is presented as project requirements/background rather than a choice the meeting newly settled.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q33": {
+      "reason": "The transcript includes a tentative suggestion that Sarah could pull the notes up or put them in the shared folder and that they could refer back to them later, but no one is assigned to do this as a concrete follow-up task.",
+      "supported": false,
+      "correct_type": false
+    },
+    "q34": {
+      "reason": "The project manager asks Ed for some kind of project plan and Ed agrees he can provide it by the next meeting, which is a clear follow-up task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q35": {
+      "reason": "None of the extracted decisions mention the company\u2019s goal of making fifty million Euro; they discuss remote-control features and a meeting time instead.",
+      "covered": false
+    },
+    "q36": {
+      "reason": "They discuss that it should be \u201chand-sized\u201d and \u201cnot huge,\u201d but this is only part of brainstorming and no final choice is settled.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q37": {
+      "reason": "The transcript says role details and tasks 'will be all worked out in other meetings,' but this is a general statement about future discussion, not a specific post-meeting task assigned to someone.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q38": {
+      "reason": "Bart explicitly says twice that he will put the minutes from this meeting in the project folder, which is a concrete follow-up task after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q39": {
+      "reason": "Near the end, Speaker 0 tells Speaker 3 to focus on user needs and market norms for the next meeting, and Speaker 3 says they already wrote some ideas down, indicating this is assigned follow-up work.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q40": {
+      "reason": "The manager explicitly says to 'keep all the emails and all the copies' and 'share each other' so everyone knows what's happening, which indicates the group agreed on this communication approach.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q41": {
+      "reason": "The transcript explicitly says everyone has to remember the budget and consider materials cost when designing, which is an expected task after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q42": {
+      "reason": "The extracted decisions explicitly state that the remote will be a universal remote control for multiple devices, matching the reference decision.",
+      "covered": true
+    },
+    "q43": {
+      "reason": "None of the extracted items mention researching user requirements; they focus on design details and component costs instead.",
+      "covered": false
+    },
+    "q44": {
+      "reason": "Abby explicitly assigns the industrial design role to look more into the working design, including things like the screen and related ideas, for the next meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q45": {
+      "reason": "The team explicitly resolves confusion between coffee, a monitor, and a remote control when Speaker 3 says they will start with the remote control for television, and the rest of the discussion proceeds on that basis, so this is a settled choice.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q46": {
+      "reason": "The transcript explicitly says there is a shared project documents folder for documents and Bart states twice that he will put the minutes from the meeting in the project folder, but this is not really a settled decision so much as an informational/process statement.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q47": {
+      "reason": "None of the extracted items mention preparing for the functional design meeting about the product\u2019s components and functions, so the reference action item is not captured.",
+      "covered": false
+    },
+    "q48": {
+      "reason": "The group explicitly agrees to 'just say it's a universal remote' and discusses it as working for TV, VCR, DVD player, and everything, so this is supported and it is a settled choice rather than a mere suggestion.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q49": {
+      "reason": "None of the extracted items mention the Marketing Expert or researching user requirements; they instead discuss design review and generating ideas.",
+      "covered": false
+    },
+    "q50": {
+      "reason": "No extracted item mentions adding a locator to help find a lost remote, so the reference decision is not represented.",
+      "covered": false
+    },
+    "q51": {
+      "reason": "This was proposed and agreed with by several speakers as an idea for the design, but the meeting did not clearly settle it as a final choice.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q52": {
+      "reason": "The project manager explicitly asks Christine to provide in writing the functional and technical design, needed people, timeframe, initial budget, and market plan, and accepts her proposed deadline of about two weeks, so this is a supported post-meeting task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q53": {
+      "reason": "Sarah says, \"we're all going to go off and do our individual things\" after describing the functional, conceptual, and detailed design work, which assigns follow-up work before the next meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q54": {
+      "reason": "Speaker 0 explicitly assigns Speaker 3/marketing expert to work on the user requirements specification by considering what users want and what is normal in the market for the next meeting, so this is supported and it is a real post-meeting task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q55": {
+      "reason": "Ed is explicitly asked to provide some kind of project plan, and he agrees he can do so by the next meeting, which is a clear follow-up task after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q56": {
+      "reason": "No extracted decision is present, so none can match the reference decision that the remote will be shockproof.",
+      "covered": false
+    },
+    "q57": {
+      "reason": "They discussed this as one possible idea for the remote and said the exact signal type could be decided later, but the meeting did not clearly settle on adopting it.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q58": {
+      "reason": "This was floated jokingly by Speaker 1 (\u201cI\u2019m thinking we should design a remote control that\u2019s water-resistant, strong, and furry\u201d) and immediately treated as banter, with later discussion only loosely revisiting water-resistance and tactile feel, so it was not a settled choice.",
+      "supported": false,
+      "correct_type": false
+    },
+    "q59": {
+      "reason": "The project manager explicitly says the next step is to \"come up with the functional design\" and to \"discuss with Ed,\" making this a real follow-up task, though the owner is not sharply assigned.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q60": {
+      "reason": "They discussed and liked the idea of a call/signal feature for finding the remote, but it remained brainstorming without a settled choice.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q61": {
+      "reason": "The transcript only says Sarah thinks she\u2019d be able to pull materials up or put them in the shared folder, but no one assigns or agrees on a follow-up task specifically to upload the selling price and production costs.",
+      "supported": false,
+      "correct_type": false
+    },
+    "q62": {
+      "reason": "Betsy explicitly says the industrial designer should have a working design ready when they come back in 30 minutes, making this a real post-meeting task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q63": {
+      "reason": "Speaker 0 explicitly states, 'the next meeting will be in 30 minutes,' which supports the item, but this is scheduling information rather than a settled choice among alternatives, so it is not really a decision.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q64": {
+      "reason": "The extracted item \"Come up with the functional design and discuss it with Ed\" matches the reference task of preparing an initial functional design, despite adding an extra discussion step.",
+      "covered": true
+    },
+    "q65": {
+      "reason": "They discuss disliking remotes with many tiny buttons and suggest keeping main functions on the front with extra functions hidden behind a section or menu, but this is presented as an idea rather than a settled choice.",
+      "supported": true,
+      "correct_type": false
+    },
+    "q66": {
+      "reason": "The manager explicitly tells Ed to interact more with Christine and to provide a sales plan that includes the technical input from her team, which is a clear follow-up task.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q67": {
+      "reason": "Near the end Abby says they have some initial ideas everyone can look into and 'come up with some new ones for the next meeting,' which assigns follow-up work after the meeting.",
+      "supported": true,
+      "correct_type": true
+    },
+    "q68": {
+      "reason": "One extracted decision matches the reference by stating the remote should include a sensor-based locating signal to help find it when lost or hidden.",
+      "covered": true
+    }
+  }
+}

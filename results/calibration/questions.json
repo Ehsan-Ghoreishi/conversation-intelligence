@@ -1,0 +1,736 @@
+[
+  {
+    "id": "q01",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Make a calculation about how many remote controls must be sold to make 50 million euros profit.",
+    "evidence": "so can someone make a calculation about how many we have to sell these to make 50 million"
+  },
+  {
+    "id": "q02",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Look into the working design aspects discussed, including the screen and physical appearance of the remote control.",
+    "evidence": "The industrial design, what does that stand for? Yeah. Yeah. Um, it's going to be looking more into the working design, so I guess you'd be looking at about some of the things we discussed about screen and, um, that sort of thing."
+  },
+  {
+    "id": "q03",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Review the project instructions and come back with ideas for the remote control.",
+    "evidence": "you will get specific um instructions for that"
+  },
+  {
+    "id": "q04",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "Company aims to profit fifty million Euro.",
+    "extracted": []
+  },
+  {
+    "id": "q05",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The team will design a new remote control that is original, trendy, and user-friendly.",
+    "evidence": "this thing we are gonna design is a new remote control should be original trendy and of course user -friendly"
+  },
+  {
+    "id": "q06",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should remain a normal square remote control rather than a fold-open design.",
+    "evidence": "i think yeah we have to close this uh to finish this meeting so okay just some more things we have uh another 30 minutes so then we're going to meet again so you know what you have to do"
+  },
+  {
+    "id": "q07",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The Industrial Designer will research the working design and components.",
+    "extracted": [
+      "Look into the working design, including the screen and related ideas discussed.",
+      "Come up with some new ideas for the next meeting."
+    ]
+  },
+  {
+    "id": "q08",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The team will work on a new remote control that is original, trendy, and user-friendly.",
+    "evidence": "Our project aim is, as you can see, a new remote control. It has to be original, trendy, and user-friendly."
+  },
+  {
+    "id": "q09",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The group will discuss the design plans of the three experts at the next meeting.",
+    "extracted": []
+  },
+  {
+    "id": "q10",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Make a calculation about how many remote controls need to be sold to make a profit of 50 million euros.",
+    "evidence": "can someone make a calculation about how many we have to sell these to make 50 million"
+  },
+  {
+    "id": "q11",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Research the cost of materials and components for the remote control.",
+    "evidence": "Well, some... We can find out, probably on the internet. I'll watch it."
+  },
+  {
+    "id": "q12",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Find out whether infrared can be included without exceeding the production costs.",
+    "evidence": "And we can maybe see if we can do something with infrared. But I don't know if that will exceed the production costs. So, that's something we have to find out, I think."
+  },
+  {
+    "id": "q13",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Put the minutes from this meeting in our project folder.",
+    "evidence": "I will put the minutes from this meeting in our project folder."
+  },
+  {
+    "id": "q14",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The on/off button should be on top and the basic buttons should be in usual places.",
+    "evidence": "the the on off button must be on top yeah it has to lay good in the hand"
+  },
+  {
+    "id": "q15",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The group will first work on a functional design of the device.",
+    "extracted": [
+      "The project being discussed is a remote control for television.",
+      "The team will keep each other informed by sharing emails, copies, and discussions."
+    ]
+  },
+  {
+    "id": "q16",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The team will go off and do their individual work before the next meeting.",
+    "evidence": "we're all going to go off and do our individual things"
+  },
+  {
+    "id": "q17",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The focus will be on an international market.",
+    "extracted": [
+      "The team will work on a new remote control that is original, trendy, and user-friendly.",
+      "The meeting will use the project folder for documents and Bart will put the minutes there.",
+      "The team will finish the meeting and continue working on their own projects, then meet again in about half an hour."
+    ]
+  },
+  {
+    "id": "q18",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Get back to Sridhar on who else should contribute to the plan.",
+    "evidence": "okay i'll get back to you on that thank"
+  },
+  {
+    "id": "q19",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Do individual work on the remote control project before the next meeting.",
+    "evidence": "we're all going to go off and do our individual things"
+  },
+  {
+    "id": "q20",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Each participant will work on their respective design concepts for the remote control before the next meeting.",
+    "evidence": "you will get instructions to work with and if you have any questions"
+  },
+  {
+    "id": "q21",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The marketing manager will look for user requirement specifications such as friendliness",
+    "extracted": [
+      "Prepare the working design for the remote control.",
+      "Come up with user requirement specifications, including friendliness and price justification.",
+      "Review the project instructions and come back with ideas for the remote control.",
+      "Think about the budget and materials cost when designing the remote control."
+    ]
+  },
+  {
+    "id": "q22",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Come up with user requirement specifications, including friendliness and price justification.",
+    "evidence": "the marketing manager is coming up with some user requirement specification like friendliness and what we just discussed in general that would be your idea"
+  },
+  {
+    "id": "q23",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should have fewer buttons and may use a screen to keep functions accessible.",
+    "evidence": "I also think, though, that it shouldn't have too many buttons, because I hate that when they have too many buttons.\nWhat if... It might be a little fancy, but what if it had, like, a little screen, so it has less buttons, but it still has all the functions?"
+  },
+  {
+    "id": "q24",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The Industrial Designer will prepare an initial functional design.",
+    "extracted": [
+      "Provide a project plan by the next meeting.",
+      "Submit a functional design and technical design along with budget and timeline.",
+      "Keep Ed in the loop regarding discussions and documents."
+    ]
+  },
+  {
+    "id": "q25",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The remote will be able to control multiple devices.",
+    "extracted": []
+  },
+  {
+    "id": "q26",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The team will finish the meeting and continue working on their own projects, then meet again in about half an hour.",
+    "evidence": "Then I'll meet you in about half an hour, I think."
+  },
+  {
+    "id": "q27",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "It should be compact, multi-functional, different in shape/color/material.",
+    "extracted": []
+  },
+  {
+    "id": "q28",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The User Interface Designer will research the technical functions.",
+    "extracted": [
+      "Look into the working design, including the screen and related ideas discussed.",
+      "Come up with some new ideas for the next meeting."
+    ]
+  },
+  {
+    "id": "q29",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The production cost cannot exceed 12.50 Euro.",
+    "extracted": [
+      "The team will work on a new remote control that is original, trendy, and user-friendly.",
+      "The meeting will use the project folder for documents and Bart will put the minutes there.",
+      "The team will finish the meeting and continue working on their own projects, then meet again in about half an hour."
+    ]
+  },
+  {
+    "id": "q30",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Keep Ed in the loop regarding discussions and documents.",
+    "evidence": "we can cc him on any discussions or documents that are passed"
+  },
+  {
+    "id": "q31",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Put the work in the project map folder.",
+    "evidence": "you can put uh things in the the project uh map folder yes fuller okay"
+  },
+  {
+    "id": "q32",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should be user-friendly for all age groups and aimed at an international market.",
+    "evidence": "it's got to be accessible and usable by sort of all age groups"
+  },
+  {
+    "id": "q33",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Put the notes in the shared folder or refer back to them later.",
+    "evidence": "I'd be able to pull it up or put it in the shared folder or something."
+  },
+  {
+    "id": "q34",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Provide a project plan in writing by the next meeting.",
+    "evidence": "by next meeting okay that would be great"
+  },
+  {
+    "id": "q35",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "Company aims to profit fifty million Euro.",
+    "extracted": [
+      "The team will design a new remote control that is original, trendy, and user-friendly.",
+      "The remote control should be multi-functional and control household machines beyond just the TV.",
+      "The remote control should have a sensor-based signal to help locate it when it is hidden in a dark spot.",
+      "The next meeting will be in 30 minutes."
+    ]
+  },
+  {
+    "id": "q36",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should be hand-sized and not huge.",
+    "evidence": "Hand -sized.\nNot huge,"
+  },
+  {
+    "id": "q37",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Work out the project in later meetings.",
+    "evidence": "But that will be all worked out in other meetings."
+  },
+  {
+    "id": "q38",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Put the minutes from this meeting in the project folder.",
+    "evidence": "I will put the minutes from this meeting in our project folder."
+  },
+  {
+    "id": "q39",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Write down ideas about what is needed on the remote control from a user perspective and what is normal in the market.",
+    "evidence": "just if you you have to know if it's for a tv a dvd player all the things okay also from a user but yeah there's also about strength everything else yeah no maybe not not uh not strength that's not that's something for for technical yeah that's not for you okay just if what's in the market what's normal uh what kind of do you want to do with"
+  },
+  {
+    "id": "q40",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The team will keep each other informed by sharing emails, copies, and discussions.",
+    "evidence": "let us keep all the emails and all the copies okay share each other okay so you know everybody what's happening"
+  },
+  {
+    "id": "q41",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Think about the budget and materials cost when designing the remote control.",
+    "evidence": "we all have to think about when we design this thing um selling price is supposed to be 25 euro profit aim for the company is 50 million euro the market range unlimited meaning international okay and the production cost should not exceed hopefully it should be less than 12 50 euro"
+  },
+  {
+    "id": "q42",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The group decided to make the remote a universal remote.",
+    "extracted": [
+      "The remote control will be treated as a universal remote control for TV, VCR, DVD player and other devices.",
+      "The remote control should remain a normal square remote control rather than a fold-open design.",
+      "The on/off button should be on top and the basic buttons should be in usual places."
+    ]
+  },
+  {
+    "id": "q43",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The Marketing Expert will research user requirements.",
+    "extracted": [
+      "Look into the working design aspects discussed, including the screen and physical appearance of the remote control.",
+      "Research the cost of materials and components for the remote control."
+    ]
+  },
+  {
+    "id": "q44",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Look into the working design, including the screen and related ideas discussed.",
+    "evidence": "the industrial design, what does that stand for? Yeah. Yeah. Um, it's going to be looking more into the working design, so I guess you'd be looking at about some of the things we discussed about screen and, um, that sort of thing."
+  },
+  {
+    "id": "q45",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The project being discussed is a remote control for television.",
+    "evidence": "we'll start with the remote control for television then"
+  },
+  {
+    "id": "q46",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The meeting will use the project folder for documents and Bart will put the minutes there.",
+    "evidence": "I will put the minutes from this meeting in our project folder."
+  },
+  {
+    "id": "q47",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The group will prepare for the functional design meeting to discuss the components and functions of the product.",
+    "extracted": [
+      "Do individual work on the remote control project before the next meeting.",
+      "Put the notes in the shared folder or refer back to them later."
+    ]
+  },
+  {
+    "id": "q48",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control will be treated as a universal remote control for TV, VCR, DVD player and other devices.",
+    "evidence": "so we just say just say it's a universal remote yeah okay"
+  },
+  {
+    "id": "q49",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The Marketing Expert will research user requirements.",
+    "extracted": [
+      "Look into the working design, including the screen and related ideas discussed.",
+      "Come up with some new ideas for the next meeting."
+    ]
+  },
+  {
+    "id": "q50",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "Have a locator to help find the remote when it is lost.",
+    "extracted": []
+  },
+  {
+    "id": "q51",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should be multi-functional and control household machines beyond just the TV.",
+    "evidence": "it should be a multi -functional uh gadget that would uh control all your household uh uh machines basically"
+  },
+  {
+    "id": "q52",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Submit a functional design and technical design along with budget and timeline.",
+    "evidence": "then do you think um two weeks is a is close enough"
+  },
+  {
+    "id": "q53",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Conduct individual work on the remote control design before the next meeting.",
+    "evidence": "we're all going to go off and do our individual things."
+  },
+  {
+    "id": "q54",
+    "split": "dev",
+    "meeting": "TS3004a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Prepare user requirements specification considering user needs and market standards.",
+    "evidence": "the user requirements specification do i need to think as a user as uh uh only the looks and uh what you want to do with it"
+  },
+  {
+    "id": "q55",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Provide a project plan by the next meeting.",
+    "evidence": "certainly by the next meeting"
+  },
+  {
+    "id": "q56",
+    "split": "test",
+    "meeting": "TS3003a",
+    "model": "gpt-4o-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "The remote will be shockproof.",
+    "extracted": []
+  },
+  {
+    "id": "q57",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should have a sensor-based signal to help locate it when it is hidden in a dark spot.",
+    "evidence": "it has a sensor and it gives out a signal whether that be a light signal or a beep"
+  },
+  {
+    "id": "q58",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should be designed to be water-resistant, strong, and furry.",
+    "evidence": "So I'm thinking we should design a remote control that's water -resistant, strong, and furry."
+  },
+  {
+    "id": "q59",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Come up with the functional design and discuss it with Ed.",
+    "evidence": "come up with the functional design and uh to discuss with ad okay"
+  },
+  {
+    "id": "q60",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The remote control should have a call or signal feature to help users find it.",
+    "evidence": "So, you should have a call button on your television to be able to find your remote control."
+  },
+  {
+    "id": "q61",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-4o-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Pull up the selling price and production costs in the shared folder.",
+    "evidence": "I think that I'd be able to pull it up or put it in the shared folder or something."
+  },
+  {
+    "id": "q62",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Prepare the working design for the remote control.",
+    "evidence": "who is this the industrial designer yeah that's you"
+  },
+  {
+    "id": "q63",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The next meeting will be in 30 minutes.",
+    "evidence": "the next meeting will be in 30 minutes"
+  },
+  {
+    "id": "q64",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "action item",
+    "text": "The Industrial Designer will prepare an initial functional design.",
+    "extracted": [
+      "Provide a project plan in writing by the next meeting.",
+      "Come up with the functional design and discuss it with Ed.",
+      "Interact with Christine more and come up with a sales plan including the technical aspects.",
+      "Get back to Sridhar on who else should contribute to the plan."
+    ]
+  },
+  {
+    "id": "q65",
+    "split": "test",
+    "meeting": "ES2004a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "decision",
+    "text": "The design should avoid too many tiny buttons and instead use a simpler layout with main functions visible and extra functions tucked away.",
+    "evidence": "I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do"
+  },
+  {
+    "id": "q66",
+    "split": "dev",
+    "meeting": "IS1008a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Interact with Christine more and come up with a sales plan including the technical aspects.",
+    "evidence": "you need to interact with the christine more and within her team okay who is using the functional design or technical design okay and uh you need to come up with some kind of plan okay how you are going to do the your sales plan okay"
+  },
+  {
+    "id": "q67",
+    "split": "dev",
+    "meeting": "ES2011a",
+    "model": "gpt-5.4-mini",
+    "type": "item",
+    "kind": "action item",
+    "text": "Come up with some new ideas for the next meeting.",
+    "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting, which will be in another 30 minutes."
+  },
+  {
+    "id": "q68",
+    "split": "test",
+    "meeting": "IS1009a",
+    "model": "gpt-5.4-mini",
+    "type": "coverage",
+    "kind": "decision",
+    "text": "Have a locator to help find the remote when it is lost.",
+    "extracted": [
+      "The team will design a new remote control that is original, trendy, and user-friendly.",
+      "The remote control should be multi-functional and control household machines beyond just the TV.",
+      "The remote control should have a sensor-based signal to help locate it when it is hidden in a dark spot.",
+      "The next meeting will be in 30 minutes."
+    ]
+  }
+]
