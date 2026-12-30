@@ -167,7 +167,8 @@ rubric (`meeting_intel/judge/rubric.py`): is the item supported by the
 transcript, is it really a decision or an action item, and which of the human
 reference items are covered.
 
-To calibrate it, a person rates 68 randomly ordered questions without seeing the
+To calibrate it, a person rates randomly ordered questions (68 in total, at
+least the first 25) without seeing the
 extracting model or the judge's verdict. Questions from the development meetings
 are used to revise the rubric; questions from the test meetings are held out to
 report agreement and Cohen's kappa.
