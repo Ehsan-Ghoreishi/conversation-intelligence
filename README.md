@@ -160,6 +160,33 @@ The command needs an OpenAI API key in `OPENAI_API_KEY`:
 uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogue.txt
 ```
 
+## LLM judge
+
+A second, larger model (`gpt-5.4`) grades the extracted items against a written
+rubric (`meeting_intel/judge/rubric.py`): is the item supported by the
+transcript, is it really a decision or an action item, and which of the human
+reference items are covered.
+
+To calibrate it, a person rates 68 randomly ordered questions without seeing the
+extracting model or the judge's verdict. Questions from the development meetings
+are used to revise the rubric; questions from the test meetings are held out to
+report agreement and Cohen's kappa.
+
+**The human ratings are not in yet, so the judge is uncalibrated** and its
+verdicts should not be read as quality scores.
+
+```bash
+uv run python -m meeting_intel.judge.sample
+```
+
+```bash
+uv run python -m meeting_intel.judge.run
+```
+
+```bash
+uv run python -m meeting_intel.judge.agreement
+```
+
 ## Roadmap
 
 - [x] Transcription baseline and WER on one AMI meeting
