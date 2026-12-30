@@ -23,7 +23,9 @@ def test_skipped_questions_are_left_out() -> None:
     questions = [{"id": "q1", "split": "dev"}, {"id": "q2", "split": "dev"}]
     judge = {"q1": {"covered": True}, "q2": {"covered": False}}
 
-    report = compare(questions, judge, {"q1": {"covered": True}})
+    report = compare(
+        questions, judge, {"q1": {"covered": True}, "q2": {"covered": None}}
+    )
 
     assert report["dev"]["covered"]["n"] == 1
 

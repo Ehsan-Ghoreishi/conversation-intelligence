@@ -23,13 +23,15 @@ def cohen_kappa(first: list[bool], second: list[bool]) -> float | None:
 def compare(
     questions: list[dict[str, str]],
     judge: dict[str, dict[str, bool]],
-    human: dict[str, dict[str, bool]],
+    human: dict[str, dict[str, bool | None]],
 ) -> dict[str, dict[str, dict[str, float | None]]]:
     """Group by split and criterion; questions the human skipped are left out."""
     pairs: dict[tuple[str, str], list[tuple[bool, bool]]] = {}
     for question in questions:
         labels = human.get(question["id"], {})
         for criterion, label in labels.items():
+            if label is None:  # the rater was unsure
+                continue
             key = (question["split"], criterion)
             pairs.setdefault(key, []).append((judge[question["id"]][criterion], label))
 
