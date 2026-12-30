@@ -1,0 +1,26 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 10.95,
+  "input_tokens": 3497,
+  "output_tokens": 752,
+  "grounded_items": 2,
+  "total_items": 2,
+  "record": {
+    "summary": "This kickoff meeting introduced the team roles and the project aim of creating an original, trendy, user-friendly remote control. The group discussed functional, conceptual and detailed design considerations, then brainstormed early ideas such as making the remote easy to find, limiting the number of buttons, using a screen or TV interface, and improving tactile feel. They also reviewed target selling price and profit goals. The meeting ended with a plan to continue in another 30 minutes after looking into the initial ideas and bringing new ones.",
+    "decisions": [
+      {
+        "decision": "The next meeting will be in another 30 minutes.",
+        "decided_by": "Speaker 1",
+        "evidence": "the next meeting, which will be in another 30 minutes"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into the initial ideas and come up with new ones for the next meeting.",
+        "owner": "all",
+        "deadline": "the next meeting, which will be in another 30 minutes",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting, which will be in another 30 minutes."
+      }
+    ]
+  }
+}

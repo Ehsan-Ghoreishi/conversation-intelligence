@@ -4,11 +4,11 @@ import os
 import time
 from dataclasses import dataclass
 
-from openai import OpenAI
+from openai import OpenAI, omit
 
 from meeting_intel.extraction.schemas import MeetingRecord
 
-DEFAULT_MODEL = os.environ.get("LLM_MODEL", "gpt-5.4-mini")
+DEFAULT_MODEL = os.environ.get("LLM_MODEL", "gpt-5.5")
 
 INSTRUCTIONS = """You record the outcome of a work meeting.
 
@@ -33,6 +33,10 @@ class Extraction:
     output_tokens: int
 
 
+# Newer reasoning models reject the temperature parameter.
+ACCEPTS_TEMPERATURE = ("gpt-4", "gpt-5.4")
+
+
 def extract(dialogue: str, client: OpenAI, model: str = DEFAULT_MODEL) -> Extraction:
     started = time.perf_counter()
     response = client.responses.parse(
@@ -40,7 +44,7 @@ def extract(dialogue: str, client: OpenAI, model: str = DEFAULT_MODEL) -> Extrac
         instructions=INSTRUCTIONS,
         input=dialogue,
         text_format=MeetingRecord,
-        temperature=0,
+        temperature=0 if model.startswith(ACCEPTS_TEMPERATURE) else omit,
     )
     record = response.output_parsed
     if record is None:

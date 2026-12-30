@@ -1,0 +1,20 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 11.25,
+  "input_tokens": 3196,
+  "output_tokens": 722,
+  "grounded_items": 1,
+  "total_items": 1,
+  "record": {
+    "summary": "Sarah introduced the team\u2019s first meeting, the agenda, and the project brief for developing an original, trendy, user-friendly remote control for an international market. The group did a short whiteboard exercise to get used to the tools and introduce themselves through favourite animals. They reviewed financial constraints, including a 25 euro selling price, 12.50 euro production cost, and a 50 million euro profit aim. They discussed experiences with existing remote controls and explored possible design ideas such as fewer buttons, LCD menus, basic physical controls, larger print, and flip-top formats, but did not settle on a product design.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "Everyone is expected to go off and do their individual work before returning for the next meeting.",
+        "owner": "we all",
+        "deadline": null,
+        "evidence": "we're all going to go off and do our individual things I think that's probably about it and then we'll come back in the 80s"
+      }
+    ]
+  }
+}

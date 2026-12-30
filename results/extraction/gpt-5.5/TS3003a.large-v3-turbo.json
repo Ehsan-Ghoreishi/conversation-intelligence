@@ -1,0 +1,43 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 11.73,
+  "input_tokens": 3441,
+  "output_tokens": 877,
+  "grounded_items": 5,
+  "total_items": 5,
+  "record": {
+    "summary": "The meeting opened with introductions and a kickoff presentation for the Real Reaction remote-control project. Bart explained the project aim, roles, phases, shared document folder, and smart-board/whiteboard tools, followed by a short drawing exercise to train the team on the whiteboard. The team reviewed financial constraints including selling price, profit aim, international focus, and maximum production cost. In the final discussion, they raised possible remote-control features such as support for multiple devices, infrared use, shockproofing, and a battery status display.",
+    "decisions": [
+      {
+        "decision": "The remote-control project will target an international market while keeping production cost to a maximum of 12 and a half euros.",
+        "decided_by": "Speaker 0",
+        "evidence": "But more important is the international market we are trying to focus on. And production cost is maximal 12 and a half euros."
+      },
+      {
+        "decision": "The team will consider having different functions in the remote control.",
+        "decided_by": null,
+        "evidence": "So, we want different functions."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Put the minutes from this meeting in the project folder.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "Then I'll put the minutes from this meeting in the project folder."
+      },
+      {
+        "task": "Find out whether doing something with infrared would exceed the production costs.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "And we can maybe see if we can do something with infrared. But I don't know if that will exceed the production costs. So, that's something we have to find out, I think."
+      },
+      {
+        "task": "Work on the individual projects after the meeting.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "And we can all work on our own projects."
+      }
+    ]
+  }
+}

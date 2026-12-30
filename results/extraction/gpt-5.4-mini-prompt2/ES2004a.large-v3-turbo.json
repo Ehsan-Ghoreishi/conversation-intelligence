@@ -1,0 +1,26 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 2.37,
+  "input_tokens": 3278,
+  "output_tokens": 243,
+  "grounded_items": 2,
+  "total_items": 2,
+  "record": {
+    "summary": "The meeting introduced the project and its goal of designing an original, user-friendly remote control for a wide international market. The group discussed functional, conceptual, and detailed design stages, then spent most of the time sharing ideas about the remote\u2019s features, including simplicity, menus, LCD screens, large print, and possible flip-top designs. They also talked about target users, especially older users, and the tension between making the product stylish and keeping it practical and affordable. Some finance details were mentioned, including selling price, production cost, and profit aim, but no final design choice was settled.",
+    "decisions": [],
+    "action_items": [
+      {
+        "task": "go off and do our individual things",
+        "owner": null,
+        "deadline": "half an hour for the next meeting",
+        "evidence": "we've got half an hour for the next meeting so we're all going to go off and do our individual things"
+      },
+      {
+        "task": "come back in the 80s",
+        "owner": null,
+        "deadline": "half an hour for the next meeting",
+        "evidence": "we're all going to go off and do our individual things I think that's probably about it and then we'll come back in the 80s"
+      }
+    ]
+  }
+}

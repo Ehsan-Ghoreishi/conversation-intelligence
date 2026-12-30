@@ -1,0 +1,66 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 3.55,
+  "input_tokens": 3177,
+  "output_tokens": 541,
+  "grounded_items": 9,
+  "total_items": 9,
+  "record": {
+    "summary": "The meeting was an introductory discussion for a new project team and focused on clarifying roles, the project goal, and what each person needed to produce next. There was confusion at first about whether the product was a remote control or a monitor, but the discussion settled on starting with a remote control for television. The team discussed the need for a user-friendly, attractive product and agreed that marketing, industrial design, and usability work would need to be coordinated closely. The project manager asked for written input to take to management, including a plan, cost, and timeframe.",
+    "decisions": [
+      {
+        "decision": "The project will start with designing a remote control for television.",
+        "decided_by": "Speaker 3",
+        "evidence": "we'll start with the remote control for television then"
+      },
+      {
+        "decision": "The team will work collaboratively across marketing, industrial design, and usability, with Ed kept in the loop on discussions and documents.",
+        "decided_by": "Speaker 1",
+        "evidence": "you need to interact with the christine more okay for the user acceptability yeah okay and the testing"
+      },
+      {
+        "decision": "The immediate next step is to start determining the functional design.",
+        "decided_by": "Speaker 2",
+        "evidence": "the immediate next step is to start determining the functional design yes or okay so"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Give a project plan by the next meeting.",
+        "owner": "Speaker 3",
+        "deadline": "by the next meeting",
+        "evidence": "by next meeting okay that would be great"
+      },
+      {
+        "task": "Come up with some kind of plan in writing, including the functional design, technical design, number of people needed, time frame, initial budget, and market plan.",
+        "owner": "Speaker 0",
+        "deadline": "as soon as possible",
+        "evidence": "i need some kind of plan from you initially okay then we can have the further discussion again"
+      },
+      {
+        "task": "Get back on who else will be contributing to the plan.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "okay i'll get back to you on that thank"
+      },
+      {
+        "task": "Do research on remote controls and look at what other companies are building and designing.",
+        "owner": "Speaker 3",
+        "deadline": null,
+        "evidence": "doing research and taking remote controls and looking what other companies have to do"
+      },
+      {
+        "task": "Interact with Christine and discuss the usability requirements and functional design.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "i'll have to interact with christine and discuss with her"
+      },
+      {
+        "task": "Keep Ed in the loop on discussions and documents that are passed around.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "yeah we can cc him on any discussions or documents that are passed"
+      }
+    ]
+  }
+}

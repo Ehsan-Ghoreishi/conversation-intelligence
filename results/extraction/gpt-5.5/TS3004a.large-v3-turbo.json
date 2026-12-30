@@ -1,0 +1,36 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 12.99,
+  "input_tokens": 3737,
+  "output_tokens": 933,
+  "grounded_items": 4,
+  "total_items": 4,
+  "record": {
+    "summary": "The meeting introduced the remote-control design project, including functional, conceptual and detailed design phases, and a target selling price of about 25 euros with a 50 million euro profit goal. The team practiced using the smart board and then discussed early requirements and ideas for the remote control. They considered usability, button layout, durability, size, folding designs, touch screens, batteries and a possible charging station. The group settled that the product should be treated as a universal remote control for multiple devices, and they planned to meet again in 30 minutes.",
+    "decisions": [
+      {
+        "decision": "The remote control will be a universal remote control rather than only a television remote.",
+        "decided_by": null,
+        "evidence": "okay so we just say just say it's a universal remote yeah okay"
+      },
+      {
+        "decision": "The remote control should work for multiple devices such as the VCR and DVD player, not just the TV.",
+        "decided_by": null,
+        "evidence": "also for the vcr and uh dvd player and everything just okay"
+      },
+      {
+        "decision": "The team will meet again in 30 minutes.",
+        "decided_by": "Speaker 0",
+        "evidence": "we have uh another 30 minutes so then we're going to meet again"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "The marketing expert has to work on the user requirements specification by looking at what is in the market, what is normal, and what users want to do with a remote control.",
+        "owner": "marketing expert",
+        "deadline": null,
+        "evidence": "for for me uh the marketing expert the user requirements specification do i need to think as a user as uh uh only the looks and uh what you want to do with it yeah i think just if you you have to know if it's for a tv a dvd player all the things okay also from a user but yeah there's also about strength everything else yeah no maybe not not uh not strength that's not that's something for for technical yeah that's not for you okay just if what's in the market what's normal uh what kind of do you want to do with remote control"
+      }
+    ]
+  }
+}

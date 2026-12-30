@@ -1,0 +1,79 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 24.23,
+  "input_tokens": 3095,
+  "output_tokens": 1854,
+  "grounded_items": 11,
+  "total_items": 11,
+  "record": {
+    "summary": "Sridhar Dasari introduced the project meeting and the participants discussed roles in design, accounting/marketing, industrial design, and usability. The team clarified confusion about the product and settled on designing a new user-friendly television remote control rather than a monitor or coffee-related product. Sridhar requested written planning input covering design, usability, marketing/sales, cost, budget, timing, and market approach so he can report to management. The team agreed that design, usability, and marketing need to interact closely and share documents and discussions.",
+    "decisions": [
+      {
+        "decision": "The project will focus on a new remote control for television.",
+        "decided_by": null,
+        "evidence": "so we'll start with the remote control for television then"
+      },
+      {
+        "decision": "Project emails, copies, discussions, and documents will be shared with the team.",
+        "decided_by": "Speaker 1",
+        "evidence": "let us keep all the emails and all the copies okay share each other okay so you know everybody what's happening"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Ed has to provide a project plan for the next meeting.",
+        "owner": "Ed",
+        "deadline": "by the next meeting",
+        "evidence": "by when you think you can uh give me some kind of uh project plan okay discussion certainly by the next meeting by next meeting okay that would be great"
+      },
+      {
+        "task": "Christine has to provide a written plan covering functional design, technical design, staffing, time frame, initial budget, and market approach.",
+        "owner": "Christine",
+        "deadline": "two weeks",
+        "evidence": "i need some kind of uh uh the plan in the writing from you okay and where would you like that as soon as possible uh well if if we have enough time uh then do you think um two weeks is a is close enough yes i think that would be good"
+      },
+      {
+        "task": "Christine has to tell Sridhar which people she needs to help contribute to the plan.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "if you need some help so let me know so who are the people you need from the marketing or uh the technical side or the administration point of view okay to adding any documentation or some technical point of view so just let me know so i can coordinate all the teams okay i'll get back to you on that"
+      },
+      {
+        "task": "Ed and Christine have to discuss the cost and how the product will compete in the market.",
+        "owner": "Ed and Christine",
+        "deadline": null,
+        "evidence": "the best thing is you uh both of the christine and you discuss with yourself okay and come up with the cost and how we are going to compete in the market okay in the technically or in the sales wise okay the commercial wise"
+      },
+      {
+        "task": "Ed has to prepare a sales plan using technical input from Christine and her team.",
+        "owner": "Ed",
+        "deadline": null,
+        "evidence": "if you can give me some kind of your the sales plan okay including the technical what she is going to talk to you within the team okay then it will help me to discuss with the management for further"
+      },
+      {
+        "task": "Agnes has to work with Christine on user acceptability and testing.",
+        "owner": "Agnes",
+        "deadline": null,
+        "evidence": "basically you need to interact with christine more okay for the user acceptability yeah okay and the testing"
+      },
+      {
+        "task": "Agnes has to keep Ed and Sridhar copied on relevant discussions, documents, and emails.",
+        "owner": "Agnes",
+        "deadline": null,
+        "evidence": "we can cc him on any discussions or documents that are passed all the mails okay all the discussions to me okay sure"
+      },
+      {
+        "task": "The team has to start determining the functional design and discuss it with Ed.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "the immediate next step is to start determining the functional design yes or okay so come up with the functional design and uh to discuss with ad okay"
+      },
+      {
+        "task": "Sridhar has to send the team a copy of his slides.",
+        "owner": "Sridhar",
+        "deadline": null,
+        "evidence": "could you send us a copy of your slides yes yeah that would be useful"
+      }
+    ]
+  }
+}

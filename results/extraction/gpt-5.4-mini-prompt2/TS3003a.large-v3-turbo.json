@@ -1,0 +1,47 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 3.07,
+  "input_tokens": 3523,
+  "output_tokens": 468,
+  "grounded_items": 5,
+  "total_items": 6,
+  "record": {
+    "summary": "The meeting was a project kickoff for a new remote control for Real Reaction. Bart introduced the project goals, team roles, project phases, and the tools and shared folder that would be used. The group also did a short whiteboard training exercise and discussed possible remote-control features. They reviewed financial constraints and agreed to continue with individual work before meeting again later.",
+    "decisions": [
+      {
+        "decision": "The project will focus on designing a new remote control that is original, trendy, and user-friendly.",
+        "decided_by": "Bart",
+        "evidence": "Our project aim is, as you can see, a new remote control. It has to be original, trendy, and user -friendly."
+      },
+      {
+        "decision": "The team will work through three phases: functional design, conceptual design, and detailed design.",
+        "decided_by": "Bart",
+        "evidence": "Our project method is, there are three phases we're going through. First is functional design, individual work meetings. After the functional design, then the conceptual design, and the detailed design."
+      },
+      {
+        "decision": "The selling price is 25 euros, the profit aim is 50 million euros, and the production cost must be maximal 12 and a half euros.",
+        "decided_by": "Bart",
+        "evidence": "As you can see, for a remote control, a selling price is 25 euros. Our selling price. Our profit aim is 50 million euros. ... Our production cost can be maximal 12 and a half euros."
+      },
+      {
+        "decision": "The team will continue with their own projects after the meeting and meet again in about half an hour.",
+        "decided_by": "Bart",
+        "evidence": "Then I'll put the minutes from this meeting in the project folder. And then we can all work... Finish meeting now. Okay. Okay. And we can all work on our own projects. Okay. Then I'll meet you in about half an hour, I think."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Put the minutes from this meeting in the project folder.",
+        "owner": "Bart",
+        "deadline": null,
+        "evidence": "I will put the minutes from this meeting in our project folder."
+      },
+      {
+        "task": "Put the minutes from this meeting in the project folder.",
+        "owner": "Bart",
+        "deadline": null,
+        "evidence": "Then I'll put the minutes from this meeting in the project folder."
+      }
+    ]
+  }
+}

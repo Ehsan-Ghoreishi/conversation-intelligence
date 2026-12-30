@@ -1,0 +1,12 @@
+{
+  "results": "results/extraction/gpt-5.4-mini",
+  "split": "dev",
+  "judge": "gpt-5.4",
+  "rubric": "v2",
+  "items": 18,
+  "good_items": 11,
+  "precision": 0.611,
+  "reference_items": 11,
+  "covered_items": 4,
+  "coverage": 0.364
+}

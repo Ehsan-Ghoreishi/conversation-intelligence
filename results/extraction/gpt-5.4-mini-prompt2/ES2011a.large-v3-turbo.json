@@ -1,0 +1,37 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "seconds": 2.78,
+  "input_tokens": 3579,
+  "output_tokens": 332,
+  "grounded_items": 4,
+  "total_items": 4,
+  "record": {
+    "summary": "The meeting was a kickoff session for a remote control design project. The team introduced themselves, reviewed the agenda, and did a whiteboard exercise using favorite animals to think about product characteristics. They discussed initial design ideas for the remote, including making it easy to find, adding a call or signal feature, reducing the number of buttons, possibly using a screen, and improving tactile feel and portability. Abby also stated the project goals and budget constraints, and the group agreed to continue developing ideas for the next meeting.",
+    "decisions": [
+      {
+        "decision": "The team will design a remote control that is original, trendy, user-friendly, water-resistant, strong, and tactile.",
+        "decided_by": "Speaker 1",
+        "evidence": "So our aim is to produce a remote control that is original, trendy, and user -friendly."
+      },
+      {
+        "decision": "The team will continue developing initial ideas and come back with new ones at the next meeting.",
+        "decided_by": "Speaker 1",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into the initial remote control ideas and come up with new ones for the next meeting.",
+        "owner": "the team",
+        "deadline": "the next meeting",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting"
+      },
+      {
+        "task": "Work on the use of requirements.",
+        "owner": "the team",
+        "deadline": "the next meeting",
+        "evidence": "So, we'll be working on the use of requirements."
+      }
+    ]
+  }
+}

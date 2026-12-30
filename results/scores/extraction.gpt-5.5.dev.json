@@ -1,0 +1,12 @@
+{
+  "results": "results/extraction/gpt-5.5",
+  "split": "dev",
+  "judge": "gpt-5.4",
+  "rubric": "v2",
+  "items": 17,
+  "good_items": 15,
+  "precision": 0.882,
+  "reference_items": 11,
+  "covered_items": 4,
+  "coverage": 0.364
+}
