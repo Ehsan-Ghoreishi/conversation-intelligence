@@ -151,10 +151,9 @@ speaker labels). Each cell is decisions / action items.
 - Output differs between runs even at temperature 0.
 - Each call took 2 to 4 seconds with 2,500 to 3,500 input tokens.
 
-`gpt-5.4-mini` is the provisional default, pending the judge. The prompt has not
-been tuned; any tuning will use the development meetings.
-
-The command needs an OpenAI API key in `OPENAI_API_KEY`:
+The table above is the first run. `gpt-5.5` became the default after judge
+scoring, described below. The command needs an OpenAI API key in
+`OPENAI_API_KEY`:
 
 ```bash
 uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogue.txt
@@ -162,30 +161,50 @@ uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogu
 
 ## LLM judge
 
-A second, larger model (`gpt-5.4`) grades the extracted items against a written
-rubric (`meeting_intel/judge/rubric.py`): is the item supported by the
-transcript, is it really a decision or an action item, and which of the human
-reference items are covered.
+`gpt-5.4` grades extracted items against a written rubric
+(`meeting_intel/judge/rubric.py`): is the item supported by the transcript, is it
+really a decision or an action item, and which human reference items are covered.
 
-To calibrate it, a person rates randomly ordered questions (68 in total, at
-least the first 25) without seeing the
-extracting model or the judge's verdict. Questions from the development meetings
-are used to revise the rubric; questions from the test meetings are held out to
-report agreement and Cohen's kappa.
+### Calibration against a human
 
-**The human ratings are not in yet, so the judge is uncalibrated** and its
-verdicts should not be read as quality scores.
+One person rated 25 questions, drawn in random order from 68, without seeing the
+extracting model or the judge's verdict. Rubric `v2` was written from the
+disagreements on development meetings only.
+
+| Criterion | Dev `v1` | Dev `v2` | Test `v1` | Test `v2` |
+|---|---|---|---|---|
+| Correct type | 0.88 (κ 0.75), n=8 | 0.75 (κ 0.50) | 0.89 (κ 0.73), n=9 | 0.89 (κ 0.73) |
+| Supported | 0.63 (κ -0.20), n=8 | 0.88 (κ 0.00) | 1.00, n=9 | 1.00 |
+| Covered | 0.75 (κ 0.50), n=4 | 1.00 (κ 1.00) | 1.00 (κ 1.00), n=4 | 1.00 (κ 1.00) |
+
+Cells are raw agreement. The samples are small and come from one rater, so these
+numbers are indicative only. κ is uninformative where almost every answer is
+"yes".
+
+### Extraction quality
+
+Judged with rubric `v2`. Precision is the share of extracted items that are
+supported and of the right type. Coverage is the share of human reference items
+that were extracted. Choices were made on dev and then measured on test.
+
+| Extractor | Dev precision | Dev coverage | Test precision | Test coverage |
+|---|---|---|---|---|
+| gpt-5.4-mini | 0.61 (11/18) | 0.36 (4/11) | 0.47 (9/19) | 0.33 (5/15) |
+| gpt-5.4-mini, revised prompt | 0.59 (13/22) | 0.45 (5/11) | 0.50 (7/14) | 0.33 (5/15) |
+| **gpt-5.5** | 0.88 (15/17) | 0.36 (4/11) | 0.64 (7/11) | 0.33 (5/15) |
+
+- The revised prompt was not adopted: its gain on dev did not carry over.
+- `gpt-5.5` is the default for its higher precision.
+- **Coverage is the weak point:** two thirds of the reference items are missed.
+- On test, `gpt-5.5` quoted evidence that the string check could not find for 3
+  of its 11 items.
 
 ```bash
-uv run python -m meeting_intel.judge.sample
+uv run python -m meeting_intel.judge.score results/extraction/gpt-5.5 --split test
 ```
 
 ```bash
-uv run python -m meeting_intel.judge.run
-```
-
-```bash
-uv run python -m meeting_intel.judge.agreement
+uv run python -m meeting_intel.judge.agreement --judge judge_v2.json
 ```
 
 ## Roadmap
@@ -194,7 +213,7 @@ uv run python -m meeting_intel.judge.agreement
 - [x] Comparison of several speech-to-text models (WER, speed)
 - [x] Speaker diarization, overlap handling, DER
 - [x] Structured extraction of decisions and action items
-- [ ] LLM judge with a rubric, calibrated against human ratings
+- [x] LLM judge with a rubric, calibrated against human ratings
 - [ ] Streaming mode: time to first token, accuracy loss against offline
 - [ ] Spoken summary (TTS), time to first audio
 
