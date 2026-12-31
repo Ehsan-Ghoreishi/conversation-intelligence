@@ -3,17 +3,50 @@
 Turns a recording of a work meeting into a structured record: who said what,
 what was decided, and which action items have an owner and a deadline.
 
-Status: early development. Transcription and speaker diarization are measured on the
-[AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/).
+Built and measured on the [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/):
+speech-to-text, speaker diarization, structured extraction, an LLM judge
+calibrated against a human, simulated live transcription and a spoken summary.
+
+![Demo](docs/images/demo.png)
+
+```mermaid
+flowchart LR
+    A[Recording] --> S[Speech-to-text]
+    A --> D[Diarization]
+    S --> L[Transcript with speakers]
+    D --> L
+    L --> E[LLM extraction]
+    E --> R[Summary, decisions, action items]
+    R --> T[Text-to-speech]
+```
+
+## Results at a glance
+
+| Stage | Choice | Result on three test meetings |
+|---|---|---|
+| Speech-to-text | large-v3-turbo | WER 0.200 |
+| Diarization | pyannote segmentation + CAM++ | DER 0.192 (0.120 with collar) |
+| Extraction | gpt-5.5 | precision 0.64, coverage 0.33 |
+| Live transcription | parakeet, 10 s chunks cut at pauses | WER 0.203, median latency 4.3 s |
+| Spoken summary | gpt-4o-mini-tts | first audio after 1.2 s |
 
 ## Run
 
-Requires [uv](https://docs.astral.sh/uv/). The first run downloads the Whisper
-model, the diarization models, the AMI annotations and the meeting audio.
+Requires [uv](https://docs.astral.sh/uv/) and, for extraction and speech, an
+OpenAI API key in `OPENAI_API_KEY`. The first run downloads the models.
 
 ```bash
 uv sync
-uv run python -m meeting_intel ES2004a --model base.en
+```
+
+```bash
+uv run --group demo streamlit run demo/app.py
+```
+
+To score one AMI meeting from the command line, without an API key:
+
+```bash
+uv run python -m meeting_intel ES2004a --model base.en --speakers
 ```
 
 ## Speech-to-text comparison
@@ -58,7 +91,7 @@ speakers, so it is not purely a model weakness.
 - **Offline processing:** `large-v3-turbo`, the lowest standard WER.
 - **Streaming candidate:** `parakeet-tdt-0.6b-v2`, about five times faster than
   turbo, with a similar basic WER and the fewest misses on single-speaker words.
-  Its streaming behaviour is not tested yet.
+  See the streaming results below.
 - Gaps of a few thousandths between models are not meaningful on three meetings.
 
 ```bash
@@ -143,7 +176,7 @@ speaker labels). Each cell is decisions / action items.
 - Every extracted item quoted words that are in the transcript. That does not
   make the item correct: some are side remarks reported as decisions or tasks.
 - Counts are not accuracy. Matching items against the reference needs a judge,
-  which is the next stage.
+  which is described below.
 - `gpt-4o-mini` returned no decisions at all. Both models missed reference
   decisions such as the selling price, stated in the meeting as a given.
 - No meeting states a calendar deadline; `gpt-5.4-mini` reports relative ones
@@ -207,15 +240,55 @@ uv run python -m meeting_intel.judge.score results/extraction/gpt-5.5 --split te
 uv run python -m meeting_intel.judge.agreement --judge judge_v2.json
 ```
 
-## Roadmap
+## Live transcription
 
-- [x] Transcription baseline and WER on one AMI meeting
-- [x] Comparison of several speech-to-text models (WER, speed)
-- [x] Speaker diarization, overlap handling, DER
-- [x] Structured extraction of decisions and action items
-- [x] LLM judge with a rubric, calibrated against human ratings
-- [ ] Streaming mode: time to first token, accuracy loss against offline
-- [ ] Spoken summary (TTS), time to first audio
+The recording is replayed chunk by chunk on a simulated clock with `parakeet`.
+A chunk is processed when it has fully arrived and the previous one is done.
+Latency is the time from the end of a word until it is shown. *Pause* moves each
+cut to the quietest moment near the end of the chunk.
+
+| Chunk | Cut | WER standard | Latency p50 | Latency p95 |
+|---|---|---|---|---|
+| 2 s | fixed | 0.344 | 1.0 s | 1.9 s |
+| 2 s | pause | 0.305 | 0.8 s | 1.7 s |
+| 5 s | fixed | 0.280 | 2.4 s | 4.8 s |
+| 5 s | pause | 0.235 | 2.1 s | 4.2 s |
+| 10 s | fixed | 0.222 | 5.1 s | 9.7 s |
+| 10 s | pause | 0.203 | 4.3 s | 8.5 s |
+| 20 s | fixed | 0.209 | 10.6 s | 19.5 s |
+| 20 s | pause | 0.196 | 8.2 s | 16.9 s |
+| offline, with VAD | - | 0.226 | - | - |
+
+- **Cutting at pauses** lowers WER at every chunk size.
+- **Short chunks** cost accuracy: 0.305 at 2 s against 0.196 at 20 s.
+- **The offline path was not the ceiling.** Chunks without voice activity
+  detection beat it, with fewer deletions, so the Silero VAD step was dropping
+  speech. The speech-to-text table above includes that handicap for `parakeet`.
+  This was seen on the test meetings and has not been tuned on development data.
+- **Throughput:** 14 to 52 words per second of processing; all settings run far
+  faster than real time.
+- Live diarization is not implemented; speakers are assigned offline.
+
+```bash
+uv run python -m meeting_intel.streaming.benchmark
+```
+
+## Online latency
+
+Median of 9 calls each, measured from a cloud machine.
+
+| Step | Model | First output | Total |
+|---|---|---|---|
+| Extraction | gpt-5.5 | 7.4 s to first token | 10.4 s |
+| Spoken summary | gpt-4o-mini-tts | 1.2 s to first audio | 8.6 s |
+
+Streaming the speech lets playback start about seven seconds before the file is
+complete. Extraction spends most of its time before the first token, so
+streaming its text would gain little.
+
+```bash
+uv run python -m meeting_intel.evaluation.latency
+```
 
 ## Data
 
@@ -229,3 +302,6 @@ on demand and are not stored in this repository.
 - Three meetings, one run each; timings come from a shared cloud machine.
 - Transcripts are cached in `outputs/` by meeting and model. Delete the folder
   after changing decoding settings.
+- The demo processes a recording after upload; it has no live microphone input.
+- The transcript leaves the machine for extraction and speech. Do not upload
+  recordings that must not be sent to a third party.
