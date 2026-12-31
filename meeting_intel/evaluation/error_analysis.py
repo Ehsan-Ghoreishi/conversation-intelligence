@@ -43,7 +43,11 @@ def main() -> None:
     rows = []
     for meeting in DEV:
         name = f"{meeting}.{TRANSCRIBER}"
-        automatic = (Path("outputs") / f"{name}.dialogue.txt").read_text("utf-8")
+        path = Path("outputs") / f"{name}.dialogue.txt"
+        if not path.exists():
+            print(f"skipped, not prepared: {meeting}", flush=True)
+            continue
+        automatic = path.read_text("utf-8")
         human = as_dialogue(load_reference(meeting, Path("data")))
         records = {
             "automatic": cached_record(
@@ -80,7 +84,16 @@ def main() -> None:
     totals = Counter(row["cause"] for row in rows)
     output = Path("results/error_analysis_dev.json")
     output.write_text(
-        json.dumps({"totals": totals, "items": rows}, indent=2) + "\n", "utf-8"
+        json.dumps(
+            {
+                "meetings": sorted({r["meeting"] for r in rows}),
+                "totals": totals,
+                "items": rows,
+            },
+            indent=2,
+        )
+        + "\n",
+        "utf-8",
     )
     print(totals)
 

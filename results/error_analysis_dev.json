@@ -1,0 +1,81 @@
+{
+  "meetings": [
+    "ES2011a",
+    "IS1008a",
+    "TS3004a"
+  ],
+  "totals": {
+    "transcription": 3,
+    "unstated": 1,
+    "model": 2,
+    "found": 5
+  },
+  "items": [
+    {
+      "meeting": "ES2011a",
+      "kind": "action item",
+      "text": "The Industrial Designer will research the working design and components.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011a",
+      "kind": "action item",
+      "text": "The User Interface Designer will research the technical functions.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011a",
+      "kind": "action item",
+      "text": "The Marketing Expert will research user requirements.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "IS1008a",
+      "kind": "decision",
+      "text": "The group will discuss the design plans of the three experts at the next meeting.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "IS1008a",
+      "kind": "decision",
+      "text": "The group will first work on a functional design of the device.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008a",
+      "kind": "action item",
+      "text": "The Marketing Expert will prepare a sales plan for the product and discuss the project budget and the sales strategy.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008a",
+      "kind": "action item",
+      "text": "The Industrial Designer will prepare an initial functional design.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008a",
+      "kind": "action item",
+      "text": "The User Interface Designer will contribute studies on user requirements to the functional design.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008a",
+      "kind": "action item",
+      "text": "The Project Manager will post his presentation to be available for all participants.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004a",
+      "kind": "decision",
+      "text": "The group decided to make the remote a universal remote.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004a",
+      "kind": "action item",
+      "text": "The Marketing Expert will present the user requirement specification and will research which devices the remote will control.",
+      "cause": "found"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "record": {
+    "summary": "The meeting introduced the project to design a remote control and reviewed the main design phases, especially the functional design for the next meeting. The group practiced using the smartboard by drawing animals, then discussed project constraints such as selling price, profit target and production cost. They settled that the product should be a universal remote control and discussed usability, size, durability, buttons, possible folding design, touchscreen, batteries and a home station. The meeting ended with clarification of the Marketing Expert's user requirements work and a reminder about setup for next time.",
+    "decisions": [
+      {
+        "decision": "The remote control will be a universal remote control, not only a TV remote.",
+        "decided_by": "Speaker A",
+        "evidence": "we just say that's universal remote control Okay perfect Not just a T_V_ No just everything"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Calculate how many remote controls have to be sold to make fifty million Euros.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So can someone make a a calculation about how many we have to sell of these to make fifty million"
+      },
+      {
+        "task": "The Marketing Expert has to work on the user requirements specification, including what is in the market, what buttons are normal, and what users need on the remote control.",
+        "owner": "Marketing Expert",
+        "deadline": "in thirty minutes",
+        "evidence": "for m for me uh the Marketing Expert the user requirements uh specification Just if what's in the market what's normal uh what kind of uh buttons do you have What do you want to do with your remote control what do you need on your remote control So see you in thirty minutes"
+      },
+      {
+        "task": "Speaker B has to put the laptop exactly on the square next time.",
+        "owner": "Speaker B",
+        "deadline": "For the next time",
+        "evidence": "For the next time you have to uh put it exactly on the square so your laptop I will"
+      }
+    ]
+  }
+}

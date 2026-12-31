@@ -1,0 +1,48 @@
+{
+  "record": {
+    "summary": "The team held a kick-off meeting, introduced their roles, and reviewed the agenda and project goals. They discussed the brief for producing an original, trendy, user-friendly remote control with a selling price goal of twenty five Euro and a profit aim of fifty million Euro. The group brainstormed initial design ideas, especially making the remote easy to find, limiting unnecessary buttons, possibly using a screen, and improving tactile feel. At the end, they identified areas for each role to investigate before the next meeting in thirty minutes.",
+    "decisions": [
+      {
+        "decision": "The remote control project will aim to produce a product that is original, trendy, and user friendly.",
+        "decided_by": "Speaker A",
+        "evidence": "So our aim is to produce a remote control that is original trendy and user friendly"
+      },
+      {
+        "decision": "The selling price goal is twenty five Euro and the profit aim is fifty million Euro.",
+        "decided_by": "Speaker A",
+        "evidence": "selling price is twenty five Euro Profit aim fifty million Euro"
+      },
+      {
+        "decision": "The next meeting will be in another thirty minutes.",
+        "decided_by": "Speaker A",
+        "evidence": "the next meeting which will be in another thirty minutes"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into the initial ideas discussed and come up with new ones for the next meeting.",
+        "owner": "all",
+        "deadline": "the next meeting which will be in another thirty minutes",
+        "evidence": "we've got some initial ideas that we can all look into Um and come up with some new ones for the next meeting which will be in another thirty minutes"
+      },
+      {
+        "task": "Look more into the working design of the remote control.",
+        "owner": "Industrial Designer",
+        "deadline": null,
+        "evidence": "The Industrial Designer what does that stand for I_D_ yeah um is going to be looking more into the working design"
+      },
+      {
+        "task": "Work on the technical functions for the user interface design.",
+        "owner": "User Interface Designer",
+        "deadline": null,
+        "evidence": "What is technical functions exactl I I don't really know what"
+      },
+      {
+        "task": "Work on the user requirements.",
+        "owner": "Marketing Expert",
+        "deadline": null,
+        "evidence": "Marketing right Um\n\nMarketing Oh it's written here but um\n\nSo we'll be working on the user requirements"
+      }
+    ]
+  }
+}
