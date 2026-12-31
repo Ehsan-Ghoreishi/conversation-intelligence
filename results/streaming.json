@@ -1,0 +1,138 @@
+[
+  {
+    "chunk_seconds": 2.0,
+    "cut": "fixed",
+    "wer": {
+      "basic": 0.3651,
+      "standard": 0.344
+    },
+    "latency_p50": 0.96,
+    "latency_p95": 1.86,
+    "first_word_seconds": [
+      2.25,
+      14.26,
+      2.2
+    ],
+    "words_per_processing_second": 14.2,
+    "real_time_factor": 0.116
+  },
+  {
+    "chunk_seconds": 2.0,
+    "cut": "pause",
+    "wer": {
+      "basic": 0.3311,
+      "standard": 0.3048
+    },
+    "latency_p50": 0.81,
+    "latency_p95": 1.66,
+    "first_word_seconds": [
+      1.77,
+      5.58,
+      2.12
+    ],
+    "words_per_processing_second": 14.5,
+    "real_time_factor": 0.125
+  },
+  {
+    "chunk_seconds": 5.0,
+    "cut": "fixed",
+    "wer": {
+      "basic": 0.3176,
+      "standard": 0.2797
+    },
+    "latency_p50": 2.41,
+    "latency_p95": 4.77,
+    "first_word_seconds": [
+      15.24,
+      20.31,
+      15.34
+    ],
+    "words_per_processing_second": 27.2,
+    "real_time_factor": 0.061
+  },
+  {
+    "chunk_seconds": 5.0,
+    "cut": "pause",
+    "wer": {
+      "basic": 0.2615,
+      "standard": 0.2353
+    },
+    "latency_p50": 2.09,
+    "latency_p95": 4.2,
+    "first_word_seconds": [
+      12.08,
+      19.45,
+      16.21
+    ],
+    "words_per_processing_second": 24.9,
+    "real_time_factor": 0.071
+  },
+  {
+    "chunk_seconds": 10.0,
+    "cut": "fixed",
+    "wer": {
+      "basic": 0.261,
+      "standard": 0.2224
+    },
+    "latency_p50": 5.09,
+    "latency_p95": 9.7,
+    "first_word_seconds": [
+      20.38,
+      30.55,
+      20.55
+    ],
+    "words_per_processing_second": 36.8,
+    "real_time_factor": 0.048
+  },
+  {
+    "chunk_seconds": 10.0,
+    "cut": "pause",
+    "wer": {
+      "basic": 0.2342,
+      "standard": 0.2027
+    },
+    "latency_p50": 4.33,
+    "latency_p95": 8.54,
+    "first_word_seconds": [
+      15.88,
+      35.19,
+      16.83
+    ],
+    "words_per_processing_second": 30.5,
+    "real_time_factor": 0.059
+  },
+  {
+    "chunk_seconds": 20.0,
+    "cut": "fixed",
+    "wer": {
+      "basic": 0.2508,
+      "standard": 0.2088
+    },
+    "latency_p50": 10.59,
+    "latency_p95": 19.48,
+    "first_word_seconds": [
+      20.77,
+      41.08,
+      20.93
+    ],
+    "words_per_processing_second": 48.6,
+    "real_time_factor": 0.036
+  },
+  {
+    "chunk_seconds": 20.0,
+    "cut": "pause",
+    "wer": {
+      "basic": 0.226,
+      "standard": 0.1958
+    },
+    "latency_p50": 8.17,
+    "latency_p95": 16.87,
+    "first_word_seconds": [
+      15.96,
+      30.87,
+      32.21
+    ],
+    "words_per_processing_second": 51.5,
+    "real_time_factor": 0.035
+  }
+]

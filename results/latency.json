@@ -1,0 +1,9 @@
+{
+  "calls_each": 9,
+  "extraction_model": "gpt-5.5",
+  "time_to_first_token_p50": 7.39,
+  "extraction_total_p50": 10.36,
+  "tts_model": "gpt-4o-mini-tts",
+  "time_to_first_audio_p50": 1.24,
+  "tts_total_p50": 8.55
+}

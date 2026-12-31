@@ -15,7 +15,7 @@ from meeting_intel.streaming.chunker import chunk_bounds
 from meeting_intel.streaming.engine import run_stream
 from meeting_intel.stt.parakeet_backend import SAMPLE_RATE, ParakeetChunkTranscriber
 
-CHUNK_SECONDS = (2.0, 5.0, 10.0)
+CHUNK_SECONDS = (2.0, 5.0, 10.0, 20.0)
 
 
 def read_wav(path: Path) -> NDArray[np.float32]:
@@ -28,10 +28,16 @@ def read_wav(path: Path) -> NDArray[np.float32]:
 
 def main() -> None:
     transcribe = ParakeetChunkTranscriber()
-    rows: list[dict[str, Any]] = []
     output = Path("results/streaming.json")
+    # Finished settings are kept, so an interrupted or extended run continues.
+    rows: list[dict[str, Any]] = (
+        json.loads(output.read_text(encoding="utf-8")) if output.exists() else []
+    )
+    done = {(row["chunk_seconds"], row["cut"]) for row in rows}
     for seconds in CHUNK_SECONDS:
         for at_pauses in (False, True):
+            if (seconds, "pause" if at_pauses else "fixed") in done:
+                continue
             totals = {name: ErrorCounts() for name in NORMALIZERS}
             latencies: list[float] = []
             first_words: list[float] = []
