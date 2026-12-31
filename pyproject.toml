@@ -16,6 +16,7 @@ dependencies = [
     "onnx-asr[cpu,hub]>=0.13.0",
     "openai>=3.76.1",
     "pyannote-metrics>=4.3.0",
+    "pyarrow>=26.0.1",
     "pydantic>=2.9",
     "rapidfuzz>=4.0.1",
     "requests>=2.32",
@@ -35,7 +36,7 @@ testpaths = ["tests"]
 strict = true
 
 [[tool.mypy.overrides]]
-module = ["faster_whisper.*", "onnx_asr.*", "whisper_normalizer.*", "sherpa_onnx.*", "pyannote.*", "huggingface_hub.*", "scipy.*"]
+module = ["faster_whisper.*", "onnx_asr.*", "whisper_normalizer.*", "sherpa_onnx.*", "pyannote.*", "pyarrow.*", "huggingface_hub.*", "scipy.*"]
 ignore_missing_imports = true
 
 [dependency-groups]
