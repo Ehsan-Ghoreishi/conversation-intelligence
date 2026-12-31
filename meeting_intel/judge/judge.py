@@ -1,6 +1,8 @@
 """LLM judge for extracted items and for coverage of the human reference."""
 
+import hashlib
 import os
+from pathlib import Path
 from typing import Literal, TypeVar
 
 from openai import OpenAI
@@ -31,12 +33,23 @@ class CoverageVerdict(BaseModel):
 def _ask(
     instructions: str, content: str, schema: type[Verdict], client: OpenAI, model: str
 ) -> Verdict:
+    # With JUDGE_CACHE set, an interrupted run does not pay for a verdict twice.
+    cache = os.environ.get("JUDGE_CACHE")
+    saved = None
+    if cache:
+        key = f"{model}\0{instructions}\0{content}\0{schema.__name__}"
+        saved = Path(cache) / f"{hashlib.sha256(key.encode()).hexdigest()}.json"
+        if saved.exists():
+            return schema.model_validate_json(saved.read_text("utf-8"))
     response = client.responses.parse(
         model=model, instructions=instructions, input=content, text_format=schema
     )
     verdict = response.output_parsed
     if verdict is None:
         raise RuntimeError(f"Judge returned no verdict (status {response.status})")
+    if saved:
+        saved.parent.mkdir(parents=True, exist_ok=True)
+        saved.write_text(verdict.model_dump_json(), "utf-8")
     return verdict
 
 
