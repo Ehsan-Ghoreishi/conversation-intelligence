@@ -1,0 +1,82 @@
+{
+  "record": {
+    "summary": "The meeting introduced the project team and clarified that the project is to develop a new television remote control. The team discussed early product expectations, including user-friendliness, visual appeal, marketability, cost, competition, functional design, user acceptance, testing, and sales planning. Sridhar asked for written planning inputs covering project, design, marketing, timing, budget, and resource needs. The group also emphasized coordination across marketing, usability, Christine\u2019s design team, and Ed, including sharing slides, documents, emails, and meeting updates.",
+    "decisions": [
+      {
+        "decision": "The project will start with designing a new remote control for television.",
+        "decided_by": "Speaker 3",
+        "evidence": "we'll start with the remote control for television then"
+      },
+      {
+        "decision": "The team will decide the cost or selling price rather than working from an existing cost limit.",
+        "decided_by": null,
+        "evidence": "that's that's up to us to decide yes"
+      },
+      {
+        "decision": "The immediate next step is to start determining the functional design.",
+        "decided_by": "Speaker 1",
+        "evidence": "the immediate next step is to start determining the functional design yes or okay so"
+      },
+      {
+        "decision": "Ed should be kept in the loop on meetings, discussions, documents, and emails.",
+        "decided_by": "Speaker 1",
+        "evidence": "what i request okay to keep ed in the loop yeah of course between your uh meeting and christine meeting because he should know what's happening"
+      },
+      {
+        "decision": "Emails and copies should be shared with each other so everyone knows what is happening.",
+        "decided_by": "Speaker 1",
+        "evidence": "let us keep all the emails and all the copies okay share each other okay so you know everybody what's happening"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Ed has to provide a project plan by the next meeting.",
+        "owner": "Ed",
+        "deadline": "by the next meeting",
+        "evidence": "by when you think you can uh give me some kind of uh project plan okay discussion certainly by the next meeting"
+      },
+      {
+        "task": "Christine has to provide a written initial plan covering functional design, technical design, required people, timeframe, initial budget, and market approach.",
+        "owner": "Christine",
+        "deadline": "two weeks",
+        "evidence": "i need something in the writing so like uh what's your functional design what's your technical design and uh how many people you need for this project and what's the time frame you're looking okay and uh what is the budget maybe the initial budget you're looking okay and uh how is going to the market okay"
+      },
+      {
+        "task": "Christine has to get back to Sridhar about which other people should contribute to the plan.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "if you need some help so let me know so who are the people you need from the marketing or uh the technical side or the administration point of view okay to adding any documentation or some technical point of view so just let me know so i can coordinate all the teams"
+      },
+      {
+        "task": "Speaker 3 should interact more with Christine and her team and come up with a sales plan.",
+        "owner": "Speaker 3",
+        "deadline": null,
+        "evidence": "you need to interact with the christine more and within her team okay who is using the functional design or technical design okay and uh you need to come up with some kind of plan okay how you are going to do the your sales plan"
+      },
+      {
+        "task": "Speaker 3 and Christine should discuss and come up with the cost and how to compete in the market.",
+        "owner": "Speaker 3",
+        "deadline": null,
+        "evidence": "you uh both of the christine and you discuss with yourself okay and come up with the cost and how we are going to compete in the market"
+      },
+      {
+        "task": "Speaker 2 should interact with Christine about user acceptability and testing.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "basically you need to interact with christine more okay for the user acceptability yeah okay and the testing okay"
+      },
+      {
+        "task": "Speaker 2 should copy Ed on discussions or documents that are passed.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "we can cc him on any discussions or documents that are passed"
+      },
+      {
+        "task": "Speaker 1 should send or share a copy of the slides.",
+        "owner": "Speaker 1",
+        "deadline": "at the conclusion of our meeting",
+        "evidence": "at the conclusion of our meeting could could you send us a copy of your slides"
+      }
+    ]
+  }
+}

@@ -1,14 +1,23 @@
 {
   "meetings": [
     "ES2011a",
+    "ES2011b",
+    "ES2011c",
+    "ES2011d",
     "IS1008a",
-    "TS3004a"
+    "IS1008b",
+    "IS1008c",
+    "IS1008d",
+    "TS3004a",
+    "TS3004b",
+    "TS3004c",
+    "TS3004d"
   ],
   "totals": {
-    "transcription": 3,
-    "unstated": 1,
-    "model": 2,
-    "found": 5
+    "transcription": 12,
+    "found": 32,
+    "model": 15,
+    "unstated": 12
   },
   "items": [
     {
@@ -28,6 +37,126 @@
       "kind": "action item",
       "text": "The Marketing Expert will research user requirements.",
       "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "A locator device separate from the remote will be incorporated into the design, which will operate with radio signal.",
+      "cause": "found"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "Speech recognition will not be used.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "The group decided that their target marketing group would be mostly teenagers and young professionals.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "There will not be a stand in which the remote is placed when not in use.",
+      "cause": "model"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "The group decided that the locator function eliminated the need for this component.",
+      "cause": "model"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "The locator function will not involve an LED indicator; the remote will simply emit a sound when located.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "The main interface will include a power button.",
+      "cause": "found"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "decision",
+      "text": "The main interface will include a scroll wheel function in place of a number pad.",
+      "cause": "model"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "action item",
+      "text": "All participants will fill out a questionnaire after the meeting.",
+      "cause": "found"
+    },
+    {
+      "meeting": "ES2011b",
+      "kind": "action item",
+      "text": "The Designers and the Marketing Expert will work on their individual presentations.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "ES2011c",
+      "kind": "decision",
+      "text": "The remote will feature a spongy material.",
+      "cause": "model"
+    },
+    {
+      "meeting": "ES2011c",
+      "kind": "decision",
+      "text": "The fruits and vegetables trend will be incorporated into the design by including fruit colors along with the company colors.",
+      "cause": "model"
+    },
+    {
+      "meeting": "ES2011c",
+      "kind": "decision",
+      "text": "The remote will feature a changeable outer casing.",
+      "cause": "model"
+    },
+    {
+      "meeting": "ES2011c",
+      "kind": "action item",
+      "text": "The Project Manager instructed the User Interface Designer and the Industrial Designer to construct the prototype.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011c",
+      "kind": "action item",
+      "text": "The User Interface Designer will work on the interface and the Industrial Designer will work on the look and feel of the device.",
+      "cause": "found"
+    },
+    {
+      "meeting": "ES2011c",
+      "kind": "action item",
+      "text": "The Marketing Expert will prepare a prototype evaluation.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011d",
+      "kind": "decision",
+      "text": "The group decided that the fruit and vegetable shapes of the device were uncomfortable to hold.",
+      "cause": "found"
+    },
+    {
+      "meeting": "ES2011d",
+      "kind": "decision",
+      "text": "They decided to produce the device in one uniform shape, with changeable covers in fruit colors and designs.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "ES2011d",
+      "kind": "decision",
+      "text": "The group decided that the final production cost and all of the other initial goals were met sufficiently to be able to continue with the project.",
+      "cause": "found"
+    },
+    {
+      "meeting": "ES2011d",
+      "kind": "action item",
+      "text": "All participants will write a final report.",
+      "cause": "found"
     },
     {
       "meeting": "IS1008a",
@@ -66,6 +195,132 @@
       "cause": "found"
     },
     {
+      "meeting": "IS1008b",
+      "kind": "decision",
+      "text": "The group will discuss which features to include in and eliminate from the final design of the product at the next meeting.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008b",
+      "kind": "decision",
+      "text": "The remote will have a slim shape and a simple interface, include a locator function and voice recognition, and be made of a hard material.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008b",
+      "kind": "action item",
+      "text": "The Industrial Designer will make a presentation on the components concept for the product.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008b",
+      "kind": "action item",
+      "text": "The User Interface Designer will make a presentation on the user interface concept.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "IS1008b",
+      "kind": "action item",
+      "text": "The Marketing Expert will present the marketing concept.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "IS1008b",
+      "kind": "action item",
+      "text": "The Project Manager will research companies that can provide the Industrial Designer with help on integrating voice recognition into her design.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008c",
+      "kind": "decision",
+      "text": "The group decided on the features that will be included in the final design of the prototype.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008c",
+      "kind": "decision",
+      "text": "The remote will have customized wood casing and ergonomic sizing, voice recognition, a locator function, rubber buttons in a simple arrangement, an advanced chip, and a battery life indicator.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008c",
+      "kind": "decision",
+      "text": "The group discussed including a display on the remote, but the prototype will be designed without a display until the Marketing Expert finds out how much it would cost to add it.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008c",
+      "kind": "decision",
+      "text": "The group decided to contact another company to manufacture the product that could do it cheaply yet still paid fair wages.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "IS1008c",
+      "kind": "action item",
+      "text": "The Industrial Designer and the User Interface Designer will design the prototype of the remote control.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008c",
+      "kind": "action item",
+      "text": "The Marketing Expert will find out how much the display component costs and will present his marketing strategy at the next meeting.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "decision",
+      "text": "The group decided that the LCD display will be included in the design and that the microphone for the remote will be placed on the side of the device.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "decision",
+      "text": "The Project Manager decided to negotiate the cost of production to allow the integration of the display into the design.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "decision",
+      "text": "The group will work with other companies to promote the product and have it released along with other products or with an event, such as a sporting event.",
+      "cause": "model"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "decision",
+      "text": "The Project Manager decided that no additional changes will be made to the remote.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "decision",
+      "text": "The product evaluation will occur at a later time, after the production of some real units have been produced, rather than evaluating the prototype.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "action item",
+      "text": "The Project Manager will negotiate with production companies and with management to decrease the cost of production.",
+      "cause": "found"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "action item",
+      "text": "He will also present the new promotion plan to management.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "action item",
+      "text": "The Marketing Expert will begin his marketing plan after production has begun.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "IS1008d",
+      "kind": "action item",
+      "text": "The group will evaluate the product after real units have been produced.",
+      "cause": "unstated"
+    },
+    {
       "meeting": "TS3004a",
       "kind": "decision",
       "text": "The group decided to make the remote a universal remote.",
@@ -76,6 +331,120 @@
       "kind": "action item",
       "text": "The Marketing Expert will present the user requirement specification and will research which devices the remote will control.",
       "cause": "found"
+    },
+    {
+      "meeting": "TS3004b",
+      "kind": "decision",
+      "text": "The remote will not feature speech recognition or an LCD screen.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004b",
+      "kind": "decision",
+      "text": "The remote will light up when a button is pressed, much like a mobile phone.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004b",
+      "kind": "decision",
+      "text": "Complicated features will be hidden from the more simple functions on the main interface.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "TS3004b",
+      "kind": "decision",
+      "text": "The remote will feature teletext capabilities, and the teletext buttons will be included on the main interface.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004b",
+      "kind": "action item",
+      "text": "The Marketing Expert will prepare a report on trendwatching.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "The group decided to use a scroll button for volume control.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "It will be small and yellow, to use one of the colors of the Real Reaction logo.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "The remote will include rechargeable batteries and will be used with a recharging stand.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "The remote will feature plastic buttons and casing, rather than rubber.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "The remote will not feature an LCD screen.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "The remote will feature a double-curved, rounded square design.",
+      "cause": "unstated"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "The group decided to design five changeable faces for the device.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "decision",
+      "text": "They eventually decided to incorporate speech recognition and an advanced chip.",
+      "cause": "transcription"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "action item",
+      "text": "The User Interface Designer and the Industrial Designer will draw the prototype design on the smartboard at the next meeting.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004c",
+      "kind": "action item",
+      "text": "The User Interface Designer was instructed to finalize the placement of the buttons.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004d",
+      "kind": "decision",
+      "text": "The remote will be made of hard, transparent coloured plastic, and will come in different colours.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004d",
+      "kind": "decision",
+      "text": "The remote will include buttons and a scroll wheel.",
+      "cause": "model"
+    },
+    {
+      "meeting": "TS3004d",
+      "kind": "decision",
+      "text": "The remote control will feature speech recognition and a slide-out second level.",
+      "cause": "found"
+    },
+    {
+      "meeting": "TS3004d",
+      "kind": "action item",
+      "text": "The group have to fill out a final questionnaire.",
+      "cause": "model"
     }
   ]
 }

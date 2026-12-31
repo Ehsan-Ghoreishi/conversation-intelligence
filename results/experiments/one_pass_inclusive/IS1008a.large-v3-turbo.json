@@ -1,0 +1,78 @@
+{
+  "record": {
+    "summary": "The meeting introduced the project team and clarified confusion about the project goal. The team settled that the project is a new television remote control, not coffee or a monitor. They discussed the need for a written project/design/marketing plan covering usability, technical and functional design, cost, schedule, budget, market strategy, and expected benefit. Sridhar asked Ed, Christine, and Agnes to coordinate closely and share emails, documents, and discussions so he can report to management.",
+    "decisions": [
+      {
+        "decision": "The project will focus on a new remote control for television.",
+        "decided_by": "Speaker 3",
+        "evidence": "we'll start with the remote control for television then"
+      },
+      {
+        "decision": "The product should be very user-friendly and visually attractive enough to draw people to buy it.",
+        "decided_by": "Speaker 3",
+        "evidence": "we have to design something that is very user -friendly something uh visually it has something that will will draw people to buy the product"
+      },
+      {
+        "decision": "The team will share emails and copies with each other so everyone knows what is happening.",
+        "decided_by": "Speaker 1",
+        "evidence": "let us keep all the emails and all the copies okay share each other okay so you know everybody what's happening"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Ed has to provide some kind of project plan.",
+        "owner": "Ed",
+        "deadline": "by the next meeting",
+        "evidence": "by when you think you can uh give me some kind of uh project plan okay discussion certainly by the next meeting"
+      },
+      {
+        "task": "Christine has to provide a written initial plan covering functional design, technical design, staffing, timeframe, initial budget, and marketing approach.",
+        "owner": "Christine",
+        "deadline": "two weeks",
+        "evidence": "i need some kind of uh uh the plan in the writing from you okay and where would you like that as soon as possible uh well if if we have enough time uh then do you think um two weeks is a is close enough"
+      },
+      {
+        "task": "Christine has to get back to Sridhar about what help or people she needs for documentation or technical input.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "if you need some help so let me know so who are the people you need from the marketing or uh the technical side or the administration point of view okay to adding any documentation or some technical point of view so just let me know so i can coordinate all the teams okay i'll get back to you on that"
+      },
+      {
+        "task": "Ed and Christine have to discuss cost and how the product will compete in the market.",
+        "owner": "Ed and Christine",
+        "deadline": null,
+        "evidence": "you uh both of the christine and you discuss with yourself okay and come up with the cost and how we are going to compete in the market"
+      },
+      {
+        "task": "Ed has to prepare a sales plan using input from Christine and her team.",
+        "owner": "Ed",
+        "deadline": null,
+        "evidence": "if you can give me some kind of your the sales plan okay including the technical what she is going to talk to you within the team okay then it will help me to discuss with the management"
+      },
+      {
+        "task": "Agnes has to interact with Christine on user acceptability and testing.",
+        "owner": "Agnes",
+        "deadline": null,
+        "evidence": "you need to interact with christine more okay for the user acceptability yeah okay and the testing"
+      },
+      {
+        "task": "Agnes has to keep Ed copied on discussions or documents.",
+        "owner": "Agnes",
+        "deadline": null,
+        "evidence": "yeah we can cc him on any discussions or documents that are passed"
+      },
+      {
+        "task": "Agnes has to send all mails and discussions to Sridhar.",
+        "owner": "Agnes",
+        "deadline": null,
+        "evidence": "all the mails okay all the discussions to me okay sure"
+      },
+      {
+        "task": "Sridhar has to send the team a copy of his slides.",
+        "owner": "Sridhar",
+        "deadline": "at the conclusion of our meeting",
+        "evidence": "at the conclusion of our meeting could could you send us a copy of your slides yes"
+      }
+    ]
+  }
+}

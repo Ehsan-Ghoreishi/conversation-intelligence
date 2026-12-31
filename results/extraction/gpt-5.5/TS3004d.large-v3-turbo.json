@@ -1,0 +1,84 @@
+{
+  "record": {
+    "summary": "The meeting covered the final design of a remote-control prototype, including speech recognition, a slide-open second level, materials, buttons, lighting, and extra functions. The group reviewed the look-and-feel model and evaluated it against criteria such as beauty, fancy appearance, learnability, innovation, and target audience fit. They also checked production costs and concluded the concept was within budget, while noting that some information arrived late. At the end, they discussed remaining documentation tasks, saving files, drawing missing elements, writing the final report, and taking pictures.",
+    "decisions": [
+      {
+        "decision": "The remote-control concept will include speech recognition.",
+        "decided_by": null,
+        "evidence": "Yeah, we're doing the speech recognition."
+      },
+      {
+        "decision": "The remote will use a slide-open construction for the second level instead of a clapping or folding mechanism.",
+        "decided_by": null,
+        "evidence": "You can do it if it claps open, but I think that's not solid enough. You have to slide it. If it's that brace, then you're screwed.\nYeah. That's right."
+      },
+      {
+        "decision": "An advanced chip will be used for speech recognition.",
+        "decided_by": "Speaker 1",
+        "evidence": "No, we're going to use an advanced chip then."
+      },
+      {
+        "decision": "The remote\u2019s material will be hard plastic, with color-changeable and transparent options.",
+        "decided_by": null,
+        "evidence": "The material should be hard plastic, color changeable, and also transparent."
+      },
+      {
+        "decision": "The main buttons will be placed centrally, with on-off, text, and mute buttons grouped together and the on-off button made bigger.",
+        "decided_by": null,
+        "evidence": "The main zap buttons are most central. Yeah. This was the most important thing. So, uh... Best to replace. Best to reach place. Um... On -off buttons, text buttons, mute buttons... Are together. And at the place they usually are. Easy to find. Um... The on -off button is a bit bigger."
+      },
+      {
+        "decision": "The numbers will be placed on the buttons rather than above or below them.",
+        "decided_by": null,
+        "evidence": "and maybe we can scribe the numbers below or above, or shall we just turn it on the buttons? No, I think just on the buttons. No, I think just on the buttons. No, I think just on the buttons."
+      },
+      {
+        "decision": "The buttons will be black, gray, or dark gray rather than changeable like the cover lighting.",
+        "decided_by": null,
+        "evidence": "No. No. Make them, no. Just make them black or gray or something. Yeah,\ngray. Just dark gray, I think.\nOkay."
+      },
+      {
+        "decision": "The slide panel will have backlighting to light it up, but not separate lights on the buttons.",
+        "decided_by": null,
+        "evidence": "Then we do it. Okay. Maybe just some light to, uh, to light it all up. So you can see what's really there. Sure. Not just, not on the buttons or something. Just a green light or a blue light to light it\nall up."
+      },
+      {
+        "decision": "The finder beep function will be included, with the speaker possibly placed underneath the logo.",
+        "decided_by": null,
+        "evidence": "No. I\nwant that in.\nBut we can do it underneath the logo. That's usable."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Draw the second level of the remote with the remaining options.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Just draw\nthe second level because we need that as well."
+      },
+      {
+        "task": "Draw the home station afterwards.",
+        "owner": null,
+        "deadline": "afterwards",
+        "evidence": "Yeah. We didn't draw that too, but.\nBut that's more like. Yeah. Just draw it afterwards."
+      },
+      {
+        "task": "Save the file in the same project map as the other files.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "If you can, you save it on the same, in the same map as the other ones, in the project map."
+      },
+      {
+        "task": "Write the final report.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "I think just... I just write a final report."
+      },
+      {
+        "task": "Take pictures.",
+        "owner": "Speaker 5",
+        "deadline": "afterwards",
+        "evidence": "I should take some pictures.\nOkay. We can do it afterwards."
+      }
+    ]
+  }
+}

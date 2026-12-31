@@ -1,0 +1,65 @@
+{
+  "record": {
+    "summary": "The meeting reviewed previous marketing and design discussions, then moved into conceptual design for a remote control. The group discussed custom and standard components, material constraints, power options, and the cost implications of an iPod-style wheel and a screen. They worked through the user interface concept, leaning toward a small wheel-based remote without its own screen and using the TV for menus. They also explored a spongy, fruit-and-vegetable-inspired look and ended by assigning next-stage design and evaluation work.",
+    "decisions": [
+      {
+        "decision": "The remote will not include DVD functionality.",
+        "decided_by": "Speaker 0",
+        "evidence": "We're actually not having DVD. That was one of, I was, sorry. I meant to update you on that."
+      },
+      {
+        "decision": "The remote itself will not have a screen.",
+        "decided_by": null,
+        "evidence": "Yeah. Well, we don't want the screen, I guess, but, um, cause that just, it does seem like it would, that would be like incredibly expensive"
+      },
+      {
+        "decision": "The remote will use a central control to bring up a menu on the TV and scroll through options there.",
+        "decided_by": null,
+        "evidence": "So then basically it has to have some way to get to, get to a mode on the television where you're doing, um, you can get to, you know, you can like, maybe it'll be that central button. Yeah. That like, then you hit that and then you can, it brings up like the menu on the TV and you can just scroll around to do the timer to do the. Yeah. Yeah."
+      },
+      {
+        "decision": "The remote will use batteries as its power source.",
+        "decided_by": "Speaker 0",
+        "evidence": "I think batteries sound good to me."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into how the remote programming and menu behavior would work.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So I guess we have to look into the, like the programming, how this, how they actually program these things."
+      },
+      {
+        "task": "Contact the relevant department to find the cost of covering the hard part or the squishy part.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "we can just contact our relevant department for that. Yeah. And see what the cost is for covering that or covering that."
+      },
+      {
+        "task": "Make two prototypes and ask users which is best.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "For now, we can do two prototypes, maybe. And then... Yeah. Try and ask users what the best is."
+      },
+      {
+        "task": "Play with Play-Doh and work on the look and feel of the design.",
+        "owner": "you two",
+        "deadline": "When we move on",
+        "evidence": "When we move on, you two are going to be playing with Play-Doh. Um... And working on the look and feel of design and user interface design."
+      },
+      {
+        "task": "Play with Play-Doh and work on the user interface design.",
+        "owner": "you two",
+        "deadline": "When we move on",
+        "evidence": "When we move on, you two are going to be playing with Play-Doh. Um... And working on the look and feel of design and user interface design."
+      },
+      {
+        "task": "Do product evaluation.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "You're gonna be doing product evaluation. You'll get more instructions from your personal coach."
+      }
+    ]
+  }
+}

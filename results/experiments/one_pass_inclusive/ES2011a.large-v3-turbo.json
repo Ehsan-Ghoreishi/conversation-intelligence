@@ -1,0 +1,32 @@
+{
+  "record": {
+    "summary": "The team held a kickoff meeting, introduced their roles, and reviewed the project aim of producing an original, trendy, and user-friendly remote control. They discussed project constraints, including a selling price goal of 25 euro and a profit aim of 50 million euro. They brainstormed initial remote-control ideas such as making it easier to find, using sound/light/vibration, reducing button clutter, possibly adding a screen, and improving tactile feel. The meeting closed with preparation for the next meeting in 30 minutes and role-related follow-up work.",
+    "decisions": [
+      {
+        "decision": "The next meeting will be in another 30 minutes.",
+        "decided_by": "Speaker 1",
+        "evidence": "come up with some new ones for the next meeting, which will be in another 30 minutes."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into the initial ideas discussed and come up with new ones for the next meeting.",
+        "owner": "all",
+        "deadline": "the next meeting, which will be in another 30 minutes",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting, which will be in another 30 minutes."
+      },
+      {
+        "task": "Look more into the working design, including the screen and related aspects discussed.",
+        "owner": "industrial design",
+        "deadline": null,
+        "evidence": "it's going to be looking more into the working design, so I guess you'd be looking at about some of the things we discussed about screen and, um, that sort of thing."
+      },
+      {
+        "task": "Find out what technical function means for the project.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "What is technical function exactly? I don't really know.\nUm, I guess you'd have to find out."
+      }
+    ]
+  }
+}

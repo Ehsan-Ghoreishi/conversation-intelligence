@@ -1,0 +1,64 @@
+{
+  "record": {
+    "summary": "The meeting reviewed the final remote-control prototype, including the flip panel, customizable wooden case, LCD display, button layout, and voice-recognition controls. The team discussed technical details such as microphone placement and agreed that a side placement would keep it accessible. Finance presented a unit-cost estimate that stayed within the target budget even with the LCD display, while marketing raised concerns about the sales volume needed to reach the profit target. The group discussed online sales and drop shipping, product evaluation, market testing, and launch timing, then closed with thanks and plans to celebrate.",
+    "decisions": [
+      {
+        "decision": "The microphone should be placed on the side of the remote so it is always accessible for voice control.",
+        "decided_by": null,
+        "evidence": "No, because you can easily put a microphone on the side that would have no problem, would not be damaged or anything, and it would be accessible all the time to a voice. Yeah, exactly. Yeah, sides might be a good idea."
+      },
+      {
+        "decision": "The LCD display will be included because the estimated cost remains within the company's requested cost range.",
+        "decided_by": null,
+        "evidence": "So, if we add approximately 2 to 3 euro per remote, now we're up around about 12, 12 .5 as to what the company had initially requested. So, that means we can put the... The display in. The SD in, yeah."
+      },
+      {
+        "decision": "The team favored using internet sales and drop shipping, including channels such as Amazon or eBay, for promotion and ordering.",
+        "decided_by": null,
+        "evidence": "I would like to explore the possibility of using an alternative delivery and sales channel, which would be to use the internet. Yes. Thinking the same thing. For promotion and ordering, and then to drop ship the product to the customer's residence. Directly. That way you have no storage. You do have transportation. You still have the labor cost. But, you don't have the transport to the point of sale. Yes. The point of sale is online. Yeah. You can do a shipping center somewhere, or strategically placed shipping centers. Right. To minimize distance costs. Like Amazon. In fact, we should sell through Amazon, don't you think? Or eBay. Or eBay. Yeah."
+      },
+      {
+        "decision": "Real production and launch will follow product evaluation and approval from the technical team, the other team, and management.",
+        "decided_by": "Speaker 0",
+        "evidence": "So then the real production, we will start once we product evolution. Okay. Then it's uproar from the technical team and your team, okay? From the management, then we can launch in the market."
+      },
+      {
+        "decision": "The team will proceed with the current model for market introduction, make no further changes to the basic design before launch, and use customer feedback for a second generation.",
+        "decided_by": "Speaker 0",
+        "evidence": "Let's proceed with this model, okay, for the market introduction, okay? So no more changes will be made, okay, in this, the basic design, okay? So we will introduce this model and let's introduce in the market and let's take the feedback from the customers. Then we can go for the - Second generation."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Negotiate with vendors and speak to management to reduce production costs so more money can be used for marketing or promotions.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "what I will do is I will try to negotiate with the vendors, okay, to get the production cost less, okay? So, that we can save some money, okay, to put it into our marketing or, you know, the promotions, whatever, okay? So, that I will look after. I will speak to the management and how to get, you know, some more cost down."
+      },
+      {
+        "task": "Complete the prototype product evaluation when it comes back.",
+        "owner": null,
+        "deadline": "in two weeks",
+        "evidence": "It will come back in two weeks. Okay. It will already in two weeks. Works for me. For evolution. Okay."
+      },
+      {
+        "task": "Do market tests with prototypes and test market the product.",
+        "owner": null,
+        "deadline": "once we have prototypes",
+        "evidence": "Probably should do some market tests once we have prototypes and do some orders and things like that and test market it."
+      },
+      {
+        "task": "Convince management to support launch timing and promotional partnerships around a major sports event or related campaign.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "so I'm just pointing out a strategy to do some additional user testing. And then to launch at a major sports event or perhaps to also\u2026 That's a good place to advertise it too. And to work with motion pictures, there might be some motion pictures that are coming out, that are coming out on DVD that they need to have a special remote control to work with it. So we could maybe work out a campaign with Sony Pictures, for example. Yes. Maybe some management has got relationships there we can leverage. Yes, that of course I will convince the management to do that. Okay."
+      },
+      {
+        "task": "Ed should promote the brand value and product value after production is over.",
+        "owner": "Ed",
+        "deadline": "once production is over",
+        "evidence": "let's leave it to the ad later for once production is over. And the meantime, let's celebrate. So, let's meet up this evening to hang up for some party. Sounds good. It's good. Thank you. Nice working with you. Thank you very much. Thank you. Thanks. Thank you again for all. See you in the evening."
+      }
+    ]
+  }
+}

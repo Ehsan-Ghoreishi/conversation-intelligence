@@ -1,0 +1,53 @@
+{
+  "record": {
+    "summary": "The meeting reviewed the final remote-control prototype, including the wooden customizable case, flip panel, LCD display, large on/off button, channel and volume controls, numeric pad, menu access, and voice-recognition control. The team discussed microphone placement and costs, noting that the unit was under the 12.5 euro budget before the LCD and still around the target with the display included. Market feasibility was reviewed, especially the challenge of selling two million units and the need for strong promotion and sales channels. The group agreed to proceed with the current basic design, run product evaluation before production, and use customer feedback for a second-generation version rather than redesigning now.",
+    "decisions": [
+      {
+        "decision": "The team will proceed with the current remote-control model for market introduction without further changes to the basic design.",
+        "decided_by": "Speaker 0",
+        "evidence": "Let's proceed with this model, okay, for the market introduction, okay? So no more changes will be made, okay, in this, the basic design, okay?"
+      },
+      {
+        "decision": "Customer feedback will be used for a second-generation version rather than delaying the current model for redesign.",
+        "decided_by": "Speaker 0",
+        "evidence": "So we will introduce this model and let's introduce in the market and let's take the feedback from the customers. Then we can go for the - Second generation. Second generation."
+      },
+      {
+        "decision": "Real production will start only after product evaluation and approval from the technical, management, and related teams.",
+        "decided_by": "Speaker 0",
+        "evidence": "So then the real production, we will start once we product evolution. Okay. Then it's uproar from the technical team and your team, okay? From the management, then we can launch in the market."
+      },
+      {
+        "decision": "The LCD display can be included because the estimated production cost remains within the company's requested budget range.",
+        "decided_by": null,
+        "evidence": "So, if we add approximately 2 to 3 euro per remote, now we're up around about 12, 12 .5 as to what the company had initially requested. So, that means we can put the... The display in. The SD in, yeah."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Negotiate with vendors to reduce production costs so savings can be used for marketing or promotions.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "what I will do is I will try to negotiate with the vendors, okay, to get the production cost less, okay? So, that we can save some money, okay, to put it into our marketing or, you know, the promotions, whatever, okay?"
+      },
+      {
+        "task": "Speak to management about getting further cost reductions.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "So, that I will look after. I will speak to the management and how to get, you know, some more cost down."
+      },
+      {
+        "task": "Carry out product evaluation outside the factory before starting real production.",
+        "owner": null,
+        "deadline": "more than four weeks' time",
+        "evidence": "we are not going to do it in our factory, okay? No, no. We definitely shouldn't do it in our factory. Yes. So we will do it in the other place. And I don't think it will take more than four weeks' time."
+      },
+      {
+        "task": "Convince management to support a launch or campaign strategy tied to major sports or motion-picture opportunities.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "So we could maybe work out a campaign with Sony Pictures, for example. Yes. Maybe some management has got relationships there we can leverage. Yes, that of course I will convince the management to do that."
+      }
+    ]
+  }
+}

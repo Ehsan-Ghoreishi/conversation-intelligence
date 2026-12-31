@@ -1,0 +1,48 @@
+{
+  "record": {
+    "summary": "The kickoff meeting introduced the project team and roles, including project manager, marketing expert, user interface designer, and industrial designer. The team reviewed the project aim and commercial targets for a new remote control: an original, trendy, user-friendly product with a 25 euro selling price and 50 million euro profit aim. Participants practiced using the whiteboard, brainstormed early remote-control ideas such as making it easier to find, adding a call signal, reducing buttons, using a screen or TV-based programming, favorite channel selection, and storage or attachment options. They also discussed constraints and qualities such as the $12.50 manufacturing budget, water resistance, tactile feel, and a clip. The meeting ended with follow-up work assigned before the next meeting in 30 minutes.",
+    "decisions": [
+      {
+        "decision": "The project aim is to produce a remote control that is original, trendy, and user-friendly.",
+        "decided_by": "Speaker 1",
+        "evidence": "So our aim is to produce a remote control that is original, trendy, and user -friendly."
+      },
+      {
+        "decision": "The selling price goal is 25 euro and the profit aim is 50 million euro.",
+        "decided_by": "Speaker 1",
+        "evidence": "Our selling price goal is 25 euro, and profit aim is 50 million euro."
+      },
+      {
+        "decision": "The next meeting will be in another 30 minutes.",
+        "decided_by": "Speaker 1",
+        "evidence": "the next meeting, which will be in another 30 minutes."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "All participants should look into the initial ideas and come up with new ones before the next meeting.",
+        "owner": "all",
+        "deadline": "the next meeting, which will be in another 30 minutes",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting, which will be in another 30 minutes."
+      },
+      {
+        "task": "The industrial design role should look more into the working design, including the screen-related ideas discussed.",
+        "owner": "industrial design",
+        "deadline": null,
+        "evidence": "it's going to be looking more into the working design, so I guess you'd be looking at about some of the things we discussed about screen and, um, that sort of thing."
+      },
+      {
+        "task": "The group should check how much the screen idea would cost.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "And then we have to see how much that would be."
+      },
+      {
+        "task": "The group should work on the use of requirements.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So, we'll be working on the use of requirements."
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "record": {
+    "summary": "The meeting reviewed functional design considerations and updated requirements for a remote control, including user needs, technical architecture, target audience, and interaction concepts. The group emphasized a user-friendly, fashionable remote with fewer buttons, a clear power function, and corporate colors, while rejecting teletext, internet features, and speech recognition. They discussed a finder feature using a separate TV-side component and a beeping remote, as well as possible circular touchpad or iPod-like scrolling controls for channels and volume. A later discussion raised uncertainty about whether the remote should be television-only or also support DVD/VCR or other non-internet functions, so the group decided to check the requirements before settling that compatibility question. The meeting closed with plans for questionnaires, individual work after lunch, and idea generation for the next meeting.",
+    "decisions": [
+      {
+        "decision": "Teletext will be removed from the remote-control requirements.",
+        "decided_by": "Speaker 1",
+        "evidence": "Teletext is apparently outdated. So, due to internet popularity. So that's off the list."
+      },
+      {
+        "decision": "The remote will not include extra internet features.",
+        "decided_by": "Speaker 1",
+        "evidence": "our remote should be used only for television. No extra internet, kind of fancy things, just the remote and the television."
+      },
+      {
+        "decision": "The design will incorporate the corporate image, including the phrase and company colors.",
+        "decided_by": "Speaker 1",
+        "evidence": "we need to incorporate our corporate image onto this. So, the phrase is, we put fashion in electronics. So, let's be fashionable, I guess. If we have something, I mean, silver and gold or yellow are our colors."
+      },
+      {
+        "decision": "The target group will be teenagers and young professionals in the 19 to 35 range.",
+        "decided_by": null,
+        "evidence": "our target age group would be the 19 to 35 range? Yeah, teenagers and young professionals."
+      },
+      {
+        "decision": "Speech recognition will not be included in the remote.",
+        "decided_by": null,
+        "evidence": "even though we're not talking about speech recognition, our target group should still be teenagers and young professionals?"
+      },
+      {
+        "decision": "The remote will include a finder feature with a separate TV-side component, making it a two-part package.",
+        "decided_by": null,
+        "evidence": "Yeah, so it would be a two -part package. Okay. So we get to design that, too."
+      },
+      {
+        "decision": "The finder feature will use a beep on the remote rather than relying on a light.",
+        "decided_by": null,
+        "evidence": "Seems like a beep seemed the most interesting to me."
+      },
+      {
+        "decision": "The remote will have a power button.",
+        "decided_by": null,
+        "evidence": "Okay, so we definitely want a power button and numbers. Yeah."
+      },
+      {
+        "decision": "The group will hold off on deciding DVD or broader device compatibility until the project requirements are checked.",
+        "decided_by": "Speaker 1",
+        "evidence": "so I'll check that and update you on the next so like if we have that we'll hold off on that but yeah"
+      },
+      {
+        "decision": "The group will have 30 minutes of individual work after lunch.",
+        "decided_by": "Speaker 1",
+        "evidence": "when we come back after lunch we'll have 30 minutes of individual work"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Speaker 1 will put the meeting minutes in the shared documents folder.",
+        "owner": "Speaker 1",
+        "deadline": null,
+        "evidence": "I've been taking minutes in the meetings, and I'll be putting them in the shared documents folder, so if there's anything you need to refer to, you can find them in there."
+      },
+      {
+        "task": "Check the project requirements and update the group about whether the remote is only for television or also for DVD or other non-internet functions.",
+        "owner": "Speaker 1",
+        "deadline": "the next",
+        "evidence": "actually our new project requirements I'm not sure if they meant use only for television as and not for dvd or just not internet type thing so I'll check that and update you on the next"
+      },
+      {
+        "task": "Finish their questionnaire.",
+        "owner": "everyone",
+        "deadline": null,
+        "evidence": "everyone's gonna go finish their questionnaire"
+      },
+      {
+        "task": "Think about the things discussed and bring some ideas to the next meeting.",
+        "owner": "everyone",
+        "deadline": "our next meeting",
+        "evidence": "think about the things we've discussed and bring some ideas to our next meeting"
+      }
+    ]
+  }
+}

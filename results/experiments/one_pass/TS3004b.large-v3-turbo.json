@@ -1,0 +1,43 @@
+{
+  "record": {
+    "summary": "The meeting focused on redefining the remote control concept after new requirements clarified that it should be for television only and aimed mainly at 40-plus users. The team reviewed user research showing that many people use only a small share of remote-control buttons, lose remotes, and value attractive design. They discussed technical operation, infrared patterns, batteries, LEDs, usability, Teletext, LCD, speech recognition, and possible styling inspired by mobile phones. The group settled on a simple one-level TV remote with standard functions, Teletext, and backlighting, while rejecting speech recognition and LCD as unsuitable.",
+    "decisions": [
+      {
+        "decision": "The product will be a TV remote control only, not a universal remote control.",
+        "decided_by": "personal coach",
+        "evidence": "I just got an email from the... From the personal coach. And it should be a TV remote control only. So, we have to change that part."
+      },
+      {
+        "decision": "The remote control will not include speech recognition.",
+        "decided_by": "Speaker 0",
+        "evidence": "So, we have to make some decisions. Okay, no speech recognition."
+      },
+      {
+        "decision": "The remote control will include lights under the numbers/buttons that turn on briefly after a button is pressed.",
+        "decided_by": null,
+        "evidence": "Do we make a light under the numbers and everything? Yeah, I think so. If you press something, it lights up for a few seconds, so you can see what other buttons there are. Okay?"
+      },
+      {
+        "decision": "The lighting should turn on when the remote is used and turn off after about 20 seconds.",
+        "decided_by": null,
+        "evidence": "if you use one button, it must turn on for 20 seconds, and then it must turn on. Yeah, that's right. That's what I said. It's the same as the telephone."
+      },
+      {
+        "decision": "The remote control will use one level rather than a two-level design.",
+        "decided_by": null,
+        "evidence": "So we just keep it one level then? Yeah, yeah, one level."
+      },
+      {
+        "decision": "Teletext will be included rather than skipped.",
+        "decided_by": null,
+        "evidence": "Teletext option... Maybe we have to skip that one. I'm not sure. I don't think so. I think a lot of people use Teletext. Yeah, and it's on your computer. It's still used. It's on your television. It's only one button, so I don't think... Yeah. We definitely should use it."
+      },
+      {
+        "decision": "The remote control will not use an LCD display.",
+        "decided_by": null,
+        "evidence": "LCD doesn't work for 12 and a half euros, I think. I don't think it's very usable in remote control. Especially when you only have TV functions on it."
+      }
+    ],
+    "action_items": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "record": {
+    "summary": "The meeting reviewed earlier requirements for the remote control, including usability, simple controls, text TV, and a nice look. The team discussed market and trend input suggesting a fancy, innovative product for a young audience, then compared options such as soft materials, changeable fronts, LCD, scroll wheels, rechargeable batteries, and speech recognition. They settled on a modern iPod/MP3-player-like direction with interchangeable fronts, hard plastic, backlighting, rechargeable batteries, and a volume scroll wheel. They decided to skip the LCD but, at the end, to include speech recognition as an innovative feature.",
+    "decisions": [
+      {
+        "decision": "The remote control will have a modern iPod-like or MP3-player-like look rather than an old remote-control look.",
+        "decided_by": null,
+        "evidence": "Okay so just finish it So we make it a bit like m that one probably\nBu Yeah I agree more like iPod\nYeah Is that okay"
+      },
+      {
+        "decision": "The product will include five changeable fronts.",
+        "decided_by": "Speaker A",
+        "evidence": "Yeah five Let's give five"
+      },
+      {
+        "decision": "The case and buttons will use hard plastic rather than a rubber or spongy case.",
+        "decided_by": null,
+        "evidence": "So just hard plastic Okay\nYeah"
+      },
+      {
+        "decision": "The remote control will use rechargeable batteries rather than a separate accumulator, kinetic power, or solar cells.",
+        "decided_by": null,
+        "evidence": "No just rechargeable batteries"
+      },
+      {
+        "decision": "The remote control will include a scroll wheel for volume only, not for channel changing.",
+        "decided_by": null,
+        "evidence": "The scroll wheels that's cool That's for the volume\nYeah scroll wheels um\nYeah that's good We can use multiple scroll wheels w if we want to But I think just the volume is enough\nYeah\nUh For channels it's not handy because you scroll too fast"
+      },
+      {
+        "decision": "The team decided not to include an LCD display.",
+        "decided_by": "Speaker A",
+        "evidence": "And uh the L_C_D_ So we need uh the expensive most expensive chip if we use an L_C_D_\nMm\nI don't think that's an opportunity Just skip it Because we don't have time for that to to put it in"
+      },
+      {
+        "decision": "The team decided to include speech recognition because it is a good feature.",
+        "decided_by": "Speaker A",
+        "evidence": "Okay we just put it in because it's a good feature We have to stop now Okay just We have to stop it now"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Speaker B will check what the technology department exactly meant about the speech possibilities.",
+        "owner": "Speaker B",
+        "deadline": null,
+        "evidence": "I'll check what they exact mean So uh"
+      },
+      {
+        "task": "Speaker B will take a look at the channel button layout.",
+        "owner": "Speaker B",
+        "deadline": null,
+        "evidence": "So but that's for that's for you 'cause it's\nYeah okay I'll d I'll take a look at it"
+      },
+      {
+        "task": "I_D_ and U_I_D_ will work together on the prototype drawing on the smart board.",
+        "owner": "I_D_ and U_I_D_",
+        "deadline": "the next next meeting",
+        "evidence": "I_D_ and U_I_D_ work together on prototype drawing on smart board\nUh that I think that's the next next meeting"
+      },
+      {
+        "task": "Speaker B will ask her whether the drawing setup can work better because it does not work properly.",
+        "owner": "Speaker B",
+        "deadline": null,
+        "evidence": "Maybe the ones we are going to draw there Maybe we have to ask uh to the the mm to her if it has if it can work better than this Because it doesn't work properly\nNo\nSo maybe you have to ask her\nYeah okay"
+      }
+    ]
+  }
+}

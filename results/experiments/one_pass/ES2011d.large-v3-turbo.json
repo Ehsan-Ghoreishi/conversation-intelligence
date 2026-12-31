@@ -1,0 +1,36 @@
+{
+  "record": {
+    "summary": "The meeting reviewed the prototype for a squishy, fruit-themed remote control with an iPod-like wheel/button and interchangeable rubber base. The group checked production costs and noted the estimated total was below the target budget. They evaluated the concept against criteria such as appearance, materials, innovation, ease of use and comfort. After discussing comfort issues with fruit-shaped bases, they leaned toward changing the shape and using colors or printed designs instead of many different physical fruit shapes. They also briefly evaluated the project process, teamwork and meeting tools.",
+    "decisions": [
+      {
+        "decision": "The remote control will use batteries and a regular chip for the more advanced iPod-like button.",
+        "decided_by": null,
+        "evidence": "we decided on batteries, and the regular chip would be necessary for the more advanced iPod -like button."
+      },
+      {
+        "decision": "The group agreed the design fit the budget and was satisfactory and trendy.",
+        "decided_by": "Speaker 3",
+        "evidence": "we all kind of agree that our product is satisfactory, it fits the budget, and it's trendy."
+      },
+      {
+        "decision": "The group agreed to change the remote shape, with the broccoli-like shape favored over the other fruit shapes.",
+        "decided_by": null,
+        "evidence": "So, well, yeah, the broccoli, I guess, wins. Yeah. Yeah, I'd agree with changing the shape."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Contact the company that makes the plastic part to clarify what the flat, single-curve and double-curve options mean.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I guess we'd have to contact the company that makes them and see."
+      },
+      {
+        "task": "Write final reports.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So, I guess we're supposed to write final reports."
+      }
+    ]
+  }
+}

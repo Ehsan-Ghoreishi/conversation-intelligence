@@ -1,0 +1,77 @@
+{
+  "record": {
+    "summary": "The team reviewed and refined the prototype concept for a remote control, including speech recognition, a slide-out second layer, lighting, buttons, materials, and extra functions. They agreed the design remains within budget at about twelve point three Euros, even with the advanced chip and sample speaker included. They also evaluated the concept against criteria such as beauty, fancy look-and-feel, ease of use, innovation, and target audience fit. The meeting ended with remaining follow-up work such as drawing the recharger, writing the final report, and taking pictures.",
+    "decisions": [
+      {
+        "decision": "Speech recognition will be included, using the advanced chip.",
+        "decided_by": null,
+        "evidence": "Okay yeah Well then then we're gonna put it in / No Yeah we're gonna use the advanced chip then"
+      },
+      {
+        "decision": "The remote will use a slide-open second level rather than a clap-open mechanism.",
+        "decided_by": null,
+        "evidence": "You can do it that it claps open but I think that's not solid enough If that breaks then you're screwed / No you gotta slide it Yeah it's right"
+      },
+      {
+        "decision": "The basic case design will be a square form with round corners made from hard plastic, with colour-changeable and transparent options.",
+        "decided_by": null,
+        "evidence": "Simply a square with uh round corners So that's basically it Uh the material should be hard plastic / Uh colour changeable and also transparent"
+      },
+      {
+        "decision": "The num-pad will have twelve buttons, including the missing zero and two stripe buttons.",
+        "decided_by": null,
+        "evidence": "you missed the no uh the zero and uh the two stripes / Yeah okay That's that's below that then It's uh twelve buttons"
+      },
+      {
+        "decision": "The second level will contain non-basic functions such as speech buttons, menu navigation with arrows, video or external source switching, and colour buttons.",
+        "decided_by": null,
+        "evidence": "Uh i the the speech functions buttons / Menu button With uh maybe uh arrows So you can uh scroll in the navigate the menu / one left for the Right the video channel Play Station etcetera / Colour buttons And then we choose green uh blue and red"
+      },
+      {
+        "decision": "The LED colour selection will use separate colour buttons for green, blue and red.",
+        "decided_by": null,
+        "evidence": "Or we just make it three buttons all the colours on it Just red yel uh red green and / Colour buttons And then we choose green uh blue and red"
+      },
+      {
+        "decision": "The slide panel will have general backlight, but not separate backlit buttons, and the buttons themselves will be grey or semi-transparent.",
+        "decided_by": null,
+        "evidence": "Okay maybe just some light uh to to light it all up So you can see what's really there Not just not re on the buttons or something Just a green light or some blue light / Yeah just backlight Not not the buttons And th and the the normal backlights also not the buttons but behind the buttons So the buttons are just grey"
+      },
+      {
+        "decision": "The teletext button will use three stages.",
+        "decided_by": null,
+        "evidence": "I think um Yeah the three stages Yes / Oh just three stages you Yeah that's okay"
+      },
+      {
+        "decision": "The design will include a call or beep function, requiring a small speaker.",
+        "decided_by": null,
+        "evidence": "And and you need n uh a button to call it to let it beep / No no I want that in / No we need that That's usable / Yeah th the speaker is very small as well right"
+      },
+      {
+        "decision": "The current design is considered within budget at twelve point three Euros.",
+        "decided_by": null,
+        "evidence": "So I think we are pretty much in the right direction because it's twelve point three Euros / In the budget yeah"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Write the final report.",
+        "owner": "Speaker A",
+        "deadline": null,
+        "evidence": "Yes I think just I just write a final report"
+      },
+      {
+        "task": "Draw the recharger for the remote control.",
+        "owner": null,
+        "deadline": "afterwards",
+        "evidence": "Yeah just draw it afterwards / But you still have to draw the resi the recharger Okay"
+      },
+      {
+        "task": "Take pictures.",
+        "owner": "Speaker D",
+        "deadline": "afterwards",
+        "evidence": "I should take some pictures uh / Mm we can do it afterwards so"
+      }
+    ]
+  }
+}

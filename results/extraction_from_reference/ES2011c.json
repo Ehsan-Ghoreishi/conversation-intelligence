@@ -1,0 +1,60 @@
+{
+  "record": {
+    "summary": "The meeting reviewed the conceptual design for an iPod-style remote control, including components, materials, interface, power, casing, and fashion trends. The team discussed using a wheel-based interface with minimal physical buttons and relying on the television screen for menu functions rather than adding a screen to the remote. They considered a fruit-and-vegetable fashion theme, spongy stress-ball-like materials, interchangeable covers, and where batteries and branding would fit. The group also identified follow-up work on programming, material options, prototypes, look and feel, user interface design, and product evaluation.",
+    "decisions": [
+      {
+        "decision": "The remote control will not include DVD functionality.",
+        "decided_by": "Speaker A",
+        "evidence": "We're um we're actually not having D_V_D_ that was one of th I I was sorry I I meant to update you on that Um"
+      },
+      {
+        "decision": "The remote itself should not have a screen; the television will serve as the screen for menu options.",
+        "decided_by": null,
+        "evidence": "Yeah So the T_V_ is the screen that yeah So it would have all these different options of changing"
+      },
+      {
+        "decision": "The team decided not to add a screen to the remote because it would be expensive.",
+        "decided_by": null,
+        "evidence": "Yeah well we don't want the screen I guess but um 'cause that just it does seem like it that would be like incredibly expensive"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into how the remote would be programmed and how its functions would work with the television menu.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So I guess we have to look into the um like the programming how this how they actually programme these things and if that's yeah"
+      },
+      {
+        "task": "The Industrial Designer should look into how to achieve a technologically innovative spongy feel or find a better material solution.",
+        "owner": "Industrial Designer",
+        "deadline": null,
+        "evidence": "maybe again our Industrial Designer should look into that or find come up with a solution that's better than mine"
+      },
+      {
+        "task": "Contact the relevant department to find out the cost of the alternative cover options.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "we can just contact our relevant department for that and just see what the cost is for covering that or covering that"
+      },
+      {
+        "task": "Make two prototype options and ask users which one is best.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "for now we can do two prototypes maybe and then hi try and ask users what the best is"
+      },
+      {
+        "task": "Work on the look and feel of the design and user interface design using play-dough.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "you two are going to be playing with play-dough Um and working on the look and feel of the design and user interface design"
+      },
+      {
+        "task": "Do product evaluation.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "you're gonna be doing protu product evaluation"
+      }
+    ]
+  }
+}

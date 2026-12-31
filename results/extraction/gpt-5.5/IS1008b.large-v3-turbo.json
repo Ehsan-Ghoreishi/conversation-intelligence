@@ -1,0 +1,48 @@
+{
+  "record": {
+    "summary": "The meeting reviewed functional design requirements for a new remote control, including basic TV controls, ease of finding the remote, durability, waterproofing, feedback cues and battery concerns. Management constraints and aims were presented, including avoiding teletext, limiting the remote to TV use, and using the product to establish a corporate image. Marketing input highlighted a target price, production cost concerns, user willingness to pay for trendy features, and strong interest in speech recognition. The group discussed risks and technical issues around speech recognition, then postponed final feature selection for further discussion after lunch and in the next meeting.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be considered as a requirement in the new project design.",
+        "decided_by": "management",
+        "evidence": "The one is, the teletext becomes out model. Okay, because of the computer systems and new technology. So we don't need to consider really about the teletext and all in our new project design."
+      },
+      {
+        "decision": "The remote control should be used only for the TV.",
+        "decided_by": "management",
+        "evidence": "And the second one is about the remote control should be used only for the TV. That's what our management says."
+      },
+      {
+        "decision": "The group will take a lunch break, discuss the ideas further, and return to them in the next meeting.",
+        "decided_by": "Speaker 2",
+        "evidence": "What we'll do is we'll take for lunch break. Okay. Then, uh, we can discuss further more. Okay. With our ideas and then we will come back again in the, the next meeting."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Christine should add an unbreakable feature to her outline design.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "So, if you can add the future, okay, for your fabric, whatever, in your outline design, okay, with unbreakable, okay, I think that will give a lot of advantage for our product."
+      },
+      {
+        "task": "Speaker 1 should find out the timeframe needed to develop the speech recognition feature.",
+        "owner": "Speaker 1",
+        "deadline": null,
+        "evidence": "I don't think it's the difficult and we need to know how much is the timeframe you need to develop apart from what you have today.\nOkay. We'll find that out."
+      },
+      {
+        "task": "Speaker 2 should send the minutes of the meeting.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "I'll send you minutes of meeting"
+      },
+      {
+        "task": "All participants should put their information in the sharing folder.",
+        "owner": "all participants",
+        "deadline": null,
+        "evidence": "please put your all information in the sharing folder so everybody can share the information."
+      }
+    ]
+  }
+}

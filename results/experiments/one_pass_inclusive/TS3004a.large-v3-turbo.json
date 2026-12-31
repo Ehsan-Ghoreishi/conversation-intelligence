@@ -1,0 +1,26 @@
+{
+  "record": {
+    "summary": "The meeting introduced the remote control design project and its agenda, including functional, conceptual and detailed design stages. Participants used the smart board briefly and then discussed constraints such as a selling price of about 25 euros and a target profit of 50 million euros. They agreed the product should be a universal remote control, not only for the TV but also for devices such as VCR and DVD players. The group also discussed possible usability and design ideas, including button layout, durability, batteries or recharging, touch screens, and whether the remote should fold open.",
+    "decisions": [
+      {
+        "decision": "The remote control will be a universal remote control for multiple devices, not just a TV.",
+        "decided_by": null,
+        "evidence": "so we just say just say it's a universal remote yeah okay\nperfect and uh also for the vcr and uh dvd player and everything just okay\nnot just the tv\nno just everything okay"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Make a calculation of how many remote controls must be sold to make 50 million euros.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "can someone make a calculation about how many we have to sell these to make 50 million"
+      },
+      {
+        "task": "The marketing expert should work on the user requirements specification by looking at what is in the market, what is normal, what users want to do with the remote control, and what they need on their own remote control.",
+        "owner": "the marketing expert",
+        "deadline": "in 30 minutes",
+        "evidence": "for for me uh the marketing expert the user requirements specification do i need to think as a user as uh uh only the looks and uh\njust if what's in the market what's normal uh what kind of do you want to do with remote control what do you need on your own remote control\nsee you in 30 minutes"
+      }
+    ]
+  }
+}

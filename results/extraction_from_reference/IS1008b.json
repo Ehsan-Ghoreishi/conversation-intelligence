@@ -1,0 +1,54 @@
+{
+  "record": {
+    "summary": "The meeting focused on the functional design for a new remote control product, with presentations from Christine, Ed and Agnes. Management constraints were shared, including not designing for teletext and making the remote only for the T_V_. The group discussed possible product features such as durability, slim design, speech recognition, easy finding, waterproofing, simple buttons and a sleek user interface, but did not settle the final feature list. Marketing input covered a target sales price, production price and survey findings about willingness to pay for trendy features. The meeting ended with follow-up work to share information, send minutes and decide which features to include after the meeting.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be considered in the new project design.",
+        "decided_by": "management",
+        "evidence": "the teletext becomes uh outmoded okay because if uh because of the computer systems and the new technology So we don't need to consider really about the teletext all in our new project design"
+      },
+      {
+        "decision": "The remote control should be used only for the T_V_.",
+        "decided_by": "management",
+        "evidence": "the remote control Should be used only for the T_V_ That's what our uh management says"
+      },
+      {
+        "decision": "The group will continue discussion in their areas and come back again in the next meeting.",
+        "decided_by": "Speaker A",
+        "evidence": "we can discuss furthermore okay with our areas and uh then we will come back again in the in the next meeting"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Send a mail with the project aim and financial information.",
+        "owner": "Speaker A",
+        "deadline": null,
+        "evidence": "I will I will send you a mail okay The project may be the the project aim okay At the end of the day the company uh wants to make at least uh the fifty million Euro"
+      },
+      {
+        "task": "Find out the timeframe needed to develop the speech recognition feature.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "we need to know how much is the timeframe you need to develop apart from uh what today\nOkay we'll find that out"
+      },
+      {
+        "task": "Make a decision about what features to include.",
+        "owner": null,
+        "deadline": "after the meeting",
+        "evidence": "Should we maybe make a decision about what features we actually want to include 'cause we've thrown a lot of features onto the table but\ndo we actually want to incorporate all of them or have we missed anything\nI think we should take that as an action item for after the meeting"
+      },
+      {
+        "task": "Send the minutes of meeting.",
+        "owner": "Speaker A",
+        "deadline": null,
+        "evidence": "I'll send you minutes of meeting"
+      },
+      {
+        "task": "Put all information in the sharing folder so everybody can share it.",
+        "owner": "all",
+        "deadline": null,
+        "evidence": "please put your all information in the sharing folder so everybody can share the information"
+      }
+    ]
+  }
+}

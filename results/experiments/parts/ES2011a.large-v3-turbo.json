@@ -1,0 +1,36 @@
+{
+  "record": {
+    "summary": "The kickoff meeting introduced team roles and reviewed the agenda, including tool training, the project plan, and timing for the next meeting. The project aim was set as designing a remote control that is original, trendy, and user-friendly, with a selling price goal of 25 euro and profit aim of 50 million euro. The team practiced using the whiteboard, reviewed business targets, and brainstormed early remote-control ideas such as making it easier to find, reducing excessive buttons, adding screen-based or TV-screen features, and using sound, light, vibration, magnets, or a fixed storage place. Participants also discussed constraints such as the $12.50 manufacturing budget and physical design ideas including water resistance, tactile feel, avoiding sweaty hands, and adding a clip.",
+    "decisions": [
+      {
+        "decision": "The project will aim to produce a remote control that is original, trendy, and user-friendly.",
+        "decided_by": "Speaker 1",
+        "evidence": "So our aim is to produce a remote control that is original, trendy, and user -friendly."
+      },
+      {
+        "decision": "The selling price goal is 25 euro and the profit aim is 50 million euro.",
+        "decided_by": "Speaker 1",
+        "evidence": "Selling price is 25 euro. Profit aim, 50 million euro."
+      },
+      {
+        "decision": "The next meeting will be in another 30 minutes.",
+        "decided_by": "Speaker 1",
+        "evidence": "come up with some new ones for the next meeting, which will be in another 30 minutes."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look into the initial ideas and come up with some new ones for the next meeting.",
+        "owner": "all",
+        "deadline": "the next meeting, which will be in another 30 minutes",
+        "evidence": "We've got some initial ideas that we can all look into. Um, and come up with some new ones for the next meeting, which will be in another 30 minutes."
+      },
+      {
+        "task": "Find out how much the screen idea would cost, probably on the internet.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "And then we have to see how much that would be.\nWell, some... We can find out, probably on the internet. I'll watch it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "record": {
+    "summary": "The meeting reviewed user research, technical functions, and working design ideas for a new remote control. User findings suggested that people dislike cluttered remotes and mainly use channel selection, volume, power, and related core controls. The group discussed a finder/location feature, likely using a separate sender and a buzzer on the remote, plus requirements to keep the product TV-focused and aligned with the company fashion image. They also discussed reducing the number of buttons, possible touchpad-style controls, and whether DVD compatibility should be included, but that point was left for clarification.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be included in the remote control design.",
+        "decided_by": "new project requirements",
+        "evidence": "Teletext is apparently outdated. So, due to internet popularity. So that's off the list."
+      },
+      {
+        "decision": "The remote should be used only for television, with no extra internet or similar features.",
+        "decided_by": "new project requirements",
+        "evidence": "Also, our remote should be used only for television. No extra internet, kind of fancy things, just the remote and the television."
+      },
+      {
+        "decision": "The design must incorporate the corporate image and use the company\u2019s fashion-oriented branding and colors.",
+        "decided_by": "new project requirements",
+        "evidence": "And also, we need to incorporate our corporate image onto this. So, the phrase is, we put fashion in electronics. So, let's be fashionable, I guess. If we have something, I mean, silver and gold or yellow are our colors."
+      },
+      {
+        "decision": "The finder feature will be treated as a two-part package with a separate component for locating the remote.",
+        "decided_by": null,
+        "evidence": "Okay. So it's now, like, a two -part thing. Yeah, so it would be a two -part package. Okay. So we get to design that, too. Make it fashionable. Okay."
+      },
+      {
+        "decision": "The remote will have a power button and number controls.",
+        "decided_by": null,
+        "evidence": "Okay, so we definitely want a power button and numbers. Yeah."
+      },
+      {
+        "decision": "The team will hold off on deciding DVD compatibility until the television-only requirement is clarified.",
+        "decided_by": "Speaker 1",
+        "evidence": "I'm not sure if they meant use only for television as and not for dvd or just not internet type thing so I'll check that and update you on the next so like if we have that we'll hold off on that"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Put the meeting minutes in the shared documents folder.",
+        "owner": "Speaker 1",
+        "deadline": "next time",
+        "evidence": "I've been taking minutes in the meetings, and I'll be putting them in the shared documents folder, so if there's anything you need to refer to, you can find them in there. I'll get the ones up from next time. They're not finished yet."
+      },
+      {
+        "task": "Check whether the television-only requirement excludes DVD compatibility and update the team.",
+        "owner": "Speaker 1",
+        "deadline": "the next",
+        "evidence": "I'm not sure if they meant use only for television as and not for dvd or just not internet type thing so I'll check that and update you on the next"
+      },
+      {
+        "task": "Finish the questionnaire.",
+        "owner": "everyone",
+        "deadline": "when we come back after lunch",
+        "evidence": "everyone's gonna go finish their questionnaire then when we come back after lunch"
+      },
+      {
+        "task": "Think about the discussed design issues and bring ideas to the next meeting.",
+        "owner": "everyone",
+        "deadline": "our next meeting",
+        "evidence": "think about the things we've discussed and bring some ideas to our next meeting"
+      }
+    ]
+  }
+}

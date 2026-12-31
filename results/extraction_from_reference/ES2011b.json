@@ -1,0 +1,78 @@
+{
+  "record": {
+    "summary": "The meeting reviewed user needs, technical functions, and working design options for the remote control. The team discussed research showing users prefer fewer buttons and mainly use channel, volume, power, and related functions. New requirements were introduced: teletext is out, the product should focus on television use without internet-style extras, and it should reflect the company fashion-oriented image. The group then discussed target users, a locator/finder function, speech recognition, and possible input designs such as an iPod-like scrolling control.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be included because it is considered outdated.",
+        "decided_by": "Speaker A",
+        "evidence": "teletext is apparently outdated so due to internet popularity so that's off the list"
+      },
+      {
+        "decision": "The remote should not include extra internet-style features and should focus on television use.",
+        "decided_by": "Speaker A",
+        "evidence": "also our remote should be used only for television um no extra internet kinda fancy things just the remote and the television"
+      },
+      {
+        "decision": "The remote design should incorporate the corporate image and use the company fashion theme and colours.",
+        "decided_by": "Speaker A",
+        "evidence": "also we need to incorporate our corporate image onto this so um the phrase is we put fashion in electronics so let's be fashionable I guess Um if we have something I mean silver and and gold or yellow are our colours"
+      },
+      {
+        "decision": "The remote will include a finder or locator function.",
+        "decided_by": null,
+        "evidence": "do we wanna go ahead and design this thing with the finder button So\nI think that seems to yeah Mm\nIt's easy to implement"
+      },
+      {
+        "decision": "The target group will remain teenagers and young professionals.",
+        "decided_by": null,
+        "evidence": "So do you think even though we're not talking about speek speech recognition our target group should still be teenagers and young professionals Huh\nYeah I think so\nYeah Just there"
+      },
+      {
+        "decision": "Speech recognition will not be pursued because it is difficult to implement and likely too expensive for the budget.",
+        "decided_by": null,
+        "evidence": "speech recognition is really hard to programme and also if the T_V_ is on it's making sound and the people on the T_V_ are talking and if somebody says like one then the T_V_'s gonna switch itself to channel one or it seems like a silly I'm not sure how you would implement it\nAnd if if you consider our budget it probably if you consider our budget to h have speech recognition programmed in every single remote might be a little pricey Yeah Right so um yeah\nYeah I'm happy with that Completely"
+      },
+      {
+        "decision": "The locator function will use a separate two-part package with a sender separate from the remote.",
+        "decided_by": null,
+        "evidence": "Yeah so it would be a two part package"
+      },
+      {
+        "decision": "The locator function on the remote will use sound rather than relying on a light.",
+        "decided_by": null,
+        "evidence": "Um on the T_V_ or on the phone Um it seemed like a a beep seemed the most reasonable to me\nAnd like if the if the phone's under the couch you might not see the light so yeah\nYou can hear it's under the couch yeah"
+      },
+      {
+        "decision": "The remote should have a separate power button.",
+        "decided_by": null,
+        "evidence": "It might be confusing Yeah Yeah Besides you like to be able to go power I have the power I guess So we definitely want a power button and numbers Right\nYeah"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Speaker A will put the meeting minutes in the shared documents folder.",
+        "owner": "Speaker A",
+        "deadline": "next time",
+        "evidence": "I've been taking meetings on the minute minutes on the meetings and I'll be putting them in the shared documents folder so if there's anything you need to refer to you can find them in there Um I I'll get the ones up for next time"
+      },
+      {
+        "task": "Speaker A will check whether the new project requirement excludes DVD capability and update the team.",
+        "owner": "Speaker A",
+        "deadline": "on the next",
+        "evidence": "You know actually our our new project requirements I'm not sure if they meant o onl use only for television as in not for D_V_D_ or just not internet type things So I'll I'll check that and update you on the next"
+      },
+      {
+        "task": "Everyone will finish their questionnaire.",
+        "owner": "everyone",
+        "deadline": null,
+        "evidence": "so everyone's gonna go finish their questionnaire"
+      },
+      {
+        "task": "Everyone will think about the topics discussed and bring new ideas to the next meeting.",
+        "owner": "everyone",
+        "deadline": "our next meeting",
+        "evidence": "so think about the things we've discussed and bring some new ideas to our next meeting"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "record": {
+    "summary": "The meeting covered the conceptual design of a simplified remote control aimed at a distinctive, tactile, fruit-and-vegetable-themed product. The group decided the remote would not include DVD functionality or its own screen, instead relying on a TV-displayed menu controlled through a touch-based or wheel-like interface to reduce clutter and cost. They explored physical design options including a handheld squishy form, harder plastic components, interchangeable covers, and spongy materials. The team agreed to pursue two prototype directions, compare them with user feedback, and follow up on programming, costs, look and feel, user interface design, and product evaluation.",
+    "decisions": [
+      {
+        "decision": "The remote will not include DVD functionality.",
+        "decided_by": "Speaker 0",
+        "evidence": "We're actually not having DVD."
+      },
+      {
+        "decision": "The remote will not include its own screen.",
+        "decided_by": null,
+        "evidence": "Well, we don't want the screen, I guess, but, um, cause that just, it does seem like it would, that would be like incredibly expensive"
+      },
+      {
+        "decision": "The remote should rely on a menu shown on the TV rather than many physical buttons on the remote.",
+        "decided_by": null,
+        "evidence": "it brings up like the menu on the TV and you can just scroll around to do the timer to do the. Yeah. Yeah."
+      },
+      {
+        "decision": "The remote should use a touch-based graphical interface concept.",
+        "decided_by": null,
+        "evidence": "So, yeah, I think, I mean, I think, I think the touch -based graphical interface is a really cool idea"
+      },
+      {
+        "decision": "The product concept will focus on a handheld squishy form.",
+        "decided_by": null,
+        "evidence": "I think the hand... I think the handheld parts, definitely."
+      },
+      {
+        "decision": "The team will make two prototype directions for now and use user feedback to compare them.",
+        "decided_by": null,
+        "evidence": "For now, we can do two prototypes, maybe. And then... Yeah. Try and ask users what the best is."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Industrial designers should look into how to achieve a spongy feel or propose a better technologically innovative solution.",
+        "owner": "industrial designers",
+        "deadline": null,
+        "evidence": "maybe, again, our industrial designers should look into that or come up with a solution that's better than mine."
+      },
+      {
+        "task": "Look into how the remote and TV menu programming would work.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So I guess we have to look into the, like the programming, how this, how they actually program these things."
+      },
+      {
+        "task": "Contact the relevant department to find out the cost of covering each of the alternative parts.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "we can just contact our relevant department for that. Yeah. And see what the cost is for covering that or covering that."
+      },
+      {
+        "task": "Create two prototypes for the alternative design directions.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "For now, we can do two prototypes, maybe."
+      },
+      {
+        "task": "Ask users which prototype or design direction is best.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Try and ask users what the best is."
+      },
+      {
+        "task": "Work with Play-Doh on the look and feel of the design and the user interface design.",
+        "owner": "you two",
+        "deadline": null,
+        "evidence": "you two are going to be playing with Play -Doh. Um... And working on the look and feel of design and user interface design."
+      },
+      {
+        "task": "Do product evaluation.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "You're gonna be doing product evaluation."
+      }
+    ]
+  }
+}

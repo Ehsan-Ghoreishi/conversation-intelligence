@@ -1,0 +1,94 @@
+{
+  "record": {
+    "summary": "The meeting covered functional and interaction design for a fashion-oriented remote control, including usability research, target users, core functions, and mechanical/technical options. The group decided to exclude teletext, internet-style extras, and speech recognition, while focusing on teenagers and young professionals and incorporating the company\u2019s fashion image and colors. They discussed a two-part remote-finder feature using a radio signal and beep, along with basic controls such as power, numbers, channels, and volume. DVD/VCR compatibility remained unresolved, so the group agreed to clarify the requirements before deciding that functionality.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be included in the remote control project.",
+        "decided_by": "Speaker 1",
+        "evidence": "Teletext is apparently outdated. So, due to internet popularity. So that's off the list."
+      },
+      {
+        "decision": "The remote will not include extra internet features.",
+        "decided_by": "Speaker 1",
+        "evidence": "Also, our remote should be used only for television. No extra internet, kind of fancy things, just the remote and the television."
+      },
+      {
+        "decision": "The design will incorporate the corporate image, including the phrase \u201cwe put fashion in electronics\u201d and the colors silver and gold or yellow.",
+        "decided_by": "Speaker 1",
+        "evidence": "And also, we need to incorporate our corporate image onto this. So, the phrase is, we put fashion in electronics. So, let's be fashionable, I guess. If we have something, I mean, silver and gold or yellow are our colors."
+      },
+      {
+        "decision": "The target group will be teenagers and young professionals in the 19 to 35 range.",
+        "decided_by": null,
+        "evidence": "our target age group would be the 19 to 35 range? Yeah, teenagers and young professionals."
+      },
+      {
+        "decision": "Speech recognition will not be included.",
+        "decided_by": null,
+        "evidence": "So do you think, even though we're not talking about speech recognition, our target group should still be teenagers and young professionals?"
+      },
+      {
+        "decision": "The remote-finder feature will be a two-part package with a separate unit for finding the remote.",
+        "decided_by": null,
+        "evidence": "Okay. So it's now, like, a two -part thing. Yeah, so it would be a two -part package."
+      },
+      {
+        "decision": "The remote-finder feature will use a radio signal rather than infrared line of sight.",
+        "decided_by": "Speaker 3",
+        "evidence": "IR is line of sight, so unless the remote is, like, actually in front of the TV, it's not going to work. So probably, like, a radio signal, like, on the, on the cell phone."
+      },
+      {
+        "decision": "The remote-finder alert will be a beep.",
+        "decided_by": "Speaker 3",
+        "evidence": "Seems like a beep seemed the most interesting to me."
+      },
+      {
+        "decision": "The remote will have a separate power button.",
+        "decided_by": null,
+        "evidence": "Yeah. Okay, so we definitely want a power button and numbers. Yeah."
+      },
+      {
+        "decision": "The group will hold off on deciding DVD-related functionality until the project requirements are clarified.",
+        "decided_by": "Speaker 1",
+        "evidence": "actually our new project requirements I'm not sure if they meant use only for television as and not for dvd or just not internet type thing so I'll check that and update you on the next so like if we have that we'll hold off on that"
+      },
+      {
+        "decision": "After lunch, the group will have 30 minutes of individual work.",
+        "decided_by": "Speaker 1",
+        "evidence": "then when we come back after lunch we'll have 30 minutes of individual work"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Put the meeting minutes in the shared documents folder.",
+        "owner": "Speaker 1",
+        "deadline": null,
+        "evidence": "I've been taking minutes in the meetings, and I'll be putting them in the shared documents folder, so if there's anything you need to refer to, you can find them in there."
+      },
+      {
+        "task": "Research what remote-control size is appropriate for users.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I guess we would need to do some research about, I would, about what size is appropriate and that sort of thing."
+      },
+      {
+        "task": "Check whether the new project requirements mean the remote is only for television, not DVD, or only excludes internet-type functions, and update the group.",
+        "owner": "Speaker 1",
+        "deadline": "on the next",
+        "evidence": "actually our new project requirements I'm not sure if they meant use only for television as and not for dvd or just not internet type thing so I'll check that and update you on the next"
+      },
+      {
+        "task": "Finish the questionnaire.",
+        "owner": "everyone",
+        "deadline": null,
+        "evidence": "everyone's gonna go finish their questionnaire"
+      },
+      {
+        "task": "Think about the things discussed and bring ideas to the next meeting.",
+        "owner": "everyone",
+        "deadline": "our next meeting",
+        "evidence": "think about the things we've discussed and bring some ideas to our next meeting"
+      }
+    ]
+  }
+}

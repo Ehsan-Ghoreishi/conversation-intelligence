@@ -1,0 +1,83 @@
+{
+  "record": {
+    "summary": "The group reviewed requirements and market research for a new remote control aimed at a young, trendy audience. They focused on making it easy to use while giving it a modern, flashy look closer to MP3 players or mobile phones than traditional remote controls. They settled several component choices, including rechargeable batteries, a regular chip, a plastic case, a scroll wheel, backlighting, and no LCD display. They also discussed drawing the prototype and the docking/recharging station, while speech recognition remained debated and is not clearly settled in the transcript.",
+    "decisions": [
+      {
+        "decision": "The remote control will keep to the basic functions: volume, channel selection, on/off, mute, and text TV.",
+        "decided_by": null,
+        "evidence": "And the functions are volume, channel, To choose channels, on, off, mute button, and text TV button. That's all the functions. Is that right? Yeah. Okay."
+      },
+      {
+        "decision": "The remote control will not use an LCD display.",
+        "decided_by": "Speaker 2",
+        "evidence": "And the LCD. So we need the most expensive chip if we use an LCD. I don't think that's an opportunity. Just skip it."
+      },
+      {
+        "decision": "The energy source will be rechargeable batteries rather than kinetic or solar power.",
+        "decided_by": null,
+        "evidence": "So the energy is the recharger. We already know that. Yeah, with batteries. Okay."
+      },
+      {
+        "decision": "The remote control will use a regular chip.",
+        "decided_by": null,
+        "evidence": "The chip on print is a normal one.\nYeah.\nRegular. Okay, the case is just a plastic one. Yeah, the chip is the regular one."
+      },
+      {
+        "decision": "The case will be plastic.",
+        "decided_by": null,
+        "evidence": "Regular. Okay, the case is just a plastic one. Yeah, the chip is the regular one."
+      },
+      {
+        "decision": "The design will include at least one scroll wheel.",
+        "decided_by": null,
+        "evidence": "And we need a plastic case with a scroll wheel on it at least.\nYes."
+      },
+      {
+        "decision": "The scroll wheel will be for volume rather than channel changing.",
+        "decided_by": null,
+        "evidence": "Scroll wheels. That's cool. That's for the volume.\nYeah. Scroll wheels. Yeah. Yeah. That's good. We can use multiple scroll wheels too if we want to, but I think just the volume is enough.\nI think for channels it's not handy because you scroll too fast."
+      },
+      {
+        "decision": "The case shape should be 2D rather than 3D curved.",
+        "decided_by": null,
+        "evidence": "But with 3D curved remote controls we must use rubber buttons. So we can't use the flat buttons. We need\n2D.\nYeah. I think.\nDefinitely."
+      },
+      {
+        "decision": "The remote will include flashy backlighting.",
+        "decided_by": null,
+        "evidence": "Using interface concepts. And the flashy\nlight."
+      },
+      {
+        "decision": "The design should include a docking or recharging station.",
+        "decided_by": null,
+        "evidence": "Do we have to design that as well? Yeah. The docking station?\nYeah, I think so."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Work together on the prototype drawing on the SmartBoard.",
+        "owner": "ID and you, ID",
+        "deadline": null,
+        "evidence": "ID and you, ID, work together on prototype drawing on SmartBoard."
+      },
+      {
+        "task": "Speaker 0 will take a look at the layout for the channel switching buttons.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "So, but that's for you.\nYeah, okay. I'll take a look at it."
+      },
+      {
+        "task": "Check whether the regular chip is the right chip choice.",
+        "owner": "Speaker 3",
+        "deadline": null,
+        "evidence": "You have the simple one, regular and advanced, so it should be regular in this second.\nOkay.\nI think I'll just check it."
+      },
+      {
+        "task": "Design the docking station for the remote control.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Do we have to design that as well? Yeah. The docking station?\nYeah, I think so."
+      }
+    ]
+  }
+}

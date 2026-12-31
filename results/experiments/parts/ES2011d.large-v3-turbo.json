@@ -1,0 +1,64 @@
+{
+  "record": {
+    "summary": "The meeting covered the design and evaluation of a squishy remote control concept, initially described with an interchangeable rubbery base, batteries, a regular chip, a scroll-wheel-style button, and locator-related features. The team reviewed costs, uncertainties about plastic-part shape classifications, and evaluation criteria, then identified weaknesses in material/technological innovation and physical comfort. After considering alternatives, they decided to change the remote\u2019s shape, with the broccoli-like form preferred because it seemed more comfortable to hold. They later reflected that the product was satisfactory, within budget, and trendy, and noted remaining administrative work such as filling in forms and writing final reports.",
+    "decisions": [
+      {
+        "decision": "The remote control design will include an interchangeable squishy, spongy, rubbery base that can change color or fruit design.",
+        "decided_by": null,
+        "evidence": "And the base of the remote control, which has a squishy, spongy, rubbery feel, is interchangeable, so you can change the color according to your living room or whatever."
+      },
+      {
+        "decision": "The product will use batteries and a regular chip for the more advanced iPod-like button.",
+        "decided_by": null,
+        "evidence": "we decided on batteries, and the regular chip would be necessary for the more advanced iPod -like button."
+      },
+      {
+        "decision": "The evaluation criteria will be completed separately and then discussed.",
+        "decided_by": "Speaker 3",
+        "evidence": "Um, we can do it separately and then discuss it."
+      },
+      {
+        "decision": "The group decided to change the remote\u2019s shape, with the broccoli-like shape treated as the preferred option.",
+        "decided_by": null,
+        "evidence": "So, well, yeah, the broccoli, I guess, wins. Yeah. Yeah, I'd agree with changing the shape."
+      },
+      {
+        "decision": "The group concluded that the product was satisfactory, within budget, and trendy.",
+        "decided_by": null,
+        "evidence": "we all kind of agree that our product is satisfactory, it fits the budget, and it's trendy."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Contact the company that makes the plastic parts to clarify what the flat, single curve, and double curve options mean.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I guess we'd have to contact the company that makes them and see."
+      },
+      {
+        "task": "Fit the battery case into the remote control design.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "And we will have to fit the battery case in there somehow."
+      },
+      {
+        "task": "Design the button attachment for the locator.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So, you have to have a button on your, on your, you have to attach the button to the..."
+      },
+      {
+        "task": "Fill in the remaining meeting materials or forms.",
+        "owner": "we",
+        "deadline": null,
+        "evidence": "we'll have to fill in all this stuff."
+      },
+      {
+        "task": "Write final reports.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I guess we're supposed to write final reports."
+      }
+    ]
+  }
+}

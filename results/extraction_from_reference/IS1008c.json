@@ -1,0 +1,48 @@
+{
+  "record": {
+    "summary": "The meeting reviewed conceptual design options for a new remote control, including components, materials, interface layout, and marketing considerations. Christine presented component recommendations, including a wood case, solar cells, microphone and speaker, and an advanced chip on print. Agnes presented a simple ergonomic interface concept with basic controls, speech-recognition controls, and possible flip/display features. Ed summarized market findings emphasizing ease of use, novelty, feel-good design, and willingness to pay for exciting technology. The group settled on a simple design for now, with a customizable wooden case and further work on prototype, display cost, and marketing strategy.",
+    "decisions": [
+      {
+        "decision": "The remote control case concept will use a wooden, customisable case.",
+        "decided_by": null,
+        "evidence": "I think we've kinda come to some agreement regarding um this concept of a wooden case A customisable"
+      },
+      {
+        "decision": "The component concept will use the advanced chip on print.",
+        "decided_by": null,
+        "evidence": "So the the advanced chip on print is what um what we've we've deci we've determined"
+      },
+      {
+        "decision": "The design will stay simple for the time being until Ed finds out the extra cost of adding a display.",
+        "decided_by": "Speaker A",
+        "evidence": "we will stick with the the simple design for time being until uh th Ed find outs about the how much it's cost to the extra in case we go for the display"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Find out more about the technology background of the advanced chip on print.",
+        "owner": "Speaker C",
+        "deadline": "before the next fi next meeting",
+        "evidence": "Uh I could find out more about that uh before the next fi next meeting"
+      },
+      {
+        "task": "Come up with the prototype design or model.",
+        "owner": "both of you",
+        "deadline": "by next meeting",
+        "evidence": "So by next meeting so please come up with the the prototype okay then uh then we can proceed from there"
+      },
+      {
+        "task": "Find out how much extra the display would cost.",
+        "owner": "Ed",
+        "deadline": "meantime",
+        "evidence": "Then meantime you can come up with the price how much it's cost as extra for uh the display"
+      },
+      {
+        "task": "Come up with the marketing strategy.",
+        "owner": "Ed",
+        "deadline": "meantime",
+        "evidence": "Then meantime you can come up with the price how much it's cost as extra for uh the display An and the marketing strategy"
+      }
+    ]
+  }
+}

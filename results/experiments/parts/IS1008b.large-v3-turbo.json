@@ -1,0 +1,94 @@
+{
+  "record": {
+    "summary": "The meeting covered the functional design and marketing direction for a new TV-only remote-control product, including management guidance to exclude teletext, support the company\u2019s marketing or corporate image, and target a 25 euro sales price with a 12.5 euro production cost. Participants reviewed user requirements and interface findings, including reliable on/off control, findability, waterproofing, feedback when commands are received, avoiding battery replacement, too many buttons, unclear labels, small buttons, and hard-to-remember sequences. The group discussed keeping the remote simple with larger frequently used buttons and core functions such as power, channel changes, volume, and menus, while also considering durability, materials, cost, and physical feel. They explored whether trendy features such as speech recognition could justify a higher price and create differentiation, while noting concerns about development time, training, battery life, charging, and filtering TV audio. The team agreed to continue discussion after lunch and in the next meeting, with follow-up work on concepts, shared information, minutes, and technical estimates.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be considered in the new project design.",
+        "decided_by": "management",
+        "evidence": "The one is, the teletext becomes out model. Okay, because of the computer systems and new technology. So we don't need to consider really about the teletext and all in our new project design."
+      },
+      {
+        "decision": "The remote control should be used only for the TV.",
+        "decided_by": "management",
+        "evidence": "And the second one is about the remote control should be used only for the TV. That's what our management says."
+      },
+      {
+        "decision": "The new product should help establish the company\u2019s marketing or corporate image.",
+        "decided_by": "management",
+        "evidence": "And the third point, it's very, very important to establish our marketing or corporate image. Okay, with this new project or new product."
+      },
+      {
+        "decision": "An unbreakable feature should be added to the remote-control design.",
+        "decided_by": null,
+        "evidence": "Maybe you can add it in there.\nYes, very good."
+      },
+      {
+        "decision": "The team will pause for lunch, discuss the feature ideas further, and return to the topic in the next meeting.",
+        "decided_by": "Speaker 2",
+        "evidence": "What we'll do is we'll take for lunch break. Okay. Then, uh, we can discuss further more. Okay. With our ideas and then we will come back again in the, the next meeting."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Add an unbreakable feature to the outline design.",
+        "owner": "Christine",
+        "deadline": null,
+        "evidence": "Maybe you can add it in there.\nYes, very good."
+      },
+      {
+        "task": "Send an email about the project plan or budget information.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "I will send you mail."
+      },
+      {
+        "task": "Come back with feedback after the price, manufacturing cost, and market sales information are discussed.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Then you can come back with your feedback."
+      },
+      {
+        "task": "Find out how much development time would be needed to add speech recognition beyond the current design.",
+        "owner": "Speaker 1",
+        "deadline": null,
+        "evidence": "we need to know how much is the timeframe you need to develop apart from what you have today. Okay. We'll find that out."
+      },
+      {
+        "task": "Send the minutes of the meeting.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "I'll send you minutes of meeting"
+      },
+      {
+        "task": "Put all information in the sharing folder so everyone can share it.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "please put your all information in the sharing folder so everybody can share the information."
+      },
+      {
+        "task": "Work on the components concept.",
+        "owner": "Speaker 1",
+        "deadline": null,
+        "evidence": "I'm supposed to do the components concept."
+      },
+      {
+        "task": "Work on the user interface concept.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Supposed to work on the user interface concept"
+      },
+      {
+        "task": "Keep watching the trends.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "you're supposed to keep watching the trends."
+      },
+      {
+        "task": "Send specific instructions to the team.",
+        "owner": "our coach",
+        "deadline": null,
+        "evidence": "specific instructions will be sent by our, our coach."
+      }
+    ]
+  }
+}

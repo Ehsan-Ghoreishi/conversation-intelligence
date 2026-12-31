@@ -1,0 +1,55 @@
+{
+  "record": {
+    "summary": "The group reviewed prior notes and corrected the brief: the product is a T_V_ remote control, not a universal remote, and the target market is younger than forty. They discussed user research, basic functions, technical components, infrared signalling, lighting, a possible charging/home station, and options such as speech recognition, L_C_D_, teletext and find-my-remote beeping. The meeting settled on a simple, one-level remote with a flashy design, backlighting, teletext support, and no speech recognition. The team also noted that design and usability should help the product stand out despite having fewer functions than standard universal remotes.",
+    "decisions": [
+      {
+        "decision": "The product will be a remote control for T_V_ only, not a universal remote control.",
+        "decided_by": "Speaker A",
+        "evidence": "it should be a T_V_ remote control only"
+      },
+      {
+        "decision": "The remote control should target customers younger than forty and therefore be flashy or more interesting.",
+        "decided_by": "Speaker A",
+        "evidence": "The new product should reach a new market with customers are the younger than forty So it should be flashy or just more interesting"
+      },
+      {
+        "decision": "Speech recognition will not be included.",
+        "decided_by": null,
+        "evidence": "Okay no speech recognition"
+      },
+      {
+        "decision": "The remote will have lighting under or around the buttons so that, when a button is pressed, the controls light up briefly.",
+        "decided_by": null,
+        "evidence": "If you press something it lights up for a few seconds so you can see what other but buttons there are okay"
+      },
+      {
+        "decision": "The lighting should activate only when the remote is used and then turn off after about twenty seconds.",
+        "decided_by": null,
+        "evidence": "if you use one button it must turn uh on for twenty seconds and then it must turn off"
+      },
+      {
+        "decision": "The design should include different colours and a see-through look as an option.",
+        "decided_by": null,
+        "evidence": "Different colours Okay so y you just make it th through You look through it Okay"
+      },
+      {
+        "decision": "Teletext will be kept on the remote control.",
+        "decided_by": "Speaker A",
+        "evidence": "We definitely should use it"
+      },
+      {
+        "decision": "The remote control will use a one-level layout rather than a two-level or fold-open layout.",
+        "decided_by": null,
+        "evidence": "So we just keep it one level then Okay"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Do trendwatching.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Trendwatching Okay That's fine"
+      }
+    ]
+  }
+}

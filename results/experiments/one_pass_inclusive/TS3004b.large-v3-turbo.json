@@ -1,0 +1,50 @@
+{
+  "record": {
+    "summary": "The team reviewed the previous meeting notes and updated the product scope after hearing that the remote should be for television only, with attention to older 40-plus users. They discussed marketing findings, especially that many users use only a small share of buttons and that appearance and usability matter. Technical and functional options such as basic buttons, Teletext, lighting, LCD, speech recognition, colors, and a home station were debated. The group settled on a simple, one-level TV remote with Teletext, no speech recognition, and illuminated buttons for use in the dark.",
+    "decisions": [
+      {
+        "decision": "The product will be a TV remote control only rather than a universal remote control.",
+        "decided_by": "personal coach",
+        "evidence": "I just got an email from the... From the personal coach. And it should be a TV remote control only. So, we have to change that part."
+      },
+      {
+        "decision": "The remote control will not include speech recognition.",
+        "decided_by": "Speaker 0",
+        "evidence": "So, we have to make some decisions. Okay, no speech recognition."
+      },
+      {
+        "decision": "The remote control will not include an LCD display.",
+        "decided_by": null,
+        "evidence": "LCD doesn't work for 12 and a half euros, I think. I don't think it's very usable in remote control. Especially when you only have TV functions on it."
+      },
+      {
+        "decision": "The buttons or numbers will light up for a few seconds after use so the remote can be used in the dark.",
+        "decided_by": "Speaker 0",
+        "evidence": "Do we make a light under the numbers and everything? Yeah, I think so. If you press something, it lights up for a few seconds, so you can see what other buttons there are. Okay? Yeah, that's good. Okay, we just take that one."
+      },
+      {
+        "decision": "Teletext will be kept on the remote control.",
+        "decided_by": null,
+        "evidence": "Teletext option... Maybe we have to skip that one. I'm not sure. I don't think so. I think a lot of people use Teletext. Yeah, and it's on your computer. It's still used. It's on your television. It's only one button, so I don't think... Yeah. We definitely should use it."
+      },
+      {
+        "decision": "The remote control will use a one-level layout rather than a two-level layout.",
+        "decided_by": null,
+        "evidence": "So we just keep it one level then? Yeah, yeah, one level."
+      },
+      {
+        "decision": "The design will use different colors and a transparent or see-through style.",
+        "decided_by": "Speaker 0",
+        "evidence": "Different colors. Okay, so just make it through, you look through it. Yeah, that's cool."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Do trend watching after the meeting.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Trend watching. Okay. Yeah. That's fine."
+      }
+    ]
+  }
+}

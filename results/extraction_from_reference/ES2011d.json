@@ -1,0 +1,41 @@
+{
+  "record": {
+    "summary": "The team reviewed the prototype for a squishy, interchangeable remote control with a wheel, power/menu button, battery housing, locator chip and beeper. They checked the production-cost spreadsheet and found the estimated cost was 11.9, below the 12.5 target. They completed evaluation scoring and discussed weak points, especially the material/shape and comfort of the fruit-shaped base. The group agreed the product was generally satisfactory, within budget and trendy, but the shape should be changed toward a more comfortable broccoli/joystick-like form with fruit colours or designs rather than many irregular fruit shapes.",
+    "decisions": [
+      {
+        "decision": "The team will score the evaluation criteria separately and then discuss the results.",
+        "decided_by": "Speaker A",
+        "evidence": "Um we can do it separately and then discuss it if if that's what people wanna do"
+      },
+      {
+        "decision": "The remote concept was considered satisfactory because it fits the budget and is trendy.",
+        "decided_by": null,
+        "evidence": "we all kind of agreed our product is satisfactory it fits the budget and it's trendy"
+      },
+      {
+        "decision": "The team agreed to change the shape of the remote base, with the broccoli-like shape preferred over the other fruit shapes.",
+        "decided_by": null,
+        "evidence": "Cool Well Yeah the broccoli I guess wins\nYeah I'd agree with changing the shape"
+      },
+      {
+        "decision": "Different colours are preferred over different physical fruit shapes for cost and consistency reasons.",
+        "decided_by": null,
+        "evidence": "I bet having different colours is a lot cheaper than having different shapes too\nYeah Which is why printing might be like just printing the fruit on fruit"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Design the locator button or attachment so it coordinates with the handset.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "Yeah we didn't design that\nYeah we have that that has yes yet to be designed\nBut it would be coordinating with that of course"
+      },
+      {
+        "task": "Contact the company that makes the plastic part to clarify what flat, single-curve and double-curve options mean.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I dunno I guess we'd have to contact the company that makes them and see"
+      }
+    ]
+  }
+}

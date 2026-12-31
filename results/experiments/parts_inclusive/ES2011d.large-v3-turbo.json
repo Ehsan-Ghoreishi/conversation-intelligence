@@ -1,0 +1,90 @@
+{
+  "record": {
+    "summary": "The meeting covered a prototype remote control with a squishy interchangeable base, scroll wheel, multifunction button, and internal locator/beeper. The group reviewed costing assumptions, including batteries, chip choice, materials, and budget fit, and used a true-to-false scale to evaluate the concept. During evaluation, they identified weaknesses around material/technological innovation and shape, then agreed to change the shape with a broccoli-like form favored. They also reviewed the project process, teamwork, tools, and remaining wrap-up paperwork and reports.",
+    "decisions": [
+      {
+        "decision": "The remote-control concept will use a wheel for changing channels or volume, a button for power/menu functions, and an interchangeable squishy base.",
+        "decided_by": null,
+        "evidence": "This being the wheel that you use to change channels or volume or whatever. There's a button, it serves as the power button if you hold it down and you just tap on it. I think it brings up the menu. And the base of the remote control, which has a squishy, spongy, rubbery feel, is interchangeable, so you can change the color according to your living room or whatever."
+      },
+      {
+        "decision": "The product will include interchangeable trendy fruit or vegetable designs for the remote-control base.",
+        "decided_by": null,
+        "evidence": "So, this snaps off and you can put on whichever one you want. This is not to scale because it would have the battery inside it. There's a mango. It's trendy fruit. It's not just ordinary fruit. So, you don't have orange, you have mango."
+      },
+      {
+        "decision": "The locator chip and beeper will be inside the remote control.",
+        "decided_by": "Speaker 0",
+        "evidence": "The locator is just chip that's inside there. Okay. So, that's just... And the beeper is also inside there, too, somewhere."
+      },
+      {
+        "decision": "The costing assumes batteries and a regular chip for the advanced iPod-like button.",
+        "decided_by": null,
+        "evidence": "we decided on batteries, and the regular chip would be necessary for the more advanced iPod -like button."
+      },
+      {
+        "decision": "The evaluation will be done separately first and then discussed together.",
+        "decided_by": "Speaker 3",
+        "evidence": "we can do it separately and then discuss it. Okay. If that's what people want to do."
+      },
+      {
+        "decision": "The evaluation scale uses one for true and seven for false.",
+        "decided_by": null,
+        "evidence": "True is one and false is seven."
+      },
+      {
+        "decision": "The group decided to change the remote's shape, with the broccoli-like form favored.",
+        "decided_by": null,
+        "evidence": "So, well, yeah, the broccoli, I guess, wins. Yeah. Yeah, I'd agree with changing the shape."
+      },
+      {
+        "decision": "The group accepted that the product was satisfactory, fit the budget, and was trendy.",
+        "decided_by": null,
+        "evidence": "we all kind of agree that our product is satisfactory, it fits the budget, and it's trendy."
+      },
+      {
+        "decision": "The meeting was ended for the day.",
+        "decided_by": "Speaker 3",
+        "evidence": "So, I think that's all for today."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Develop a variety of trendy and exciting fruit designs for the remote control.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So, we'll come up with a variety of trendy and exciting fruit designs for the remote control."
+      },
+      {
+        "task": "Fit the battery case into the remote-control design.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "And we will have to fit the battery case in there somehow."
+      },
+      {
+        "task": "Design the separate locator button or attachment that coordinates with the handset.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "So, you have to have a button on your, on your, you have to attach the button to the..."
+      },
+      {
+        "task": "Contact the company that makes the plastic parts to clarify what the curved or flat options mean.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I guess we'd have to contact the company that makes them and see."
+      },
+      {
+        "task": "Fill in all this stuff.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "we'll have to fill in all this stuff."
+      },
+      {
+        "task": "Write final reports.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I guess we're supposed to write final reports."
+      }
+    ]
+  }
+}

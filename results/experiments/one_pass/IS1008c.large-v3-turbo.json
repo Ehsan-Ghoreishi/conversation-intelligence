@@ -1,0 +1,48 @@
+{
+  "record": {
+    "summary": "The meeting reviewed component and interface concepts for a new remote control. Christine presented options for the case material, chip, power, microphone and speaker, recommending wood and an advanced chip on print. Agnes presented a simple ergonomic interface layout with core controls, speech control, feedback and possible flip-screen/display ideas. The group discussed market needs, customization, display cost and how to proceed toward a prototype for management review.",
+    "decisions": [
+      {
+        "decision": "The remote control concept will use an advanced chip on print.",
+        "decided_by": null,
+        "evidence": "so the the advanced chip on print is what um what we've we've decided we've determined"
+      },
+      {
+        "decision": "The case concept will be a customizable wooden case.",
+        "decided_by": null,
+        "evidence": "i think we've kind of come to some agreement regarding um this concept of a wooden case a customizable"
+      },
+      {
+        "decision": "The team will stick with the simple design for the time being until the extra cost of adding a display is known.",
+        "decided_by": "Speaker 0",
+        "evidence": "what we'll do is we will stick with the the simple design for time being until uh the ad find out about the how much it's cost is extra in case we go for the display"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Christine has to find out more about the advanced chip on print technology background.",
+        "owner": "Christine",
+        "deadline": "next next meeting",
+        "evidence": "what's mean exactly advanced chip on frame what's the meaning of that i think it's um um a multiple uh chip design um and it's uh maybe printed onto the circuit board uh i could find out more about that uh for the next next meeting"
+      },
+      {
+        "task": "Ed has to find out how much extra it would cost to add the display and prepare a marketing strategy.",
+        "owner": "Ed",
+        "deadline": null,
+        "evidence": "meantime you can come up with the price how much it's cost as extra for the display and a marketing strategy"
+      },
+      {
+        "task": "Christine and Agnes have to come up with the prototype model.",
+        "owner": "Christine and Agnes",
+        "deadline": "by next meeting",
+        "evidence": "so maybe what you can do is both of you you can come up with the prototype okay the model okay okay sure"
+      },
+      {
+        "task": "Speaker 0 has to submit the prototype design to management.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "then they can show you how it looks like and then we can submit to the i will submit to the management okay"
+      }
+    ]
+  }
+}
