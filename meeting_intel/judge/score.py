@@ -11,12 +11,11 @@ from pathlib import Path
 from openai import OpenAI
 
 from meeting_intel.ami_summaries import load_reference_items
-from meeting_intel.evaluation.benchmark import DEFAULT_MEETINGS as TEST_MEETINGS
-from meeting_intel.evaluation.diarization_benchmark import DEV_MEETINGS
 from meeting_intel.judge import rubric
 from meeting_intel.judge.judge import DEFAULT_MODEL, Kind, judge_coverage, judge_item
+from meeting_intel.prepare import DEV, TEST
 
-SPLITS = {"dev": DEV_MEETINGS, "test": TEST_MEETINGS}
+SPLITS = {"dev": DEV, "test": TEST}
 KINDS: tuple[tuple[Kind, str, str, str], ...] = (
     ("decision", "decisions", "decision", "decisions"),
     ("action item", "action_items", "task", "actions"),

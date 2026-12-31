@@ -37,11 +37,16 @@ class Extraction:
 ACCEPTS_TEMPERATURE = ("gpt-4", "gpt-5.4")
 
 
-def extract(dialogue: str, client: OpenAI, model: str = DEFAULT_MODEL) -> Extraction:
+def extract(
+    dialogue: str,
+    client: OpenAI,
+    model: str = DEFAULT_MODEL,
+    instructions: str = INSTRUCTIONS,
+) -> Extraction:
     started = time.perf_counter()
     response = client.responses.parse(
         model=model,
-        instructions=INSTRUCTIONS,
+        instructions=instructions,
         input=dialogue,
         text_format=MeetingRecord,
         temperature=0 if model.startswith(ACCEPTS_TEMPERATURE) else omit,
