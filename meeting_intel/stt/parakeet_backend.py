@@ -3,10 +3,15 @@
 import time
 import wave
 from pathlib import Path
+from typing import Final
 
+import numpy as np
 import onnx_asr
+from numpy.typing import NDArray
 
 from meeting_intel.schemas import Transcript, Word
+
+SAMPLE_RATE: Final = 16000
 
 
 def words_from_tokens(
@@ -52,3 +57,17 @@ class ParakeetTranscriber:
             audio_seconds=audio_seconds,
             processing_seconds=time.perf_counter() - started,
         )
+
+
+class ParakeetChunkTranscriber:
+    """Parakeet on one short chunk at a time, without voice activity detection."""
+
+    def __init__(self, model: str = "nemo-parakeet-tdt-0.6b-v2") -> None:
+        self._model = onnx_asr.load_model(model, quantization="int8").with_timestamps()
+
+    def __call__(self, samples: NDArray[np.float32], offset: float) -> list[Word]:
+        result = self._model.recognize(samples, sample_rate=SAMPLE_RATE)
+        if not result.tokens or not result.timestamps:
+            return []
+        end = offset + len(samples) / SAMPLE_RATE
+        return words_from_tokens(result.tokens, result.timestamps, offset, end)
