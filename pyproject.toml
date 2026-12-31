@@ -39,6 +39,9 @@ module = ["faster_whisper.*", "onnx_asr.*", "whisper_normalizer.*", "sherpa_onnx
 ignore_missing_imports = true
 
 [dependency-groups]
+demo = [
+    "streamlit>=1.69.0",
+]
 dev = [
     "mypy>=1.13",
     "pytest>=8.3",
