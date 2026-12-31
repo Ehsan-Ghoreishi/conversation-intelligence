@@ -261,10 +261,10 @@ cut to the quietest moment near the end of the chunk.
 
 - **Cutting at pauses** lowers WER at every chunk size.
 - **Short chunks** cost accuracy: 0.305 at 2 s against 0.196 at 20 s.
-- **The offline path was not the ceiling.** Chunks without voice activity
-  detection beat it, with fewer deletions, so the Silero VAD step was dropping
-  speech. The speech-to-text table above includes that handicap for `parakeet`.
-  This was seen on the test meetings and has not been tuned on development data.
+- **VAD costs `parakeet` accuracy.** 20 s chunks without voice activity detection
+  beat the offline path on test (0.196 against 0.226) and on development
+  meetings (0.235 against 0.250). On development meetings `large-v3-turbo`
+  remains more accurate (0.206).
 - **Throughput:** 14 to 52 words per second of processing; all settings run far
   faster than real time.
 - Live diarization is not implemented; speakers are assigned offline.
