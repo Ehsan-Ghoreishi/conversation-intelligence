@@ -22,11 +22,11 @@ flowchart LR
 
 ## Results at a glance
 
-| Stage | Choice | Result on three test meetings |
+| Stage | Choice | Result on test meetings |
 |---|---|---|
 | Speech-to-text | large-v3-turbo | WER 0.200 |
 | Diarization | pyannote segmentation + CAM++ | DER 0.192 (0.120 with collar) |
-| Extraction | gpt-5.5 | precision 0.64, coverage 0.33 |
+| Extraction | gpt-5.5 | precision 0.83, coverage 0.54 (12 meetings) |
 | Live transcription | parakeet, 10 s chunks cut at pauses | WER 0.203, median latency 4.3 s |
 | Spoken summary | gpt-4o-mini-tts | first audio after 1.2 s |
 
@@ -240,6 +240,31 @@ uv run python -m meeting_intel.judge.score results/extraction/gpt-5.5 --split te
 uv run python -m meeting_intel.judge.agreement --judge judge_v2.json
 ```
 
+### Extraction on the full test set
+
+The three test meetings above are all project kick-offs with few decisions. The
+default (`gpt-5.5`, one pass) was then scored on all twelve AMI scenario test
+meetings, four sessions from each of three teams. Same judge and rubric.
+
+| Meetings | Extracted items | Precision | Reference items | Coverage |
+|---|---|---|---|---|
+| All 12 | 84 | 0.83 | 82 | 0.54 |
+| 9 not used before | 73 | 0.86 | 67 | 0.57 |
+| First 3 (earlier result) | 11 | 0.64 | 15 | 0.33 |
+
+- The system did not change between these rows; the three kick-off meetings are
+  harder than the rest.
+- The string check found the quoted evidence for 79 of 84 items.
+- The judge was calibrated on 25 ratings from one person, so read these numbers
+  as estimates.
+
+On the twelve development meetings, 71 reference items were traced: 32 found,
+15 present in the automatic transcript but not extracted, 12 extracted only from
+the human transcript, and 12 without support the judge could find in it
+(`results/error_analysis_dev.json`, one run each). A part-wise extraction
+strategy (`meeting_intel/extraction/chunked.py`) is implemented but has not been
+evaluated.
+
 ## Live transcription
 
 The recording is replayed chunk by chunk on a simulated clock with `parakeet`.
@@ -293,13 +318,21 @@ uv run python -m meeting_intel.evaluation.latency
 ## Data
 
 AMI Meeting Corpus, licensed CC BY 4.0. Audio and annotations are downloaded
-on demand and are not stored in this repository.
+on demand and are not stored in this repository. If the corpus server is down,
+the audio can be fetched from the
+[diarizers-community/ami](https://huggingface.co/datasets/diarizers-community/ami)
+copy:
+
+```bash
+uv run python -m meeting_intel.ami_mirror
+```
 
 ## Known limits
 
 - References merge all speakers into one sequence ordered by utterance start;
   overlapping speech still affects WER.
-- Three meetings, one run each; timings come from a shared cloud machine.
+- Speech-to-text, diarization and live results use three meetings; extraction
+  uses twelve. One run each; timings come from a shared cloud machine.
 - Transcripts are cached in `outputs/` by meeting and model. Delete the folder
   after changing decoding settings.
 - The demo processes a recording after upload; it has no live microphone input.

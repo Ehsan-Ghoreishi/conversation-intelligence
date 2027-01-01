@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 34.88,
+  "input_tokens": 7518,
+  "output_tokens": 3431,
+  "grounded_items": 4,
+  "total_items": 5,
+  "record": {
+    "summary": "The team reviewed the proposed look-and-feel prototype for a clamshell-style remote control with a plastic body, rubberized customizable casing, LCD touchscreen, standard buttons, kinetic charging, and infrared transmission. They evaluated the design against market-research criteria including fashion appeal, technological innovation, ease of use, current trends, RSI reduction, and ease of locating the remote. The design scored strongly overall, with RSI reduction identified as the weakest area. They then checked costs and adjusted the specification by removing voice recognition from the base version while keeping it as a possible premium/business-class option. The meeting concluded that the product design was good enough to proceed and that the project was within budget.",
+    "decisions": [
+      {
+        "decision": "The team decided to use individual ratings and average them for the evaluation criteria.",
+        "decided_by": null,
+        "evidence": "Actually, it might be an idea if we each did give our own individual rating, and we could take an average at the end. How about that? Okay."
+      },
+      {
+        "decision": "The team decided the design was strong enough to go ahead as a prototype and marketable product without further modifications.",
+        "decided_by": null,
+        "evidence": "Do we feel, on the basis of these evaluation findings, that we can go ahead and now produce this as a prototype and market it, or do we have to make further modifications? I don't think so. I think... Yeah, I think... To go ahead, shouldn't we? Yeah. Yeah, so... I think for most of those ratings, it's high enough at the upper end of the scale for us to go ahead with that"
+      },
+      {
+        "decision": "The team decided to keep the kinetic charging approach in the design.",
+        "decided_by": null,
+        "evidence": "So, are we still on for kinetic? Yeah. Okay."
+      },
+      {
+        "decision": "The team decided to remove voice recognition from the base product to make the cost fit, while keeping it as a possible business-class or upgraded version.",
+        "decided_by": null,
+        "evidence": "We could do the voice recognition for, you know, business class or something, like an upgraded version. Yeah. You could choose to have that or not. As you say, we can offer the voice recognition initially to business class customers. So, if we take voice recognition out... That'll do it. 12 .35."
+      },
+      {
+        "decision": "The team concluded that overhead and wider pricing issues were outside the current project scope.",
+        "decided_by": "Speaker 1",
+        "evidence": "I think we've done what we're required to do. And I think, well, I'd be another project team or a new project for us to look at those kind of things. I don't think that's something we have to look at and find a way of leaving the cash for."
+      }
+    ],
+    "action_items": []
+  }
+}

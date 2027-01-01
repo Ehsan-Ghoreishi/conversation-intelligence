@@ -3,10 +3,10 @@
   "split": "test",
   "judge": "gpt-5.4",
   "rubric": "v2",
-  "items": 11,
-  "good_items": 7,
-  "precision": 0.636,
-  "reference_items": 15,
-  "covered_items": 5,
-  "coverage": 0.333
+  "items": 84,
+  "good_items": 70,
+  "precision": 0.833,
+  "reference_items": 82,
+  "covered_items": 44,
+  "coverage": 0.537
 }

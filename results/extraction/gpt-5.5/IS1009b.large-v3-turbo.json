@@ -1,0 +1,46 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 22.61,
+  "input_tokens": 7260,
+  "output_tokens": 1963,
+  "grounded_items": 6,
+  "total_items": 6,
+  "record": {
+    "summary": "The meeting covered requirements and possible features for a new remote control, including marketing needs, working design, and user interface considerations. Participants discussed keeping the product simple, easy to find, attractive as an impulse purchase, and suitable for a 25 euro price point. Higher management constraints narrowed the scope to TV control, eliminated teletext, and required corporate branding. The group also discussed target users and agreed the target group is broadly everyone with a TV, with possible subgroup features depending on budget.",
+    "decisions": [
+      {
+        "decision": "Teletext will not be considered for the remote control.",
+        "decided_by": "higher management",
+        "evidence": "The one thing, for example, something to eliminate maybe, that's the teletext because that's sort of outdated with the internet."
+      },
+      {
+        "decision": "The remote control will focus on controlling the TV rather than multiple devices.",
+        "decided_by": "higher management",
+        "evidence": "And according to higher management, it should only control the TV mostly because they feel that it's too complex a task to include other things."
+      },
+      {
+        "decision": "The product must maintain the corporate image by using the corporate color and design.",
+        "decided_by": "higher management",
+        "evidence": "And the third thing that they want to make sure that the corporate image is being maintained and that the corporate color and design are being used on the product."
+      },
+      {
+        "decision": "The target group is basically everyone with a TV, with extra subgroup features only if the budget permits.",
+        "decided_by": null,
+        "evidence": "I think to sum it up, the target group is basically everybody. If money permits, we can address some features for some subgroups within that. Yeah. Do we agree on, on that in principle, like money will tell whether we will be able to do that or not? Okay. Fair enough."
+      },
+      {
+        "decision": "The team will design one remote, with only cosmetic or functional-cosmetic variations.",
+        "decided_by": null,
+        "evidence": "Well, I think, I think the idea here is to, to, to design one remote. Okay. And what the only change is going to be, um, cosmetic. Yeah. Okay. The functional, functional cosmetics, if you want to put it that way."
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Look at the budget to determine whether multiple shapes or subgroup-oriented variations are affordable.",
+        "owner": null,
+        "deadline": null,
+        "evidence": "I think we'll have to look at the budget on that"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 25.64,
+  "input_tokens": 6192,
+  "output_tokens": 2420,
+  "grounded_items": 7,
+  "total_items": 7,
+  "record": {
+    "summary": "The meeting reviewed the final remote-control prototype, including button layout, LCD display, materials and usability. The team then checked the design against the cost limit and changed the concept to reduce the number of buttons by using a scroll wheel while keeping the LCD and single-curved case. They evaluated the product against criteria such as fanciness, innovation, usability, functionality, cost, target-group fit and company recognisability, arriving at a score of 41 out of 49. The meeting also briefly evaluated the project process and discussed final administrative steps such as questionnaires and the final presentation.",
+    "decisions": [
+      {
+        "decision": "The revised design will use a scroll wheel with separate volume and channel buttons instead of the earlier larger set of volume, channel and number buttons.",
+        "decided_by": null,
+        "evidence": "so we make one for the volume one for the channel scroll"
+      },
+      {
+        "decision": "The design will keep the single-curved case to make the LCD screen more prominent.",
+        "decided_by": "Speaker 2",
+        "evidence": "but i think we can then keep the single curved one just to express our lcd screen a bit more"
+      },
+      {
+        "decision": "The revised production costs are within the preset limits.",
+        "decided_by": null,
+        "evidence": "are the production costs within the preset limits well they are now"
+      },
+      {
+        "decision": "The product evaluation score was set at 41 out of 49, about 84 percent.",
+        "decided_by": null,
+        "evidence": "41 41 out of 49 that's around eighty percent i guess i'll just type that in on the bottom here"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Make the final presentation and return to show it to the group.",
+        "owner": "Speaker 2",
+        "deadline": "in about 10 minutes",
+        "evidence": "i think i'm going to make our final presentation now"
+      },
+      {
+        "task": "Fill in one more questionnaire.",
+        "owner": "we",
+        "deadline": null,
+        "evidence": "i think we still have to fill in one more questionnaire"
+      },
+      {
+        "task": "Put the exported material in My Documents.",
+        "owner": "Speaker 2",
+        "deadline": null,
+        "evidence": "i'll just put it in my documents and that's okay"
+      }
+    ]
+  }
+}

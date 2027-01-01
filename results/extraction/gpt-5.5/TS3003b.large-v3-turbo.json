@@ -1,0 +1,59 @@
+{
+  "model": "gpt-5.5-2026-04-23",
+  "seconds": 16.0,
+  "input_tokens": 5532,
+  "output_tokens": 1455,
+  "grounded_items": 8,
+  "total_items": 8,
+  "record": {
+    "summary": "The meeting covered functional design for a remote control, including market research, interface ideas, and technical/working design. The team discussed new project requirements such as making the remote suitable only for TV use and targeting an older customer group. They debated teletext, button count, docking station, screen, materials, and the target segment. By the end, they agreed to keep teletext and move toward a product for elderly users, with follow-up concept work assigned for the next meeting.",
+    "decisions": [
+      {
+        "decision": "The remote control will be designed only for TV use.",
+        "decided_by": "Speaker 0",
+        "evidence": "we've uh got to design a remote which is only suitable for tv"
+      },
+      {
+        "decision": "Teletext will be kept as a function in the remote control.",
+        "decided_by": null,
+        "evidence": "is anybody really against teletext no no just that let's just keep the teletext"
+      },
+      {
+        "decision": "The team will use default materials rather than high-tech materials.",
+        "decided_by": "Speaker 0",
+        "evidence": "default materials i think that's a good idea as well"
+      },
+      {
+        "decision": "The target will be real elderly users, discussed as around 60 to 80.",
+        "decided_by": null,
+        "evidence": "we can target the real elderly people"
+      }
+    ],
+    "action_items": [
+      {
+        "task": "Put the minutes in the project document folder.",
+        "owner": "Speaker 0",
+        "deadline": null,
+        "evidence": "i will put the minutes in the project project document folder"
+      },
+      {
+        "task": "Do the components concept.",
+        "owner": "industrial designer",
+        "deadline": "for the next meeting",
+        "evidence": "what we're going to do for the next meeting is the industrial designer will do the components concept"
+      },
+      {
+        "task": "Do the user interface concept and the trend watching.",
+        "owner": "user interface designer",
+        "deadline": "for the next meeting",
+        "evidence": "user interface designer the user interface concept and the trend watching"
+      },
+      {
+        "task": "Send specific instructions to the participants.",
+        "owner": "personal coach",
+        "deadline": null,
+        "evidence": "specific instructions will be sent to you by the personal coach"
+      }
+    ]
+  }
+}
