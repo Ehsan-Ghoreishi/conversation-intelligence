@@ -1,5 +1,9 @@
 # Conversation Intelligence
 
+[![CI](https://github.com/Ehsan-Ghoreishi/conversation-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/Ehsan-Ghoreishi/conversation-intelligence/actions/workflows/ci.yml)
+[![Demo site](https://github.com/Ehsan-Ghoreishi/conversation-intelligence/actions/workflows/pages.yml/badge.svg)](https://ehsan-ghoreishi.github.io/conversation-intelligence/)
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+
 Turns a recording of a work meeting into a structured record: who said what,
 what was decided, and which action items have an owner and a deadline.
 
@@ -13,6 +17,25 @@ calibrated against a human, simulated live transcription and a spoken summary.
 
 Every decision and action item is linked to the moment it was said. See
 [Web app](#web-app).
+
+## About
+
+After a meeting, the useful part is short: what was decided, who does what, and
+by when. This project extracts that from the recording and lets the reader check
+every item by playing the moment it was said.
+
+The goal is not only a working pipeline but a measured one. Each stage has
+alternatives compared on the same data, a metric, and a record of where it
+fails.
+
+- **Compared:** six speech-to-text models, three speaker-embedding models, three
+  extraction models, and chunked processing against offline processing.
+- **Measured:** WER, DER, attribution accuracy, judged precision and coverage,
+  latency to first output.
+- **Checked:** the LLM judge against blind human ratings; quoted evidence against
+  the transcript.
+
+## How it works
 
 ```mermaid
 flowchart LR
@@ -171,33 +194,15 @@ check flags quotes that are not there.
 AMI's human-written summaries list decisions and actions per meeting and are the
 reference for evaluation.
 
-First run on the three test meetings (transcripts from `large-v3-turbo` with
-speaker labels). Each cell is decisions / action items.
-
-| Meeting | Human reference | gpt-4o-mini | gpt-5.4-mini |
-|---|---|---|---|
-| ES2004a | 0 / 1 | 0 / 2 | 3 / 2 |
-| IS1009a | 4 / 3 | 0 / 1 | 4 / 4 |
-| TS3003a | 6 / 1 | 0 / 1 | 3 / 3 |
-
-- Every extracted item quoted words that are in the transcript. That does not
-  make the item correct: some are side remarks reported as decisions or tasks.
-- Counts are not accuracy. Matching items against the reference needs a judge,
-  which is described below.
-- `gpt-4o-mini` returned no decisions at all. Both models missed reference
-  decisions such as the selling price, stated in the meeting as a given.
-- No meeting states a calendar deadline; `gpt-5.4-mini` reports relative ones
-  such as "the next meeting".
-- Output differs between runs even at temperature 0.
-- Each call took 2 to 4 seconds with 2,500 to 3,500 input tokens.
-
-The table above is the first run. `gpt-5.5` became the default after judge
-scoring, described below. The command needs an OpenAI API key in
-`OPENAI_API_KEY`:
+The command needs an OpenAI API key in `OPENAI_API_KEY`:
 
 ```bash
 uv run python -m meeting_intel.extraction outputs/IS1009a.large-v3-turbo.dialogue.txt
 ```
+
+`gpt-5.5` is the default after judge scoring, described below. In a first run,
+`gpt-4o-mini` returned no decisions at all on the three test meetings. Output
+differs between runs of the same model.
 
 ## LLM judge
 
@@ -341,10 +346,35 @@ streaming its text would gain little.
 uv run python -m meeting_intel.evaluation.latency
 ```
 
+## Project layout
+
+| Path | Contents |
+|---|---|
+| `meeting_intel/stt` | Speech-to-text backends |
+| `meeting_intel/diarization` | Speaker turns and word attribution |
+| `meeting_intel/extraction` | Structured record and evidence check |
+| `meeting_intel/judge` | Rubric, LLM judge, human calibration |
+| `meeting_intel/evaluation` | WER, DER, overlap, latency, error analysis |
+| `meeting_intel/streaming` | Chunked live-transcription simulation |
+| `meeting_intel/speech` | Spoken summary |
+| `meeting_intel/web` | Local server and static demo site |
+| `results` | Numbers behind the tables above |
+
+```bash
+uv run ruff check . && uv run mypy meeting_intel tests && uv run pytest
+```
+
+## Possible next steps
+
+- Separate overlapping voices, or use the per-speaker headset channels.
+- Raise coverage: evaluate part-wise extraction on the development meetings.
+- More human ratings from a second rater, to report agreement between people.
+- Speaker labels in live mode.
+
 ## Data
 
-AMI Meeting Corpus, licensed CC BY 4.0. Audio and annotations are downloaded
-on demand and are not stored in this repository. If the corpus server is down,
+AMI Meeting Corpus, licensed CC BY 4.0. The full corpus is not stored here; audio
+and annotations are downloaded on demand. If the corpus server is down,
 the audio can be fetched from the
 [diarizers-community/ami](https://huggingface.co/datasets/diarizers-community/ami)
 copy:
