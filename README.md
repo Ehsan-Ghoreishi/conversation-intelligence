@@ -7,7 +7,10 @@ Built and measured on the [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/c
 speech-to-text, speaker diarization, structured extraction, an LLM judge
 calibrated against a human, simulated live transcription and a spoken summary.
 
-![Demo](docs/images/demo.png)
+![Web app](docs/images/web.png)
+
+Every decision and action item is linked to the moment it was said. See
+[Web app](#web-app).
 
 ```mermaid
 flowchart LR
@@ -40,8 +43,10 @@ uv sync
 ```
 
 ```bash
-uv run --group demo streamlit run demo/app.py
+uv run python -m meeting_intel.web.server
 ```
+
+Then open http://127.0.0.1:8000.
 
 To score one AMI meeting from the command line, without an API key:
 
@@ -298,6 +303,25 @@ cut to the quietest moment near the end of the chunk.
 uv run python -m meeting_intel.streaming.benchmark
 ```
 
+## Web app
+
+Three analysed AMI test meetings with audio, a timeline of who spoke when, and
+decisions and action items that play the quoted moment. With the local server it
+also analyses an uploaded recording and transcribes the microphone live.
+
+- A quote is located by matching it against the timed transcript; 32 of the 33
+  items in the three examples were placed.
+- Speakers with under 3% of the talk time share the row *Other*. They are mostly
+  diarization errors: every AMI meeting here has four participants.
+- The folder `meeting_intel/web/static` is a complete static site; without the
+  server the upload and microphone panels stay hidden.
+- The server listens on the local machine only and refuses requests from other
+  websites. It has no user accounts and is not meant to be exposed.
+
+```bash
+uv run python -m meeting_intel.web.export
+```
+
 ## Online latency
 
 Median of 9 calls each, measured from a cloud machine.
@@ -335,6 +359,6 @@ uv run python -m meeting_intel.ami_mirror
   uses twelve. One run each; timings come from a shared cloud machine.
 - Transcripts are cached in `outputs/` by meeting and model. Delete the folder
   after changing decoding settings.
-- The demo processes a recording after upload; it has no live microphone input.
+- Live microphone transcription has no speaker labels and no extraction.
 - The transcript leaves the machine for extraction and speech. Do not upload
   recordings that must not be sent to a third party.

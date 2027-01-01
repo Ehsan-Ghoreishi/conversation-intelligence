@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversation Intelligence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Conversation Intelligence</h1>
+  <p>Meeting audio to decisions and action items, each one linked to the moment it was said.</p>
+</header>
+
+<nav id="meetings" aria-label="Meetings"></nav>
+
+<main id="meeting" hidden>
+  <section class="card">
+    <h2>Summary</h2>
+    <p id="summary"></p>
+    <div id="spoken"><audio id="speech" controls preload="none"></audio><span class="note">AI-generated voice</span></div>
+  </section>
+
+  <section class="card player">
+    <audio id="audio" controls preload="metadata"></audio>
+    <div id="timeline"></div>
+    <p class="note">One row per speaker. Marks above the rows are decisions and action items.</p>
+  </section>
+
+  <div class="columns">
+    <section class="card"><h2>Decisions</h2><ul id="decisions"></ul></section>
+    <section class="card"><h2>Action items</h2><ul id="actions"></ul></section>
+  </div>
+
+  <section class="card"><h2>Transcript</h2><div id="transcript"></div></section>
+</main>
+
+<section id="local" hidden>
+  <div class="card">
+    <h2>Analyse a recording</h2>
+    <input type="file" id="file" accept="audio/*">
+    <button id="analyse">Analyse</button>
+    <p class="note">Speech recognition runs locally. The transcript is sent to the OpenAI API.</p>
+    <p id="status" role="status"></p>
+  </div>
+  <div class="card">
+    <h2>Live transcription</h2>
+    <label>Chunk <select id="chunk"><option value="2">2 s</option><option value="5" selected>5 s</option><option value="10">10 s</option></select></label>
+    <button id="record">Start microphone</button>
+    <p class="note">Runs locally. Longer chunks are more accurate and slower.</p>
+    <p id="live" aria-live="polite"></p>
+  </div>
+</section>
+
+<footer>Example meetings: <a href="https://groups.inf.ed.ac.uk/ami/corpus/">AMI Meeting Corpus</a>, CC BY 4.0, audio compressed. The output is generated automatically and contains errors.</footer>
+<script src="app.js"></script>
+</body>
+</html>

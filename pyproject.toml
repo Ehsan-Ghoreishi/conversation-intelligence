@@ -27,6 +27,7 @@ dependencies = [
 
 [tool.uv]
 package = false
+default-groups = ["dev", "web"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
@@ -40,12 +41,16 @@ module = ["faster_whisper.*", "onnx_asr.*", "whisper_normalizer.*", "sherpa_onnx
 ignore_missing_imports = true
 
 [dependency-groups]
-demo = [
-    "streamlit>=1.69.0",
-]
 dev = [
     "mypy>=1.13",
     "pytest>=8.3",
     "ruff>=0.8",
     "types-requests>=2.32",
+]
+web = [
+    "fastapi>=0.170.9",
+    "httpx2>=2.18.2",
+    "python-multipart>=0.0.37",
+    "uvicorn>=0.58.0",
+    "websockets>=17.4",
 ]

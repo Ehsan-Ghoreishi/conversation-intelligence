@@ -11,6 +11,7 @@ from openai import OpenAI
 from meeting_intel.diarization.align import as_dialogue, assign_speakers
 from meeting_intel.diarization.sherpa_backend import SherpaDiarizer
 from meeting_intel.extraction.extractor import Extraction, extract
+from meeting_intel.schemas import Turn, Word
 from meeting_intel.stt.base import Transcriber
 
 SAMPLE_RATE = 16000
@@ -31,6 +32,9 @@ def to_wav(source: Path, destination: Path) -> Path:
 class MeetingResult:
     dialogue: str
     extraction: Extraction
+    words: list[Word]
+    turns: list[Turn]
+    duration: float
 
 
 def process(
@@ -44,4 +48,10 @@ def process(
     dialogue = as_dialogue(assign_speakers(transcript.words, turns))
     if not dialogue:
         raise ValueError("No speech was found in the recording")
-    return MeetingResult(dialogue, extract(dialogue, client))
+    return MeetingResult(
+        dialogue,
+        extract(dialogue, client),
+        transcript.words,
+        turns,
+        transcript.audio_seconds,
+    )
