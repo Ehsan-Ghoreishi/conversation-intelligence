@@ -7,7 +7,9 @@ Built and measured on the [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/c
 speech-to-text, speaker diarization, structured extraction, an LLM judge
 calibrated against a human, simulated live transcription and a spoken summary.
 
-![Web app](docs/images/web.png)
+**[Open the live demo](https://ehsan-ghoreishi.github.io/conversation-intelligence/)**: three analysed meetings in the browser.
+
+![Web app with speaker timeline](docs/images/web.png)
 
 Every decision and action item is linked to the moment it was said. See
 [Web app](#web-app).
@@ -350,6 +352,10 @@ copy:
 ```bash
 uv run python -m meeting_intel.ami_mirror
 ```
+
+The demo site contains three of these meetings as compressed audio, with
+automatically generated transcripts and summaries. The MIT license covers the
+code, not the corpus.
 
 ## Known limits
 
