@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --bg: #f6f7f9; --card: #fff; --text: #1b1f24; --muted: #646c78; --line: #dfe3e8;
   --accent: #2f5fd0; --decision: #b4530a; --action: #0f7a55;
   --s0: #4c78c8; --s1: #d9822b; --s2: #3a9d77; --s3: #a8559e; --s4: #8a8f2e; --s5: #c0504d;
@@ -18,6 +19,7 @@ header p, .note, footer { color: var(--muted); }
 a { color: var(--accent); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-top: 16px; }
 button, select, input { font: inherit; color: inherit; }
+select { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }
 button { cursor: pointer; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px; }
 button:hover { border-color: var(--accent); }
 button:disabled { opacity: .5; cursor: default; }
